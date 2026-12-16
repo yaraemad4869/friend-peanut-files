@@ -1,0 +1,819 @@
+PLANNED FILE STRUCTURE — code files are to be created during implementation, not implemented in this pack.
+
+└── backend/
+    ├── src/
+    │   ├── FriendPeanut.Application/
+    │   │   ├── Abstractions/
+    │   │   │   ├── ICurrentUser.cs
+    │   │   │   ├── IDeviceIdentityResolver.cs
+    │   │   │   ├── IIdempotencyStore.cs
+    │   │   │   ├── IStockRepository.cs
+    │   │   │   └── IUnitOfWork.cs
+    │   │   ├── Behaviors/
+    │   │   │   └── ValidationBehavior.cs
+    │   │   ├── Common/
+    │   │   │   ├── Pagination/
+    │   │   │   │   └── PagedQuery.cs
+    │   │   │   └── Result.cs
+    │   │   ├── Features/
+    │   │   │   ├── Agriculture/
+    │   │   │   │   ├── GetAgriculturalCosts/
+    │   │   │   │   │   ├── GetAgriculturalCostsHandler.cs
+    │   │   │   │   │   ├── GetAgriculturalCostsQuery.cs
+    │   │   │   │   │   └── GetAgriculturalCostsValidator.cs
+    │   │   │   │   ├── GetAgriculturalStock/
+    │   │   │   │   │   ├── GetAgriculturalStockHandler.cs
+    │   │   │   │   │   ├── GetAgriculturalStockQuery.cs
+    │   │   │   │   │   └── GetAgriculturalStockValidator.cs
+    │   │   │   │   ├── IssueStageInputs/
+    │   │   │   │   │   ├── IssueStageInputsCommand.cs
+    │   │   │   │   │   ├── IssueStageInputsHandler.cs
+    │   │   │   │   │   └── IssueStageInputsValidator.cs
+    │   │   │   │   ├── ManageAgriculturalCash/
+    │   │   │   │   │   ├── ManageAgriculturalCashCommand.cs
+    │   │   │   │   │   ├── ManageAgriculturalCashHandler.cs
+    │   │   │   │   │   └── ManageAgriculturalCashValidator.cs
+    │   │   │   │   ├── ManageAgriculturalStages/
+    │   │   │   │   │   ├── ManageAgriculturalStagesCommand.cs
+    │   │   │   │   │   ├── ManageAgriculturalStagesHandler.cs
+    │   │   │   │   │   └── ManageAgriculturalStagesValidator.cs
+    │   │   │   │   ├── ManageEquipment/
+    │   │   │   │   │   ├── ManageEquipmentCommand.cs
+    │   │   │   │   │   ├── ManageEquipmentHandler.cs
+    │   │   │   │   │   └── ManageEquipmentValidator.cs
+    │   │   │   │   ├── ManageSeasons/
+    │   │   │   │   │   ├── ManageSeasonsCommand.cs
+    │   │   │   │   │   ├── ManageSeasonsHandler.cs
+    │   │   │   │   │   └── ManageSeasonsValidator.cs
+    │   │   │   │   ├── ManageTransport/
+    │   │   │   │   │   ├── ManageTransportCommand.cs
+    │   │   │   │   │   ├── ManageTransportHandler.cs
+    │   │   │   │   │   └── ManageTransportValidator.cs
+    │   │   │   │   ├── ManageWorkUnits/
+    │   │   │   │   │   ├── ManageWorkUnitsCommand.cs
+    │   │   │   │   │   ├── ManageWorkUnitsHandler.cs
+    │   │   │   │   │   └── ManageWorkUnitsValidator.cs
+    │   │   │   │   ├── ReceiveHarvest/
+    │   │   │   │   │   ├── ReceiveHarvestCommand.cs
+    │   │   │   │   │   ├── ReceiveHarvestHandler.cs
+    │   │   │   │   │   └── ReceiveHarvestValidator.cs
+    │   │   │   │   └── RecordEquipmentUsage/
+    │   │   │   │       ├── RecordEquipmentUsageCommand.cs
+    │   │   │   │       ├── RecordEquipmentUsageHandler.cs
+    │   │   │   │       └── RecordEquipmentUsageValidator.cs
+    │   │   │   ├── Finance/
+    │   │   │   │   ├── GetActivityCosts/
+    │   │   │   │   │   ├── GetActivityCostsHandler.cs
+    │   │   │   │   │   ├── GetActivityCostsQuery.cs
+    │   │   │   │   │   └── GetActivityCostsValidator.cs
+    │   │   │   │   ├── GetPartyStatements/
+    │   │   │   │   │   ├── GetPartyStatementsHandler.cs
+    │   │   │   │   │   ├── GetPartyStatementsQuery.cs
+    │   │   │   │   │   └── GetPartyStatementsValidator.cs
+    │   │   │   │   ├── HoldAutomaticPosting/
+    │   │   │   │   │   ├── HoldAutomaticPostingCommand.cs
+    │   │   │   │   │   ├── HoldAutomaticPostingHandler.cs
+    │   │   │   │   │   └── HoldAutomaticPostingValidator.cs
+    │   │   │   │   ├── ManageCashBankAccounts/
+    │   │   │   │   │   ├── ManageCashBankAccountsCommand.cs
+    │   │   │   │   │   ├── ManageCashBankAccountsHandler.cs
+    │   │   │   │   │   └── ManageCashBankAccountsValidator.cs
+    │   │   │   │   ├── ManageChartOfAccounts/
+    │   │   │   │   │   ├── ManageChartOfAccountsCommand.cs
+    │   │   │   │   │   ├── ManageChartOfAccountsHandler.cs
+    │   │   │   │   │   └── ManageChartOfAccountsValidator.cs
+    │   │   │   │   ├── ManageExpenses/
+    │   │   │   │   │   ├── ManageExpensesCommand.cs
+    │   │   │   │   │   ├── ManageExpensesHandler.cs
+    │   │   │   │   │   └── ManageExpensesValidator.cs
+    │   │   │   │   ├── PostJournal/
+    │   │   │   │   │   ├── PostJournalCommand.cs
+    │   │   │   │   │   ├── PostJournalHandler.cs
+    │   │   │   │   │   └── PostJournalValidator.cs
+    │   │   │   │   ├── ReverseJournal/
+    │   │   │   │   │   ├── ReverseJournalCommand.cs
+    │   │   │   │   │   ├── ReverseJournalHandler.cs
+    │   │   │   │   │   └── ReverseJournalValidator.cs
+    │   │   │   │   └── SettleOpenItems/
+    │   │   │   │       ├── SettleOpenItemsCommand.cs
+    │   │   │   │       ├── SettleOpenItemsHandler.cs
+    │   │   │   │       └── SettleOpenItemsValidator.cs
+    │   │   │   ├── Identity/
+    │   │   │   │   ├── AssignFactoryOperators/
+    │   │   │   │   │   ├── AssignFactoryOperatorsCommand.cs
+    │   │   │   │   │   ├── AssignFactoryOperatorsHandler.cs
+    │   │   │   │   │   └── AssignFactoryOperatorsValidator.cs
+    │   │   │   │   ├── AuthenticateUser/
+    │   │   │   │   │   ├── AuthenticateUserCommand.cs
+    │   │   │   │   │   ├── AuthenticateUserHandler.cs
+    │   │   │   │   │   └── AuthenticateUserValidator.cs
+    │   │   │   │   ├── ChangeFirstPassword/
+    │   │   │   │   │   ├── ChangeFirstPasswordCommand.cs
+    │   │   │   │   │   ├── ChangeFirstPasswordHandler.cs
+    │   │   │   │   │   └── ChangeFirstPasswordValidator.cs
+    │   │   │   │   ├── ConfigureMainUsers/
+    │   │   │   │   │   ├── ConfigureMainUsersCommand.cs
+    │   │   │   │   │   ├── ConfigureMainUsersHandler.cs
+    │   │   │   │   │   └── ConfigureMainUsersValidator.cs
+    │   │   │   │   ├── EnforceScopes/
+    │   │   │   │   │   ├── EnforceScopesCommand.cs
+    │   │   │   │   │   ├── EnforceScopesHandler.cs
+    │   │   │   │   │   └── EnforceScopesValidator.cs
+    │   │   │   │   ├── EnrollAndVerifyMfa/
+    │   │   │   │   │   ├── EnrollAndVerifyMfaCommand.cs
+    │   │   │   │   │   ├── EnrollAndVerifyMfaHandler.cs
+    │   │   │   │   │   └── EnrollAndVerifyMfaValidator.cs
+    │   │   │   │   ├── GetMyProfile/
+    │   │   │   │   │   ├── GetMyProfileHandler.cs
+    │   │   │   │   │   ├── GetMyProfileQuery.cs
+    │   │   │   │   │   └── GetMyProfileValidator.cs
+    │   │   │   │   ├── LockAccountAndLoginHistory/
+    │   │   │   │   │   ├── LockAccountAndLoginHistoryCommand.cs
+    │   │   │   │   │   ├── LockAccountAndLoginHistoryHandler.cs
+    │   │   │   │   │   └── LockAccountAndLoginHistoryValidator.cs
+    │   │   │   │   ├── ManageAccountStatus/
+    │   │   │   │   │   ├── ManageAccountStatusCommand.cs
+    │   │   │   │   │   ├── ManageAccountStatusHandler.cs
+    │   │   │   │   │   └── ManageAccountStatusValidator.cs
+    │   │   │   │   ├── ManageRoles/
+    │   │   │   │   │   ├── ManageRolesCommand.cs
+    │   │   │   │   │   ├── ManageRolesHandler.cs
+    │   │   │   │   │   └── ManageRolesValidator.cs
+    │   │   │   │   └── RevokeSessions/
+    │   │   │   │       ├── RevokeSessionsCommand.cs
+    │   │   │   │       ├── RevokeSessionsHandler.cs
+    │   │   │   │       └── RevokeSessionsValidator.cs
+    │   │   │   ├── Inventory/
+    │   │   │   │   ├── AdjustStock/
+    │   │   │   │   │   ├── AdjustStockCommand.cs
+    │   │   │   │   │   ├── AdjustStockHandler.cs
+    │   │   │   │   │   └── AdjustStockValidator.cs
+    │   │   │   │   ├── AttachDocument/
+    │   │   │   │   │   ├── AttachDocumentCommand.cs
+    │   │   │   │   │   ├── AttachDocumentHandler.cs
+    │   │   │   │   │   └── AttachDocumentValidator.cs
+    │   │   │   │   ├── EnforceAvailability/
+    │   │   │   │   │   ├── EnforceAvailabilityCommand.cs
+    │   │   │   │   │   ├── EnforceAvailabilityHandler.cs
+    │   │   │   │   │   └── EnforceAvailabilityValidator.cs
+    │   │   │   │   ├── EnforceIdempotency/
+    │   │   │   │   │   ├── EnforceIdempotencyCommand.cs
+    │   │   │   │   │   ├── EnforceIdempotencyHandler.cs
+    │   │   │   │   │   └── EnforceIdempotencyValidator.cs
+    │   │   │   │   ├── FinalizeStockCount/
+    │   │   │   │   │   ├── FinalizeStockCountCommand.cs
+    │   │   │   │   │   ├── FinalizeStockCountHandler.cs
+    │   │   │   │   │   └── FinalizeStockCountValidator.cs
+    │   │   │   │   ├── GetStockBalances/
+    │   │   │   │   │   ├── GetStockBalancesHandler.cs
+    │   │   │   │   │   ├── GetStockBalancesQuery.cs
+    │   │   │   │   │   └── GetStockBalancesValidator.cs
+    │   │   │   │   ├── GetStockLedger/
+    │   │   │   │   │   ├── GetStockLedgerHandler.cs
+    │   │   │   │   │   ├── GetStockLedgerQuery.cs
+    │   │   │   │   │   └── GetStockLedgerValidator.cs
+    │   │   │   │   ├── IssueAgriculture/
+    │   │   │   │   │   ├── IssueAgricultureCommand.cs
+    │   │   │   │   │   ├── IssueAgricultureHandler.cs
+    │   │   │   │   │   └── IssueAgricultureValidator.cs
+    │   │   │   │   ├── IssueProduction/
+    │   │   │   │   │   ├── IssueProductionCommand.cs
+    │   │   │   │   │   ├── IssueProductionHandler.cs
+    │   │   │   │   │   └── IssueProductionValidator.cs
+    │   │   │   │   ├── IssueSales/
+    │   │   │   │   │   ├── IssueSalesCommand.cs
+    │   │   │   │   │   ├── IssueSalesHandler.cs
+    │   │   │   │   │   └── IssueSalesValidator.cs
+    │   │   │   │   ├── MoveIntermediateStock/
+    │   │   │   │   │   ├── MoveIntermediateStockCommand.cs
+    │   │   │   │   │   ├── MoveIntermediateStockHandler.cs
+    │   │   │   │   │   └── MoveIntermediateStockValidator.cs
+    │   │   │   │   ├── PostOpeningBalance/
+    │   │   │   │   │   ├── PostOpeningBalanceCommand.cs
+    │   │   │   │   │   ├── PostOpeningBalanceHandler.cs
+    │   │   │   │   │   └── PostOpeningBalanceValidator.cs
+    │   │   │   │   ├── PrintStockDocument/
+    │   │   │   │   │   ├── PrintStockDocumentCommand.cs
+    │   │   │   │   │   ├── PrintStockDocumentHandler.cs
+    │   │   │   │   │   └── PrintStockDocumentValidator.cs
+    │   │   │   │   ├── ReceiveHarvest/
+    │   │   │   │   │   ├── ReceiveHarvestCommand.cs
+    │   │   │   │   │   ├── ReceiveHarvestHandler.cs
+    │   │   │   │   │   └── ReceiveHarvestValidator.cs
+    │   │   │   │   ├── ReceiveProduction/
+    │   │   │   │   │   ├── ReceiveProductionCommand.cs
+    │   │   │   │   │   ├── ReceiveProductionHandler.cs
+    │   │   │   │   │   └── ReceiveProductionValidator.cs
+    │   │   │   │   ├── ReceivePurchase/
+    │   │   │   │   │   ├── ReceivePurchaseCommand.cs
+    │   │   │   │   │   ├── ReceivePurchaseHandler.cs
+    │   │   │   │   │   └── ReceivePurchaseValidator.cs
+    │   │   │   │   ├── ReturnStock/
+    │   │   │   │   │   ├── ReturnStockCommand.cs
+    │   │   │   │   │   ├── ReturnStockHandler.cs
+    │   │   │   │   │   └── ReturnStockValidator.cs
+    │   │   │   │   ├── ReverseStockDocument/
+    │   │   │   │   │   ├── ReverseStockDocumentCommand.cs
+    │   │   │   │   │   ├── ReverseStockDocumentHandler.cs
+    │   │   │   │   │   └── ReverseStockDocumentValidator.cs
+    │   │   │   │   ├── TransferStock/
+    │   │   │   │   │   ├── TransferStockCommand.cs
+    │   │   │   │   │   ├── TransferStockHandler.cs
+    │   │   │   │   │   └── TransferStockValidator.cs
+    │   │   │   │   └── TransitionStockDocument/
+    │   │   │   │       ├── TransitionStockDocumentCommand.cs
+    │   │   │   │       ├── TransitionStockDocumentHandler.cs
+    │   │   │   │       └── TransitionStockDocumentValidator.cs
+    │   │   │   ├── Manufacturing/
+    │   │   │   │   ├── CreateReprocessingOrder/
+    │   │   │   │   │   ├── CreateReprocessingOrderCommand.cs
+    │   │   │   │   │   ├── CreateReprocessingOrderHandler.cs
+    │   │   │   │   │   └── CreateReprocessingOrderValidator.cs
+    │   │   │   │   ├── CreateSortingOrder/
+    │   │   │   │   │   ├── CreateSortingOrderCommand.cs
+    │   │   │   │   │   ├── CreateSortingOrderHandler.cs
+    │   │   │   │   │   └── CreateSortingOrderValidator.cs
+    │   │   │   │   ├── GetProductionChain/
+    │   │   │   │   │   ├── GetProductionChainHandler.cs
+    │   │   │   │   │   ├── GetProductionChainQuery.cs
+    │   │   │   │   │   └── GetProductionChainValidator.cs
+    │   │   │   │   ├── PostSortingOrder/
+    │   │   │   │   │   ├── PostSortingOrderCommand.cs
+    │   │   │   │   │   ├── PostSortingOrderHandler.cs
+    │   │   │   │   │   └── PostSortingOrderValidator.cs
+    │   │   │   │   ├── PreventDoubleCounting/
+    │   │   │   │   │   ├── PreventDoubleCountingCommand.cs
+    │   │   │   │   │   ├── PreventDoubleCountingHandler.cs
+    │   │   │   │   │   └── PreventDoubleCountingValidator.cs
+    │   │   │   │   ├── ReconcileSortingOrder/
+    │   │   │   │   │   ├── ReconcileSortingOrderCommand.cs
+    │   │   │   │   │   ├── ReconcileSortingOrderHandler.cs
+    │   │   │   │   │   └── ReconcileSortingOrderValidator.cs
+    │   │   │   │   ├── ReconcileStage/
+    │   │   │   │   │   ├── ReconcileStageCommand.cs
+    │   │   │   │   │   ├── ReconcileStageHandler.cs
+    │   │   │   │   │   └── ReconcileStageValidator.cs
+    │   │   │   │   ├── RecordOvenStage/
+    │   │   │   │   │   ├── RecordOvenStageCommand.cs
+    │   │   │   │   │   ├── RecordOvenStageHandler.cs
+    │   │   │   │   │   └── RecordOvenStageValidator.cs
+    │   │   │   │   ├── RecordPeelingCosts/
+    │   │   │   │   │   ├── RecordPeelingCostsCommand.cs
+    │   │   │   │   │   ├── RecordPeelingCostsHandler.cs
+    │   │   │   │   │   └── RecordPeelingCostsValidator.cs
+    │   │   │   │   ├── RecordPeelingStage/
+    │   │   │   │   │   ├── RecordPeelingStageCommand.cs
+    │   │   │   │   │   ├── RecordPeelingStageHandler.cs
+    │   │   │   │   │   └── RecordPeelingStageValidator.cs
+    │   │   │   │   ├── RecordSecondSort/
+    │   │   │   │   │   ├── RecordSecondSortCommand.cs
+    │   │   │   │   │   ├── RecordSecondSortHandler.cs
+    │   │   │   │   │   └── RecordSecondSortValidator.cs
+    │   │   │   │   ├── RecordSortingCosts/
+    │   │   │   │   │   ├── RecordSortingCostsCommand.cs
+    │   │   │   │   │   ├── RecordSortingCostsHandler.cs
+    │   │   │   │   │   └── RecordSortingCostsValidator.cs
+    │   │   │   │   ├── RecordSortingInputs/
+    │   │   │   │   │   ├── RecordSortingInputsCommand.cs
+    │   │   │   │   │   ├── RecordSortingInputsHandler.cs
+    │   │   │   │   │   └── RecordSortingInputsValidator.cs
+    │   │   │   │   ├── RecordSortingLoss/
+    │   │   │   │   │   ├── RecordSortingLossCommand.cs
+    │   │   │   │   │   ├── RecordSortingLossHandler.cs
+    │   │   │   │   │   └── RecordSortingLossValidator.cs
+    │   │   │   │   ├── RecordSortingOutputs/
+    │   │   │   │   │   ├── RecordSortingOutputsCommand.cs
+    │   │   │   │   │   ├── RecordSortingOutputsHandler.cs
+    │   │   │   │   │   └── RecordSortingOutputsValidator.cs
+    │   │   │   │   ├── RouteNesbaDirect/
+    │   │   │   │   │   ├── RouteNesbaDirectCommand.cs
+    │   │   │   │   │   ├── RouteNesbaDirectHandler.cs
+    │   │   │   │   │   └── RouteNesbaDirectValidator.cs
+    │   │   │   │   ├── RouteNesbaStored/
+    │   │   │   │   │   ├── RouteNesbaStoredCommand.cs
+    │   │   │   │   │   ├── RouteNesbaStoredHandler.cs
+    │   │   │   │   │   └── RouteNesbaStoredValidator.cs
+    │   │   │   │   ├── SelectNesbaPath/
+    │   │   │   │   │   ├── SelectNesbaPathCommand.cs
+    │   │   │   │   │   ├── SelectNesbaPathHandler.cs
+    │   │   │   │   │   └── SelectNesbaPathValidator.cs
+    │   │   │   │   └── SelectPeelingRawItem/
+    │   │   │   │       ├── SelectPeelingRawItemCommand.cs
+    │   │   │   │       ├── SelectPeelingRawItemHandler.cs
+    │   │   │   │       └── SelectPeelingRawItemValidator.cs
+    │   │   │   ├── MasterData/
+    │   │   │   │   ├── ConvertQuantity/
+    │   │   │   │   │   ├── ConvertQuantityCommand.cs
+    │   │   │   │   │   ├── ConvertQuantityHandler.cs
+    │   │   │   │   │   └── ConvertQuantityValidator.cs
+    │   │   │   │   ├── CreateSeedItem/
+    │   │   │   │   │   ├── CreateSeedItemCommand.cs
+    │   │   │   │   │   ├── CreateSeedItemHandler.cs
+    │   │   │   │   │   └── CreateSeedItemValidator.cs
+    │   │   │   │   ├── DeactivateItem/
+    │   │   │   │   │   ├── DeactivateItemCommand.cs
+    │   │   │   │   │   ├── DeactivateItemHandler.cs
+    │   │   │   │   │   └── DeactivateItemValidator.cs
+    │   │   │   │   ├── HoldPendingUnits/
+    │   │   │   │   │   ├── HoldPendingUnitsCommand.cs
+    │   │   │   │   │   ├── HoldPendingUnitsHandler.cs
+    │   │   │   │   │   └── HoldPendingUnitsValidator.cs
+    │   │   │   │   ├── HoldRojektGrades/
+    │   │   │   │   │   ├── HoldRojektGradesCommand.cs
+    │   │   │   │   │   ├── HoldRojektGradesHandler.cs
+    │   │   │   │   │   └── HoldRojektGradesValidator.cs
+    │   │   │   │   ├── ListItemCategories/
+    │   │   │   │   │   ├── ListItemCategoriesHandler.cs
+    │   │   │   │   │   ├── ListItemCategoriesQuery.cs
+    │   │   │   │   │   └── ListItemCategoriesValidator.cs
+    │   │   │   │   ├── ListWarehouses/
+    │   │   │   │   │   ├── ListWarehousesHandler.cs
+    │   │   │   │   │   ├── ListWarehousesQuery.cs
+    │   │   │   │   │   └── ListWarehousesValidator.cs
+    │   │   │   │   ├── ManageCostCenters/
+    │   │   │   │   │   ├── ManageCostCentersCommand.cs
+    │   │   │   │   │   ├── ManageCostCentersHandler.cs
+    │   │   │   │   │   └── ManageCostCentersValidator.cs
+    │   │   │   │   ├── ManageItems/
+    │   │   │   │   │   ├── ManageItemsCommand.cs
+    │   │   │   │   │   ├── ManageItemsHandler.cs
+    │   │   │   │   │   └── ManageItemsValidator.cs
+    │   │   │   │   ├── ManageLots/
+    │   │   │   │   │   ├── ManageLotsCommand.cs
+    │   │   │   │   │   ├── ManageLotsHandler.cs
+    │   │   │   │   │   └── ManageLotsValidator.cs
+    │   │   │   │   ├── ManageParties/
+    │   │   │   │   │   ├── ManagePartiesCommand.cs
+    │   │   │   │   │   ├── ManagePartiesHandler.cs
+    │   │   │   │   │   └── ManagePartiesValidator.cs
+    │   │   │   │   ├── SearchItemAliases/
+    │   │   │   │   │   ├── SearchItemAliasesHandler.cs
+    │   │   │   │   │   ├── SearchItemAliasesQuery.cs
+    │   │   │   │   │   └── SearchItemAliasesValidator.cs
+    │   │   │   │   └── SeparateItemIdentities/
+    │   │   │   │       ├── SeparateItemIdentitiesCommand.cs
+    │   │   │   │       ├── SeparateItemIdentitiesHandler.cs
+    │   │   │   │       └── SeparateItemIdentitiesValidator.cs
+    │   │   │   ├── Operations/
+    │   │   │   │   └── ImportLegacyData/
+    │   │   │   │       └── ImportLegacyDataHandler.cs
+    │   │   │   ├── Reporting/
+    │   │   │   │   ├── AgriculturalCosts/
+    │   │   │   │   │   ├── AgriculturalCostsHandler.cs
+    │   │   │   │   │   ├── AgriculturalCostsQuery.cs
+    │   │   │   │   │   └── AgriculturalCostsValidator.cs
+    │   │   │   │   ├── DashboardKpis/
+    │   │   │   │   │   ├── DashboardKpisHandler.cs
+    │   │   │   │   │   ├── DashboardKpisQuery.cs
+    │   │   │   │   │   └── DashboardKpisValidator.cs
+    │   │   │   │   ├── EquipmentUsage/
+    │   │   │   │   │   ├── EquipmentUsageHandler.cs
+    │   │   │   │   │   ├── EquipmentUsageQuery.cs
+    │   │   │   │   │   └── EquipmentUsageValidator.cs
+    │   │   │   │   ├── ExecutiveReports/
+    │   │   │   │   │   ├── ExecutiveReportsHandler.cs
+    │   │   │   │   │   ├── ExecutiveReportsQuery.cs
+    │   │   │   │   │   └── ExecutiveReportsValidator.cs
+    │   │   │   │   ├── ExportReports/
+    │   │   │   │   │   ├── ExportReportsHandler.cs
+    │   │   │   │   │   ├── ExportReportsQuery.cs
+    │   │   │   │   │   └── ExportReportsValidator.cs
+    │   │   │   │   ├── FinanceExpenses/
+    │   │   │   │   │   ├── FinanceExpensesHandler.cs
+    │   │   │   │   │   ├── FinanceExpensesQuery.cs
+    │   │   │   │   │   └── FinanceExpensesValidator.cs
+    │   │   │   │   ├── ItemMovement/
+    │   │   │   │   │   ├── ItemMovementHandler.cs
+    │   │   │   │   │   ├── ItemMovementQuery.cs
+    │   │   │   │   │   └── ItemMovementValidator.cs
+    │   │   │   │   ├── NesbaRecovered/
+    │   │   │   │   │   ├── NesbaRecoveredHandler.cs
+    │   │   │   │   │   ├── NesbaRecoveredQuery.cs
+    │   │   │   │   │   └── NesbaRecoveredValidator.cs
+    │   │   │   │   ├── PartyActivity/
+    │   │   │   │   │   ├── PartyActivityHandler.cs
+    │   │   │   │   │   ├── PartyActivityQuery.cs
+    │   │   │   │   │   └── PartyActivityValidator.cs
+    │   │   │   │   ├── PeelingProduction/
+    │   │   │   │   │   ├── PeelingProductionHandler.cs
+    │   │   │   │   │   ├── PeelingProductionQuery.cs
+    │   │   │   │   │   └── PeelingProductionValidator.cs
+    │   │   │   │   ├── ProductionCosts/
+    │   │   │   │   │   ├── ProductionCostsHandler.cs
+    │   │   │   │   │   ├── ProductionCostsQuery.cs
+    │   │   │   │   │   └── ProductionCostsValidator.cs
+    │   │   │   │   ├── ProductionLoss/
+    │   │   │   │   │   ├── ProductionLossHandler.cs
+    │   │   │   │   │   ├── ProductionLossQuery.cs
+    │   │   │   │   │   └── ProductionLossValidator.cs
+    │   │   │   │   ├── PurchaseSales/
+    │   │   │   │   │   ├── PurchaseSalesHandler.cs
+    │   │   │   │   │   ├── PurchaseSalesQuery.cs
+    │   │   │   │   │   └── PurchaseSalesValidator.cs
+    │   │   │   │   ├── ReceiptsIssues/
+    │   │   │   │   │   ├── ReceiptsIssuesHandler.cs
+    │   │   │   │   │   ├── ReceiptsIssuesQuery.cs
+    │   │   │   │   │   └── ReceiptsIssuesValidator.cs
+    │   │   │   │   ├── SortingProduction/
+    │   │   │   │   │   ├── SortingProductionHandler.cs
+    │   │   │   │   │   ├── SortingProductionQuery.cs
+    │   │   │   │   │   └── SortingProductionValidator.cs
+    │   │   │   │   ├── StockCounts/
+    │   │   │   │   │   ├── StockCountsHandler.cs
+    │   │   │   │   │   ├── StockCountsQuery.cs
+    │   │   │   │   │   └── StockCountsValidator.cs
+    │   │   │   │   ├── StockTransfers/
+    │   │   │   │   │   ├── StockTransfersHandler.cs
+    │   │   │   │   │   ├── StockTransfersQuery.cs
+    │   │   │   │   │   └── StockTransfersValidator.cs
+    │   │   │   │   ├── TransportTrips/
+    │   │   │   │   │   ├── TransportTripsHandler.cs
+    │   │   │   │   │   ├── TransportTripsQuery.cs
+    │   │   │   │   │   └── TransportTripsValidator.cs
+    │   │   │   │   ├── WarehouseBalances/
+    │   │   │   │   │   ├── WarehouseBalancesHandler.cs
+    │   │   │   │   │   ├── WarehouseBalancesQuery.cs
+    │   │   │   │   │   └── WarehouseBalancesValidator.cs
+    │   │   │   │   └── WorkUnits/
+    │   │   │   │       ├── WorkUnitsHandler.cs
+    │   │   │   │       ├── WorkUnitsQuery.cs
+    │   │   │   │       └── WorkUnitsValidator.cs
+    │   │   │   ├── System/
+    │   │   │   │   ├── ApprovalNotifications/
+    │   │   │   │   │   ├── ApprovalNotificationsCommand.cs
+    │   │   │   │   │   ├── ApprovalNotificationsHandler.cs
+    │   │   │   │   │   └── ApprovalNotificationsValidator.cs
+    │   │   │   │   ├── LowStockAlerts/
+    │   │   │   │   │   ├── LowStockAlertsCommand.cs
+    │   │   │   │   │   ├── LowStockAlertsHandler.cs
+    │   │   │   │   │   └── LowStockAlertsValidator.cs
+    │   │   │   │   ├── ManageSettings/
+    │   │   │   │   │   ├── ManageSettingsCommand.cs
+    │   │   │   │   │   ├── ManageSettingsHandler.cs
+    │   │   │   │   │   └── ManageSettingsValidator.cs
+    │   │   │   │   └── ViewAuditLog/
+    │   │   │   │       ├── ViewAuditLogHandler.cs
+    │   │   │   │       ├── ViewAuditLogQuery.cs
+    │   │   │   │       └── ViewAuditLogValidator.cs
+    │   │   │   └── Trading/
+    │   │   │       ├── ConfigureInvoiceTemplate/
+    │   │   │       │   ├── ConfigureInvoiceTemplateCommand.cs
+    │   │   │       │   ├── ConfigureInvoiceTemplateHandler.cs
+    │   │   │       │   └── ConfigureInvoiceTemplateValidator.cs
+    │   │   │       ├── CreatePurchase/
+    │   │   │       │   ├── CreatePurchaseCommand.cs
+    │   │   │       │   ├── CreatePurchaseHandler.cs
+    │   │   │       │   └── CreatePurchaseValidator.cs
+    │   │   │       ├── CreateSale/
+    │   │   │       │   ├── CreateSaleCommand.cs
+    │   │   │       │   ├── CreateSaleHandler.cs
+    │   │   │       │   └── CreateSaleValidator.cs
+    │   │   │       ├── HoldAutomaticReceivables/
+    │   │   │       │   ├── HoldAutomaticReceivablesCommand.cs
+    │   │   │       │   ├── HoldAutomaticReceivablesHandler.cs
+    │   │   │       │   └── HoldAutomaticReceivablesValidator.cs
+    │   │   │       └── SnapshotParty/
+    │   │   │           ├── SnapshotPartyCommand.cs
+    │   │   │           ├── SnapshotPartyHandler.cs
+    │   │   │           └── SnapshotPartyValidator.cs
+    │   │   ├── Services/
+    │   │   │   └── PostingService.cs
+    │   │   └── FriendPeanut.Application.csproj
+    │   ├── FriendPeanut.Domain/
+    │   │   ├── Agriculture/
+    │   │   │   ├── AgriculturalStage.cs
+    │   │   │   ├── Equipment.cs
+    │   │   │   ├── EquipmentUsage.cs
+    │   │   │   ├── HarvestReceipt.cs
+    │   │   │   ├── Season.cs
+    │   │   │   ├── TransportTrip.cs
+    │   │   │   └── WorkUnit.cs
+    │   │   ├── Common/
+    │   │   │   ├── AggregateRoot.cs
+    │   │   │   ├── DomainException.cs
+    │   │   │   ├── Money.cs
+    │   │   │   └── Quantity.cs
+    │   │   ├── Documents/
+    │   │   │   ├── DocumentHeader.cs
+    │   │   │   └── DocumentStatus.cs
+    │   │   ├── Finance/
+    │   │   │   ├── Account.cs
+    │   │   │   ├── CashBankAccount.cs
+    │   │   │   ├── Expense.cs
+    │   │   │   ├── FinancialDocument.cs
+    │   │   │   ├── JournalEntry.cs
+    │   │   │   ├── JournalLine.cs
+    │   │   │   ├── OpenItem.cs
+    │   │   │   └── SettlementAllocation.cs
+    │   │   ├── Inventory/
+    │   │   │   ├── StockAvailabilityPolicy.cs
+    │   │   │   ├── StockBalance.cs
+    │   │   │   ├── StockCount.cs
+    │   │   │   ├── StockDocument.cs
+    │   │   │   └── StockDocumentLine.cs
+    │   │   ├── Manufacturing/
+    │   │   │   ├── MaterialFlowReconciler.cs
+    │   │   │   ├── ProductionInput.cs
+    │   │   │   ├── ProductionOrder.cs
+    │   │   │   ├── ProductionOutput.cs
+    │   │   │   ├── ProductionStage.cs
+    │   │   │   └── ReprocessingLink.cs
+    │   │   ├── MasterData/
+    │   │   │   ├── CostCenter.cs
+    │   │   │   ├── Factory.cs
+    │   │   │   ├── Item.cs
+    │   │   │   ├── ItemCategory.cs
+    │   │   │   ├── Lot.cs
+    │   │   │   ├── Party.cs
+    │   │   │   ├── Unit.cs
+    │   │   │   ├── UnitConversion.cs
+    │   │   │   └── Warehouse.cs
+    │   │   ├── Trading/
+    │   │   │   ├── PurchaseDocument.cs
+    │   │   │   ├── PurchaseLine.cs
+    │   │   │   ├── SalesDocument.cs
+    │   │   │   └── SalesLine.cs
+    │   │   └── FriendPeanut.Domain.csproj
+    │   ├── FriendPeanut.Infrastructure/
+    │   │   ├── Identity/
+    │   │   │   ├── MfaService.cs
+    │   │   │   ├── PasswordHashingService.cs
+    │   │   │   └── ServerSessionStore.cs
+    │   │   ├── Networking/
+    │   │   │   └── TrustedDeviceIdentityResolver.cs
+    │   │   ├── Persistence/
+    │   │   │   ├── Configurations/
+    │   │   │   │   ├── AccountsTableConfiguration.cs
+    │   │   │   │   ├── AgriExpenseLinksTableConfiguration.cs
+    │   │   │   │   ├── AgriSeasonsTableConfiguration.cs
+    │   │   │   │   ├── AgriStageInputsTableConfiguration.cs
+    │   │   │   │   ├── AgriStagesTableConfiguration.cs
+    │   │   │   │   ├── AgriWorkUnitsTableConfiguration.cs
+    │   │   │   │   ├── AppUsersTableConfiguration.cs
+    │   │   │   │   ├── AuditEventsTableConfiguration.cs
+    │   │   │   │   ├── AuthChallengesTableConfiguration.cs
+    │   │   │   │   ├── AuthSessionsTableConfiguration.cs
+    │   │   │   │   ├── CashBankAccountsTableConfiguration.cs
+    │   │   │   │   ├── CostAllocationsTableConfiguration.cs
+    │   │   │   │   ├── CostCentersTableConfiguration.cs
+    │   │   │   │   ├── DocumentAttachmentsTableConfiguration.cs
+    │   │   │   │   ├── DocumentReversalsTableConfiguration.cs
+    │   │   │   │   ├── DocumentSequencesTableConfiguration.cs
+    │   │   │   │   ├── DocumentsTableConfiguration.cs
+    │   │   │   │   ├── EquipmentTableConfiguration.cs
+    │   │   │   │   ├── EquipmentUsageTableConfiguration.cs
+    │   │   │   │   ├── ExpensesTableConfiguration.cs
+    │   │   │   │   ├── FactoriesTableConfiguration.cs
+    │   │   │   │   ├── FinancialDocumentsTableConfiguration.cs
+    │   │   │   │   ├── HarvestReceiptsTableConfiguration.cs
+    │   │   │   │   ├── IdempotencyRecordsTableConfiguration.cs
+    │   │   │   │   ├── ItemAliasesTableConfiguration.cs
+    │   │   │   │   ├── ItemCategoriesTableConfiguration.cs
+    │   │   │   │   ├── ItemsTableConfiguration.cs
+    │   │   │   │   ├── ItemWarehouseRulesTableConfiguration.cs
+    │   │   │   │   ├── JournalEntriesTableConfiguration.cs
+    │   │   │   │   ├── JournalLinesTableConfiguration.cs
+    │   │   │   │   ├── LegacyImportJobsTableConfiguration.cs
+    │   │   │   │   ├── LegacyImportRowsTableConfiguration.cs
+    │   │   │   │   ├── LoginAttemptsTableConfiguration.cs
+    │   │   │   │   ├── LotsTableConfiguration.cs
+    │   │   │   │   ├── MfaCredentialsTableConfiguration.cs
+    │   │   │   │   ├── MfaRecoveryCodesTableConfiguration.cs
+    │   │   │   │   ├── NotificationsTableConfiguration.cs
+    │   │   │   │   ├── PartiesTableConfiguration.cs
+    │   │   │   │   ├── PartyContactsTableConfiguration.cs
+    │   │   │   │   ├── PartyRolesTableConfiguration.cs
+    │   │   │   │   ├── PermissionsTableConfiguration.cs
+    │   │   │   │   ├── PolicyDecisionsTableConfiguration.cs
+    │   │   │   │   ├── PostingBatchesTableConfiguration.cs
+    │   │   │   │   ├── ProductionCostsTableConfiguration.cs
+    │   │   │   │   ├── ProductionInputsTableConfiguration.cs
+    │   │   │   │   ├── ProductionLossesTableConfiguration.cs
+    │   │   │   │   ├── ProductionOrdersTableConfiguration.cs
+    │   │   │   │   ├── ProductionOutputsTableConfiguration.cs
+    │   │   │   │   ├── ProductionQualityChecksTableConfiguration.cs
+    │   │   │   │   ├── ProductionStagesTableConfiguration.cs
+    │   │   │   │   ├── PurchaseDocumentsTableConfiguration.cs
+    │   │   │   │   ├── PurchaseLinesTableConfiguration.cs
+    │   │   │   │   ├── ReceivablePayableItemsTableConfiguration.cs
+    │   │   │   │   ├── RegisteredDevicesTableConfiguration.cs
+    │   │   │   │   ├── ReprocessingLinksTableConfiguration.cs
+    │   │   │   │   ├── RolePermissionsTableConfiguration.cs
+    │   │   │   │   ├── RolesTableConfiguration.cs
+    │   │   │   │   ├── SalesDocumentsTableConfiguration.cs
+    │   │   │   │   ├── SalesLinesTableConfiguration.cs
+    │   │   │   │   ├── SettingsTableConfiguration.cs
+    │   │   │   │   ├── SettlementAllocationsTableConfiguration.cs
+    │   │   │   │   ├── SitesTableConfiguration.cs
+    │   │   │   │   ├── StockBalancesTableConfiguration.cs
+    │   │   │   │   ├── StockCountLinesTableConfiguration.cs
+    │   │   │   │   ├── StockCountsTableConfiguration.cs
+    │   │   │   │   ├── StockDocumentLinesTableConfiguration.cs
+    │   │   │   │   ├── StockDocumentsTableConfiguration.cs
+    │   │   │   │   ├── StockLedgerEntriesTableConfiguration.cs
+    │   │   │   │   ├── StockReservationsTableConfiguration.cs
+    │   │   │   │   ├── TransportTripsTableConfiguration.cs
+    │   │   │   │   ├── TransportVehiclesTableConfiguration.cs
+    │   │   │   │   ├── UnitConversionsTableConfiguration.cs
+    │   │   │   │   ├── UnitsTableConfiguration.cs
+    │   │   │   │   ├── UserDevicesTableConfiguration.cs
+    │   │   │   │   ├── UserRolesTableConfiguration.cs
+    │   │   │   │   ├── UserScopesTableConfiguration.cs
+    │   │   │   │   └── WarehousesTableConfiguration.cs
+    │   │   │   ├── Migrations/
+    │   │   │   │   ├── ApplicationDbContextModelSnapshot.cs
+    │   │   │   │   └── InitialSchema.cs
+    │   │   │   ├── ApplicationDbContext.cs
+    │   │   │   └── DocumentSequenceGenerator.cs
+    │   │   └── FriendPeanut.Infrastructure.csproj
+    │   └── FriendPeanut.WebApi/
+    │       ├── Authorization/
+    │       │   └── PermissionAuthorizationHandler.cs
+    │       ├── Endpoints/
+    │       │   ├── AccountingEndpoints.cs
+    │       │   ├── AccountsEndpoints.cs
+    │       │   ├── AgriEndpoints.cs
+    │       │   ├── AuditLogsEndpoints.cs
+    │       │   ├── AuthEndpoints.cs
+    │       │   ├── CashBankAccountsEndpoints.cs
+    │       │   ├── CostCentersEndpoints.cs
+    │       │   ├── DevicesEndpoints.cs
+    │       │   ├── DocumentsEndpoints.cs
+    │       │   ├── ExpensesEndpoints.cs
+    │       │   ├── FactoriesEndpoints.cs
+    │       │   ├── FinancialDocumentsEndpoints.cs
+    │       │   ├── HealthEndpoints.cs
+    │       │   ├── InvoiceTemplateEndpoints.cs
+    │       │   ├── ItemCategoriesEndpoints.cs
+    │       │   ├── ItemsEndpoints.cs
+    │       │   ├── JournalEntriesEndpoints.cs
+    │       │   ├── LegacyImportsEndpoints.cs
+    │       │   ├── LoginAttemptsEndpoints.cs
+    │       │   ├── LotsEndpoints.cs
+    │       │   ├── MeEndpoints.cs
+    │       │   ├── NotificationsEndpoints.cs
+    │       │   ├── OpenItemsEndpoints.cs
+    │       │   ├── PartiesEndpoints.cs
+    │       │   ├── PermissionsEndpoints.cs
+    │       │   ├── PolicyDecisionsEndpoints.cs
+    │       │   ├── ProductionOrdersEndpoints.cs
+    │       │   ├── PurchaseDocumentsEndpoints.cs
+    │       │   ├── ReportsEndpoints.cs
+    │       │   ├── RolesEndpoints.cs
+    │       │   ├── SalesDocumentsEndpoints.cs
+    │       │   ├── SettingsEndpoints.cs
+    │       │   ├── SettlementsEndpoints.cs
+    │       │   ├── StockCountsEndpoints.cs
+    │       │   ├── StockDocumentsEndpoints.cs
+    │       │   ├── StockEndpoints.cs
+    │       │   ├── TransportEndpoints.cs
+    │       │   ├── UnitConversionsEndpoints.cs
+    │       │   ├── UnitsEndpoints.cs
+    │       │   ├── UsersEndpoints.cs
+    │       │   └── WarehousesEndpoints.cs
+    │       ├── Health/
+    │       │   └── HealthEndpoints.cs
+    │       ├── Middleware/
+    │       │   └── ProblemDetailsMiddleware.cs
+    │       ├── appsettings.example.json
+    │       ├── FriendPeanut.WebApi.csproj
+    │       └── Program.cs
+    ├── tests/
+    │   ├── FriendPeanut.AcceptanceTests/
+    │   │   ├── AGR_01Tests.cs
+    │   │   ├── AGR_02Tests.cs
+    │   │   ├── AGR_03Tests.cs
+    │   │   ├── AGR_04Tests.cs
+    │   │   ├── AGR_05Tests.cs
+    │   │   ├── AGR_06Tests.cs
+    │   │   ├── AGR_07Tests.cs
+    │   │   ├── AGR_08Tests.cs
+    │   │   ├── AGR_09Tests.cs
+    │   │   ├── AGR_10Tests.cs
+    │   │   ├── AGR_11Tests.cs
+    │   │   ├── AUTH_01Tests.cs
+    │   │   ├── AUTH_02Tests.cs
+    │   │   ├── AUTH_03Tests.cs
+    │   │   ├── AUTH_04Tests.cs
+    │   │   ├── AUTH_05Tests.cs
+    │   │   ├── AUTH_06Tests.cs
+    │   │   ├── AUTH_07Tests.cs
+    │   │   ├── AUTH_08Tests.cs
+    │   │   ├── AUTH_09Tests.cs
+    │   │   ├── AUTH_10Tests.cs
+    │   │   ├── AUTH_11Tests.cs
+    │   │   ├── F1_01Tests.cs
+    │   │   ├── F1_02Tests.cs
+    │   │   ├── F1_03Tests.cs
+    │   │   ├── F1_04Tests.cs
+    │   │   ├── F1_05Tests.cs
+    │   │   ├── F1_06Tests.cs
+    │   │   ├── F1_07Tests.cs
+    │   │   ├── F2_01Tests.cs
+    │   │   ├── F2_02Tests.cs
+    │   │   ├── F2_03Tests.cs
+    │   │   ├── F2_04Tests.cs
+    │   │   ├── F2_05Tests.cs
+    │   │   ├── F2_06Tests.cs
+    │   │   ├── F2_07Tests.cs
+    │   │   ├── F2_08Tests.cs
+    │   │   ├── F2_09Tests.cs
+    │   │   ├── F2_10Tests.cs
+    │   │   ├── F2_11Tests.cs
+    │   │   ├── F2_12Tests.cs
+    │   │   ├── FIN_01Tests.cs
+    │   │   ├── FIN_02Tests.cs
+    │   │   ├── FIN_03Tests.cs
+    │   │   ├── FIN_04Tests.cs
+    │   │   ├── FIN_05Tests.cs
+    │   │   ├── FIN_06Tests.cs
+    │   │   ├── FIN_07Tests.cs
+    │   │   ├── FIN_08Tests.cs
+    │   │   ├── FIN_09Tests.cs
+    │   │   ├── INV_01Tests.cs
+    │   │   ├── INV_02Tests.cs
+    │   │   ├── INV_03Tests.cs
+    │   │   ├── INV_04Tests.cs
+    │   │   ├── INV_05Tests.cs
+    │   │   ├── INV_06Tests.cs
+    │   │   ├── INV_07Tests.cs
+    │   │   ├── INV_08Tests.cs
+    │   │   ├── INV_09Tests.cs
+    │   │   ├── INV_10Tests.cs
+    │   │   ├── INV_11Tests.cs
+    │   │   ├── INV_12Tests.cs
+    │   │   ├── INV_13Tests.cs
+    │   │   ├── INV_14Tests.cs
+    │   │   ├── INV_15Tests.cs
+    │   │   ├── INV_16Tests.cs
+    │   │   ├── INV_17Tests.cs
+    │   │   ├── INV_18Tests.cs
+    │   │   ├── INV_19Tests.cs
+    │   │   ├── INV_20Tests.cs
+    │   │   ├── MD_01Tests.cs
+    │   │   ├── MD_02Tests.cs
+    │   │   ├── MD_03Tests.cs
+    │   │   ├── MD_04Tests.cs
+    │   │   ├── MD_05Tests.cs
+    │   │   ├── MD_06Tests.cs
+    │   │   ├── MD_07Tests.cs
+    │   │   ├── MD_08Tests.cs
+    │   │   ├── MD_09Tests.cs
+    │   │   ├── MD_10Tests.cs
+    │   │   ├── MD_11Tests.cs
+    │   │   ├── MD_12Tests.cs
+    │   │   ├── MD_13Tests.cs
+    │   │   ├── OPS_01Tests.cs
+    │   │   ├── OPS_02Tests.cs
+    │   │   ├── OPS_03Tests.cs
+    │   │   ├── OPS_04Tests.cs
+    │   │   ├── OPS_05Tests.cs
+    │   │   ├── OPS_06Tests.cs
+    │   │   ├── PS_01Tests.cs
+    │   │   ├── PS_02Tests.cs
+    │   │   ├── PS_03Tests.cs
+    │   │   ├── PS_04Tests.cs
+    │   │   ├── PS_05Tests.cs
+    │   │   ├── REP_01Tests.cs
+    │   │   ├── REP_02Tests.cs
+    │   │   ├── REP_03Tests.cs
+    │   │   ├── REP_04Tests.cs
+    │   │   ├── REP_05Tests.cs
+    │   │   ├── REP_06Tests.cs
+    │   │   ├── REP_07Tests.cs
+    │   │   ├── REP_08Tests.cs
+    │   │   ├── REP_09Tests.cs
+    │   │   ├── REP_10Tests.cs
+    │   │   ├── REP_11Tests.cs
+    │   │   ├── REP_12Tests.cs
+    │   │   ├── REP_13Tests.cs
+    │   │   ├── REP_14Tests.cs
+    │   │   ├── REP_15Tests.cs
+    │   │   ├── REP_16Tests.cs
+    │   │   ├── REP_17Tests.cs
+    │   │   ├── REP_18Tests.cs
+    │   │   ├── REP_19Tests.cs
+    │   │   ├── REP_20Tests.cs
+    │   │   ├── SYS_01Tests.cs
+    │   │   ├── SYS_02Tests.cs
+    │   │   ├── SYS_03Tests.cs
+    │   │   ├── SYS_04Tests.cs
+    │   │   ├── SYS_05Tests.cs
+    │   │   ├── UI_01Tests.cs
+    │   │   ├── UI_02Tests.cs
+    │   │   ├── UI_03Tests.cs
+    │   │   ├── UI_04Tests.cs
+    │   │   ├── UI_05Tests.cs
+    │   │   ├── UI_06Tests.cs
+    │   │   ├── UI_07Tests.cs
+    │   │   ├── UI_08Tests.cs
+    │   │   └── UI_09Tests.cs
+    │   ├── FriendPeanut.ApiTests/
+    │   │   └── ContractTests.cs
+    │   ├── FriendPeanut.ArchitectureTests/
+    │   │   └── LayerDependencyTests.cs
+    │   └── FriendPeanut.IntegrationTests/
+    │       └── PostingConcurrencyTests.cs
+    ├── Directory.Build.props
+    ├── Directory.Packages.props
+    └── FriendPeanut.sln

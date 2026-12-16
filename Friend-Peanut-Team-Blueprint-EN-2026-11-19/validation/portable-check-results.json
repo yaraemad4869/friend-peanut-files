@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "features": 128,
+  "tables": 77,
+  "api_operations": 245,
+  "sprints_without_dates": 10,
+  "checks": "registry, owners, reviewers, matrices, file paths, schema names, ERD, SVG labels, source hashes and viewer links",
+  "not_checked": "application implementation, SQL execution, actual network, performance or backup restore"
+}

@@ -1,0 +1,646 @@
+PLANNED FILE STRUCTURE — code files are to be created during implementation, not implemented in this pack.
+
+└── frontend/
+    ├── docs/
+    │   └── operations/
+    │       ├── BackUpDatabase.md
+    │       ├── ConfigurePrivateRemoteAccess.md
+    │       ├── ImportLegacyData.md
+    │       ├── InspectBackupDisks.md
+    │       ├── InstallOnPremise.md
+    │       └── RestoreDatabase.md
+    ├── integration_test/
+    │   └── auth_and_permissions_test.dart
+    ├── lib/
+    │   ├── app/
+    │   │   ├── di/
+    │   │   │   └── injection.dart
+    │   │   ├── router/
+    │   │   │   └── app_router.dart
+    │   │   └── app.dart
+    │   ├── core/
+    │   │   ├── data/
+    │   │   │   └── network/
+    │   │   │       ├── api_client.dart
+    │   │   │       ├── idempotency_context.dart
+    │   │   │       └── problem_details_dto.dart
+    │   │   ├── domain/
+    │   │   │   ├── decimal_value.dart
+    │   │   │   ├── result.dart
+    │   │   │   └── session_repository.dart
+    │   │   └── presentation/
+    │   │       ├── widgets/
+    │   │       │   └── decimal_text.dart
+    │   │       ├── arabic_errors.dart
+    │   │       ├── arabic_rtl.dart
+    │   │       ├── connection_health.dart
+    │   │       ├── connection_status.dart
+    │   │       ├── navigation_shell.dart
+    │   │       ├── permission_actions.dart
+    │   │       ├── permission_gate.dart
+    │   │       ├── print_export.dart
+    │   │       ├── responsive_layout.dart
+    │   │       ├── search_filters.dart
+    │   │       ├── section_dashboard.dart
+    │   │       └── section_identity.dart
+    │   ├── features/
+    │   │   ├── agriculture/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── agriculture_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── agriculture_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── agriculture_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── agriculture_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── get_agricultural_costs.dart
+    │   │   │   │       ├── get_agricultural_stock.dart
+    │   │   │   │       ├── issue_stage_inputs.dart
+    │   │   │   │       ├── manage_agricultural_cash.dart
+    │   │   │   │       ├── manage_agricultural_stages.dart
+    │   │   │   │       ├── manage_equipment.dart
+    │   │   │   │       ├── manage_seasons.dart
+    │   │   │   │       ├── manage_transport.dart
+    │   │   │   │       ├── manage_work_units.dart
+    │   │   │   │       ├── receive_harvest.dart
+    │   │   │   │       └── record_equipment_usage.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── get_agricultural_costs_bloc.dart
+    │   │   │       │   ├── get_agricultural_stock_bloc.dart
+    │   │   │       │   ├── issue_stage_inputs_bloc.dart
+    │   │   │       │   ├── manage_agricultural_cash_bloc.dart
+    │   │   │       │   ├── manage_agricultural_stages_bloc.dart
+    │   │   │       │   ├── manage_equipment_bloc.dart
+    │   │   │       │   ├── manage_seasons_bloc.dart
+    │   │   │       │   ├── manage_transport_bloc.dart
+    │   │   │       │   ├── manage_work_units_bloc.dart
+    │   │   │       │   ├── receive_harvest_bloc.dart
+    │   │   │       │   └── record_equipment_usage_bloc.dart
+    │   │   │       └── pages/
+    │   │   │           ├── get_agricultural_costs_page.dart
+    │   │   │           ├── get_agricultural_stock_page.dart
+    │   │   │           ├── issue_stage_inputs_page.dart
+    │   │   │           ├── manage_agricultural_cash_page.dart
+    │   │   │           ├── manage_agricultural_stages_page.dart
+    │   │   │           ├── manage_equipment_page.dart
+    │   │   │           ├── manage_seasons_page.dart
+    │   │   │           ├── manage_transport_page.dart
+    │   │   │           ├── manage_work_units_page.dart
+    │   │   │           ├── receive_harvest_page.dart
+    │   │   │           └── record_equipment_usage_page.dart
+    │   │   ├── auth/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── auth_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   ├── auth_dto.dart
+    │   │   │   │   │   └── auth_step_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── auth_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── auth_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── assign_factory_operators.dart
+    │   │   │   │       ├── authenticate_user.dart
+    │   │   │   │       ├── change_first_password.dart
+    │   │   │   │       ├── configure_main_users.dart
+    │   │   │   │       ├── enforce_scopes.dart
+    │   │   │   │       ├── enroll_and_verify_mfa.dart
+    │   │   │   │       ├── get_my_profile.dart
+    │   │   │   │       ├── lock_account_and_login_history.dart
+    │   │   │   │       ├── manage_account_status.dart
+    │   │   │   │       ├── manage_roles.dart
+    │   │   │   │       └── revoke_sessions.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── assign_factory_operators_bloc.dart
+    │   │   │       │   ├── authenticate_user_bloc.dart
+    │   │   │       │   ├── change_first_password_bloc.dart
+    │   │   │       │   ├── configure_main_users_bloc.dart
+    │   │   │       │   ├── enforce_scopes_bloc.dart
+    │   │   │       │   ├── enroll_and_verify_mfa_bloc.dart
+    │   │   │       │   ├── get_my_profile_bloc.dart
+    │   │   │       │   ├── lock_account_and_login_history_bloc.dart
+    │   │   │       │   ├── manage_account_status_bloc.dart
+    │   │   │       │   ├── manage_roles_bloc.dart
+    │   │   │       │   └── revoke_sessions_bloc.dart
+    │   │   │       └── pages/
+    │   │   │           ├── assign_factory_operators_page.dart
+    │   │   │           ├── authenticate_user_page.dart
+    │   │   │           ├── change_first_password_page.dart
+    │   │   │           ├── configure_main_users_page.dart
+    │   │   │           ├── enforce_scopes_page.dart
+    │   │   │           ├── enroll_and_verify_mfa_page.dart
+    │   │   │           ├── get_my_profile_page.dart
+    │   │   │           ├── lock_account_and_login_history_page.dart
+    │   │   │           ├── manage_account_status_page.dart
+    │   │   │           ├── manage_roles_page.dart
+    │   │   │           └── revoke_sessions_page.dart
+    │   │   ├── finance/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── finance_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── finance_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── finance_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── finance_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── get_activity_costs.dart
+    │   │   │   │       ├── get_party_statements.dart
+    │   │   │   │       ├── manage_cash_bank_accounts.dart
+    │   │   │   │       ├── manage_chart_of_accounts.dart
+    │   │   │   │       ├── manage_expenses.dart
+    │   │   │   │       ├── post_journal.dart
+    │   │   │   │       ├── reverse_journal.dart
+    │   │   │   │       └── settle_open_items.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── get_activity_costs_bloc.dart
+    │   │   │       │   ├── get_party_statements_bloc.dart
+    │   │   │       │   ├── manage_cash_bank_accounts_bloc.dart
+    │   │   │       │   ├── manage_chart_of_accounts_bloc.dart
+    │   │   │       │   ├── manage_expenses_bloc.dart
+    │   │   │       │   ├── post_journal_bloc.dart
+    │   │   │       │   ├── reverse_journal_bloc.dart
+    │   │   │       │   └── settle_open_items_bloc.dart
+    │   │   │       ├── mappers/
+    │   │   │       │   └── hold_automatic_posting_mapper.dart
+    │   │   │       └── pages/
+    │   │   │           ├── get_activity_costs_page.dart
+    │   │   │           ├── get_party_statements_page.dart
+    │   │   │           ├── manage_cash_bank_accounts_page.dart
+    │   │   │           ├── manage_chart_of_accounts_page.dart
+    │   │   │           ├── manage_expenses_page.dart
+    │   │   │           ├── post_journal_page.dart
+    │   │   │           ├── reverse_journal_page.dart
+    │   │   │           └── settle_open_items_page.dart
+    │   │   ├── inventory/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── inventory_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── inventory_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── inventory_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── inventory_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── adjust_stock.dart
+    │   │   │   │       ├── attach_document.dart
+    │   │   │   │       ├── finalize_stock_count.dart
+    │   │   │   │       ├── get_stock_balances.dart
+    │   │   │   │       ├── get_stock_ledger.dart
+    │   │   │   │       ├── issue_agriculture.dart
+    │   │   │   │       ├── issue_production.dart
+    │   │   │   │       ├── issue_sales.dart
+    │   │   │   │       ├── move_intermediate_stock.dart
+    │   │   │   │       ├── post_opening_balance.dart
+    │   │   │   │       ├── print_stock_document.dart
+    │   │   │   │       ├── receive_harvest.dart
+    │   │   │   │       ├── receive_production.dart
+    │   │   │   │       ├── receive_purchase.dart
+    │   │   │   │       ├── return_stock.dart
+    │   │   │   │       ├── reverse_stock_document.dart
+    │   │   │   │       ├── transfer_stock.dart
+    │   │   │   │       └── transition_stock_document.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── adjust_stock_bloc.dart
+    │   │   │       │   ├── attach_document_bloc.dart
+    │   │   │       │   ├── finalize_stock_count_bloc.dart
+    │   │   │       │   ├── get_stock_balances_bloc.dart
+    │   │   │       │   ├── get_stock_ledger_bloc.dart
+    │   │   │       │   ├── issue_agriculture_bloc.dart
+    │   │   │       │   ├── issue_production_bloc.dart
+    │   │   │       │   ├── issue_sales_bloc.dart
+    │   │   │       │   ├── move_intermediate_stock_bloc.dart
+    │   │   │       │   ├── post_opening_balance_bloc.dart
+    │   │   │       │   ├── print_stock_document_bloc.dart
+    │   │   │       │   ├── receive_harvest_bloc.dart
+    │   │   │       │   ├── receive_production_bloc.dart
+    │   │   │       │   ├── receive_purchase_bloc.dart
+    │   │   │       │   ├── return_stock_bloc.dart
+    │   │   │       │   ├── reverse_stock_document_bloc.dart
+    │   │   │       │   ├── transfer_stock_bloc.dart
+    │   │   │       │   └── transition_stock_document_bloc.dart
+    │   │   │       ├── mappers/
+    │   │   │       │   ├── enforce_availability_mapper.dart
+    │   │   │       │   └── enforce_idempotency_mapper.dart
+    │   │   │       └── pages/
+    │   │   │           ├── adjust_stock_page.dart
+    │   │   │           ├── attach_document_page.dart
+    │   │   │           ├── finalize_stock_count_page.dart
+    │   │   │           ├── get_stock_balances_page.dart
+    │   │   │           ├── get_stock_ledger_page.dart
+    │   │   │           ├── issue_agriculture_page.dart
+    │   │   │           ├── issue_production_page.dart
+    │   │   │           ├── issue_sales_page.dart
+    │   │   │           ├── move_intermediate_stock_page.dart
+    │   │   │           ├── post_opening_balance_page.dart
+    │   │   │           ├── print_stock_document_page.dart
+    │   │   │           ├── receive_harvest_page.dart
+    │   │   │           ├── receive_production_page.dart
+    │   │   │           ├── receive_purchase_page.dart
+    │   │   │           ├── return_stock_page.dart
+    │   │   │           ├── reverse_stock_document_page.dart
+    │   │   │           ├── transfer_stock_page.dart
+    │   │   │           └── transition_stock_document_page.dart
+    │   │   ├── manufacturing/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── manufacturing_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── manufacturing_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── manufacturing_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── manufacturing_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── create_reprocessing_order.dart
+    │   │   │   │       ├── create_sorting_order.dart
+    │   │   │   │       ├── get_production_chain.dart
+    │   │   │   │       ├── post_sorting_order.dart
+    │   │   │   │       ├── reconcile_sorting_order.dart
+    │   │   │   │       ├── reconcile_stage.dart
+    │   │   │   │       ├── record_oven_stage.dart
+    │   │   │   │       ├── record_peeling_costs.dart
+    │   │   │   │       ├── record_peeling_stage.dart
+    │   │   │   │       ├── record_second_sort.dart
+    │   │   │   │       ├── record_sorting_costs.dart
+    │   │   │   │       ├── record_sorting_inputs.dart
+    │   │   │   │       ├── record_sorting_loss.dart
+    │   │   │   │       ├── record_sorting_outputs.dart
+    │   │   │   │       ├── route_nesba_direct.dart
+    │   │   │   │       ├── route_nesba_stored.dart
+    │   │   │   │       ├── select_nesba_path.dart
+    │   │   │   │       └── select_peeling_raw_item.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── create_reprocessing_order_bloc.dart
+    │   │   │       │   ├── create_sorting_order_bloc.dart
+    │   │   │       │   ├── get_production_chain_bloc.dart
+    │   │   │       │   ├── post_sorting_order_bloc.dart
+    │   │   │       │   ├── reconcile_sorting_order_bloc.dart
+    │   │   │       │   ├── reconcile_stage_bloc.dart
+    │   │   │       │   ├── record_oven_stage_bloc.dart
+    │   │   │       │   ├── record_peeling_costs_bloc.dart
+    │   │   │       │   ├── record_peeling_stage_bloc.dart
+    │   │   │       │   ├── record_second_sort_bloc.dart
+    │   │   │       │   ├── record_sorting_costs_bloc.dart
+    │   │   │       │   ├── record_sorting_inputs_bloc.dart
+    │   │   │       │   ├── record_sorting_loss_bloc.dart
+    │   │   │       │   ├── record_sorting_outputs_bloc.dart
+    │   │   │       │   ├── route_nesba_direct_bloc.dart
+    │   │   │       │   ├── route_nesba_stored_bloc.dart
+    │   │   │       │   ├── select_nesba_path_bloc.dart
+    │   │   │       │   └── select_peeling_raw_item_bloc.dart
+    │   │   │       ├── mappers/
+    │   │   │       │   └── prevent_double_counting_mapper.dart
+    │   │   │       └── pages/
+    │   │   │           ├── create_reprocessing_order_page.dart
+    │   │   │           ├── create_sorting_order_page.dart
+    │   │   │           ├── get_production_chain_page.dart
+    │   │   │           ├── post_sorting_order_page.dart
+    │   │   │           ├── reconcile_sorting_order_page.dart
+    │   │   │           ├── reconcile_stage_page.dart
+    │   │   │           ├── record_oven_stage_page.dart
+    │   │   │           ├── record_peeling_costs_page.dart
+    │   │   │           ├── record_peeling_stage_page.dart
+    │   │   │           ├── record_second_sort_page.dart
+    │   │   │           ├── record_sorting_costs_page.dart
+    │   │   │           ├── record_sorting_inputs_page.dart
+    │   │   │           ├── record_sorting_loss_page.dart
+    │   │   │           ├── record_sorting_outputs_page.dart
+    │   │   │           ├── route_nesba_direct_page.dart
+    │   │   │           ├── route_nesba_stored_page.dart
+    │   │   │           ├── select_nesba_path_page.dart
+    │   │   │           └── select_peeling_raw_item_page.dart
+    │   │   ├── master_data/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── master_data_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── master_data_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── master_data_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── master_data_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── convert_quantity.dart
+    │   │   │   │       ├── create_seed_item.dart
+    │   │   │   │       ├── hold_rojekt_grades.dart
+    │   │   │   │       ├── list_item_categories.dart
+    │   │   │   │       ├── list_warehouses.dart
+    │   │   │   │       ├── manage_cost_centers.dart
+    │   │   │   │       ├── manage_items.dart
+    │   │   │   │       ├── manage_lots.dart
+    │   │   │   │       ├── manage_parties.dart
+    │   │   │   │       └── search_item_aliases.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── convert_quantity_bloc.dart
+    │   │   │       │   ├── create_seed_item_bloc.dart
+    │   │   │       │   ├── hold_rojekt_grades_bloc.dart
+    │   │   │       │   ├── list_item_categories_bloc.dart
+    │   │   │       │   ├── list_warehouses_bloc.dart
+    │   │   │       │   ├── manage_cost_centers_bloc.dart
+    │   │   │       │   ├── manage_items_bloc.dart
+    │   │   │       │   ├── manage_lots_bloc.dart
+    │   │   │       │   ├── manage_parties_bloc.dart
+    │   │   │       │   └── search_item_aliases_bloc.dart
+    │   │   │       ├── mappers/
+    │   │   │       │   ├── deactivate_item_mapper.dart
+    │   │   │       │   ├── hold_pending_units_mapper.dart
+    │   │   │       │   └── separate_item_identities_mapper.dart
+    │   │   │       └── pages/
+    │   │   │           ├── convert_quantity_page.dart
+    │   │   │           ├── create_seed_item_page.dart
+    │   │   │           ├── hold_rojekt_grades_page.dart
+    │   │   │           ├── list_item_categories_page.dart
+    │   │   │           ├── list_warehouses_page.dart
+    │   │   │           ├── manage_cost_centers_page.dart
+    │   │   │           ├── manage_items_page.dart
+    │   │   │           ├── manage_lots_page.dart
+    │   │   │           ├── manage_parties_page.dart
+    │   │   │           └── search_item_aliases_page.dart
+    │   │   ├── reporting/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── reporting_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── reporting_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── reporting_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── reporting_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── agricultural_costs.dart
+    │   │   │   │       ├── dashboard_kpis.dart
+    │   │   │   │       ├── equipment_usage.dart
+    │   │   │   │       ├── executive_reports.dart
+    │   │   │   │       ├── export_reports.dart
+    │   │   │   │       ├── finance_expenses.dart
+    │   │   │   │       ├── item_movement.dart
+    │   │   │   │       ├── nesba_recovered.dart
+    │   │   │   │       ├── party_activity.dart
+    │   │   │   │       ├── peeling_production.dart
+    │   │   │   │       ├── production_costs.dart
+    │   │   │   │       ├── production_loss.dart
+    │   │   │   │       ├── purchase_sales.dart
+    │   │   │   │       ├── receipts_issues.dart
+    │   │   │   │       ├── sorting_production.dart
+    │   │   │   │       ├── stock_counts.dart
+    │   │   │   │       ├── stock_transfers.dart
+    │   │   │   │       ├── transport_trips.dart
+    │   │   │   │       ├── warehouse_balances.dart
+    │   │   │   │       └── work_units.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── agricultural_costs_bloc.dart
+    │   │   │       │   ├── dashboard_kpis_bloc.dart
+    │   │   │       │   ├── equipment_usage_bloc.dart
+    │   │   │       │   ├── executive_reports_bloc.dart
+    │   │   │       │   ├── export_reports_bloc.dart
+    │   │   │       │   ├── finance_expenses_bloc.dart
+    │   │   │       │   ├── item_movement_bloc.dart
+    │   │   │       │   ├── nesba_recovered_bloc.dart
+    │   │   │       │   ├── party_activity_bloc.dart
+    │   │   │       │   ├── peeling_production_bloc.dart
+    │   │   │       │   ├── production_costs_bloc.dart
+    │   │   │       │   ├── production_loss_bloc.dart
+    │   │   │       │   ├── purchase_sales_bloc.dart
+    │   │   │       │   ├── receipts_issues_bloc.dart
+    │   │   │       │   ├── sorting_production_bloc.dart
+    │   │   │       │   ├── stock_counts_bloc.dart
+    │   │   │       │   ├── stock_transfers_bloc.dart
+    │   │   │       │   ├── transport_trips_bloc.dart
+    │   │   │       │   ├── warehouse_balances_bloc.dart
+    │   │   │       │   └── work_units_bloc.dart
+    │   │   │       └── pages/
+    │   │   │           ├── agricultural_costs_page.dart
+    │   │   │           ├── dashboard_kpis_page.dart
+    │   │   │           ├── equipment_usage_page.dart
+    │   │   │           ├── executive_reports_page.dart
+    │   │   │           ├── export_reports_page.dart
+    │   │   │           ├── finance_expenses_page.dart
+    │   │   │           ├── item_movement_page.dart
+    │   │   │           ├── nesba_recovered_page.dart
+    │   │   │           ├── party_activity_page.dart
+    │   │   │           ├── peeling_production_page.dart
+    │   │   │           ├── production_costs_page.dart
+    │   │   │           ├── production_loss_page.dart
+    │   │   │           ├── purchase_sales_page.dart
+    │   │   │           ├── receipts_issues_page.dart
+    │   │   │           ├── sorting_production_page.dart
+    │   │   │           ├── stock_counts_page.dart
+    │   │   │           ├── stock_transfers_page.dart
+    │   │   │           ├── transport_trips_page.dart
+    │   │   │           ├── warehouse_balances_page.dart
+    │   │   │           └── work_units_page.dart
+    │   │   ├── system/
+    │   │   │   ├── data/
+    │   │   │   │   ├── data_sources/
+    │   │   │   │   │   └── system_remote_data_source.dart
+    │   │   │   │   ├── dtos/
+    │   │   │   │   │   └── system_dto.dart
+    │   │   │   │   └── repositories/
+    │   │   │   │       └── system_repository_impl.dart
+    │   │   │   ├── domain/
+    │   │   │   │   ├── repositories/
+    │   │   │   │   │   └── system_repository.dart
+    │   │   │   │   └── use_cases/
+    │   │   │   │       ├── approval_notifications.dart
+    │   │   │   │       ├── low_stock_alerts.dart
+    │   │   │   │       ├── manage_settings.dart
+    │   │   │   │       └── view_audit_log.dart
+    │   │   │   └── presentation/
+    │   │   │       ├── bloc/
+    │   │   │       │   ├── approval_notifications_bloc.dart
+    │   │   │       │   ├── low_stock_alerts_bloc.dart
+    │   │   │       │   ├── manage_settings_bloc.dart
+    │   │   │       │   └── view_audit_log_bloc.dart
+    │   │   │       ├── mappers/
+    │   │   │       │   └── number_documents_mapper.dart
+    │   │   │       └── pages/
+    │   │   │           ├── approval_notifications_page.dart
+    │   │   │           ├── low_stock_alerts_page.dart
+    │   │   │           ├── manage_settings_page.dart
+    │   │   │           └── view_audit_log_page.dart
+    │   │   └── trading/
+    │   │       ├── data/
+    │   │       │   ├── data_sources/
+    │   │       │   │   └── trading_remote_data_source.dart
+    │   │       │   ├── dtos/
+    │   │       │   │   └── trading_dto.dart
+    │   │       │   └── repositories/
+    │   │       │       └── trading_repository_impl.dart
+    │   │       ├── domain/
+    │   │       │   ├── repositories/
+    │   │       │   │   └── trading_repository.dart
+    │   │       │   └── use_cases/
+    │   │       │       ├── configure_invoice_template.dart
+    │   │       │       ├── create_purchase.dart
+    │   │       │       └── create_sale.dart
+    │   │       └── presentation/
+    │   │           ├── bloc/
+    │   │           │   ├── configure_invoice_template_bloc.dart
+    │   │           │   ├── create_purchase_bloc.dart
+    │   │           │   └── create_sale_bloc.dart
+    │   │           ├── mappers/
+    │   │           │   ├── hold_automatic_receivables_mapper.dart
+    │   │           │   └── snapshot_party_mapper.dart
+    │   │           └── pages/
+    │   │               ├── configure_invoice_template_page.dart
+    │   │               ├── create_purchase_page.dart
+    │   │               └── create_sale_page.dart
+    │   └── main.dart
+    ├── test/
+    │   ├── architecture/
+    │   │   └── import_boundaries_test.dart
+    │   └── features/
+    │       ├── agriculture/
+    │       │   ├── get_agricultural_costs_test.dart
+    │       │   ├── get_agricultural_stock_test.dart
+    │       │   ├── issue_stage_inputs_test.dart
+    │       │   ├── manage_agricultural_cash_test.dart
+    │       │   ├── manage_agricultural_stages_test.dart
+    │       │   ├── manage_equipment_test.dart
+    │       │   ├── manage_seasons_test.dart
+    │       │   ├── manage_transport_test.dart
+    │       │   ├── manage_work_units_test.dart
+    │       │   ├── receive_harvest_test.dart
+    │       │   └── record_equipment_usage_test.dart
+    │       ├── auth/
+    │       │   ├── assign_factory_operators_test.dart
+    │       │   ├── authenticate_user_test.dart
+    │       │   ├── change_first_password_test.dart
+    │       │   ├── configure_main_users_test.dart
+    │       │   ├── enforce_scopes_test.dart
+    │       │   ├── enroll_and_verify_mfa_test.dart
+    │       │   ├── get_my_profile_test.dart
+    │       │   ├── lock_account_and_login_history_test.dart
+    │       │   ├── manage_account_status_test.dart
+    │       │   ├── manage_roles_test.dart
+    │       │   └── revoke_sessions_test.dart
+    │       ├── finance/
+    │       │   ├── get_activity_costs_test.dart
+    │       │   ├── get_party_statements_test.dart
+    │       │   ├── hold_automatic_posting_test.dart
+    │       │   ├── manage_cash_bank_accounts_test.dart
+    │       │   ├── manage_chart_of_accounts_test.dart
+    │       │   ├── manage_expenses_test.dart
+    │       │   ├── post_journal_test.dart
+    │       │   ├── reverse_journal_test.dart
+    │       │   └── settle_open_items_test.dart
+    │       ├── inventory/
+    │       │   ├── adjust_stock_test.dart
+    │       │   ├── attach_document_test.dart
+    │       │   ├── enforce_availability_test.dart
+    │       │   ├── enforce_idempotency_test.dart
+    │       │   ├── finalize_stock_count_test.dart
+    │       │   ├── get_stock_balances_test.dart
+    │       │   ├── get_stock_ledger_test.dart
+    │       │   ├── issue_agriculture_test.dart
+    │       │   ├── issue_production_test.dart
+    │       │   ├── issue_sales_test.dart
+    │       │   ├── move_intermediate_stock_test.dart
+    │       │   ├── post_opening_balance_test.dart
+    │       │   ├── print_stock_document_test.dart
+    │       │   ├── receive_harvest_test.dart
+    │       │   ├── receive_production_test.dart
+    │       │   ├── receive_purchase_test.dart
+    │       │   ├── return_stock_test.dart
+    │       │   ├── reverse_stock_document_test.dart
+    │       │   ├── transfer_stock_test.dart
+    │       │   └── transition_stock_document_test.dart
+    │       ├── manufacturing/
+    │       │   ├── create_reprocessing_order_test.dart
+    │       │   ├── create_sorting_order_test.dart
+    │       │   ├── get_production_chain_test.dart
+    │       │   ├── post_sorting_order_test.dart
+    │       │   ├── prevent_double_counting_test.dart
+    │       │   ├── reconcile_sorting_order_test.dart
+    │       │   ├── reconcile_stage_test.dart
+    │       │   ├── record_oven_stage_test.dart
+    │       │   ├── record_peeling_costs_test.dart
+    │       │   ├── record_peeling_stage_test.dart
+    │       │   ├── record_second_sort_test.dart
+    │       │   ├── record_sorting_costs_test.dart
+    │       │   ├── record_sorting_inputs_test.dart
+    │       │   ├── record_sorting_loss_test.dart
+    │       │   ├── record_sorting_outputs_test.dart
+    │       │   ├── route_nesba_direct_test.dart
+    │       │   ├── route_nesba_stored_test.dart
+    │       │   ├── select_nesba_path_test.dart
+    │       │   └── select_peeling_raw_item_test.dart
+    │       ├── master_data/
+    │       │   ├── convert_quantity_test.dart
+    │       │   ├── create_seed_item_test.dart
+    │       │   ├── deactivate_item_test.dart
+    │       │   ├── hold_pending_units_test.dart
+    │       │   ├── hold_rojekt_grades_test.dart
+    │       │   ├── list_item_categories_test.dart
+    │       │   ├── list_warehouses_test.dart
+    │       │   ├── manage_cost_centers_test.dart
+    │       │   ├── manage_items_test.dart
+    │       │   ├── manage_lots_test.dart
+    │       │   ├── manage_parties_test.dart
+    │       │   ├── search_item_aliases_test.dart
+    │       │   └── separate_item_identities_test.dart
+    │       ├── platform/
+    │       │   ├── arabic_errors_test.dart
+    │       │   ├── arabic_rtl_test.dart
+    │       │   ├── connection_health_test.dart
+    │       │   ├── navigation_shell_test.dart
+    │       │   ├── permission_actions_test.dart
+    │       │   ├── print_export_test.dart
+    │       │   ├── search_filters_test.dart
+    │       │   ├── section_dashboard_test.dart
+    │       │   └── section_identity_test.dart
+    │       ├── reporting/
+    │       │   ├── agricultural_costs_test.dart
+    │       │   ├── dashboard_kpis_test.dart
+    │       │   ├── equipment_usage_test.dart
+    │       │   ├── executive_reports_test.dart
+    │       │   ├── export_reports_test.dart
+    │       │   ├── finance_expenses_test.dart
+    │       │   ├── item_movement_test.dart
+    │       │   ├── nesba_recovered_test.dart
+    │       │   ├── party_activity_test.dart
+    │       │   ├── peeling_production_test.dart
+    │       │   ├── production_costs_test.dart
+    │       │   ├── production_loss_test.dart
+    │       │   ├── purchase_sales_test.dart
+    │       │   ├── receipts_issues_test.dart
+    │       │   ├── sorting_production_test.dart
+    │       │   ├── stock_counts_test.dart
+    │       │   ├── stock_transfers_test.dart
+    │       │   ├── transport_trips_test.dart
+    │       │   ├── warehouse_balances_test.dart
+    │       │   └── work_units_test.dart
+    │       ├── system/
+    │       │   ├── approval_notifications_test.dart
+    │       │   ├── low_stock_alerts_test.dart
+    │       │   ├── manage_settings_test.dart
+    │       │   ├── number_documents_test.dart
+    │       │   └── view_audit_log_test.dart
+    │       └── trading/
+    │           ├── configure_invoice_template_test.dart
+    │           ├── create_purchase_test.dart
+    │           ├── create_sale_test.dart
+    │           ├── hold_automatic_receivables_test.dart
+    │           └── snapshot_party_test.dart
+    ├── analysis_options.yaml
+    └── pubspec.yaml

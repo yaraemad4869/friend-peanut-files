@@ -1,0 +1,27 @@
+flowchart TD
+ A(["Start user action"]) --> B["Authenticate session and trusted access channel"]
+ B --> C{"Permission, scope and device allowed?"}
+ C -- No --> Deny["401 or 403; log safe security event"] --> End(["End"])
+ C -- Yes --> D["Validate DTO, decimal precision and business policy"]
+ D --> V{"Valid?"}
+ V -- No --> Invalid["422 or POLICY_PENDING; no write"] --> End
+ V -- Yes --> Tx["Begin database transaction"]
+ Tx --> K["Reserve user + concrete route + idempotency key"]
+ K --> Replay{"Completed request with same hash?"}
+ Replay -- Yes --> Return["Finish transaction, return saved success after authorization"] --> End
+ Replay -- Different hash --> Conflict["409 IDEMPOTENCY_CONFLICT; rollback"] --> End
+ Replay -- New --> Lock["Lock document then affected balances in sorted order"]
+ Lock --> State{"APPROVED and expected version?"}
+ State -- No --> Rollback["Rollback, classify error, no partial write"] --> End
+ State -- Yes --> Rules["Check units, availability and special permissions"]
+ Rules --> OK{"All invariants satisfied?"}
+ OK -- No --> Rollback
+ OK -- Yes --> Write["Write batch and signed ledger; update balance cache"]
+ Write --> Header["Set POSTED; increment version; append audit event"]
+ Header --> Save["Save successful response in idempotency row"]
+ Save --> Commit{"Commit succeeds?"}
+ Commit -- No --> Rollback
+ Commit -- Yes --> Http["Return success and effectiveStatus"]
+ Http --> Lost{"HTTP response lost?"}
+ Lost -- Yes --> Retry["Client retries same key and same payload"] --> B
+ Lost -- No --> End

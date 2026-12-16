@@ -1,0 +1,1184 @@
+﻿path,owner,sprint,kind,status,features,purpose
+.editorconfig,Mayar,S0,planned-code,PLANNED,,Shared quality or migration setup; review before merge.
+.github/workflows/backend-ci.yml,Emad,S0,planned-code,PLANNED,,Shared quality or migration setup; review before merge.
+.github/workflows/flutter-ci.yml,Ayman,S0,planned-code,PLANNED,,Shared quality or migration setup; review before merge.
+backend/Directory.Build.props,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/Directory.Packages.props,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/FriendPeanut.sln,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Abstractions/ICurrentUser.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Abstractions/IDeviceIdentityResolver.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Abstractions/IIdempotencyStore.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Abstractions/IStockRepository.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Abstractions/IUnitOfWork.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Behaviors/ValidationBehavior.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Common/Pagination/PagedQuery.cs,Mayar,S0,planned-code,PLANNED,UI-06,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Common/Result.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Features/Agriculture/GetAgriculturalCosts/GetAgriculturalCostsHandler.cs,Yara,S6,planned-code,PLANNED,AGR-11,Implementation or support of AGR-11
+backend/src/FriendPeanut.Application/Features/Agriculture/GetAgriculturalCosts/GetAgriculturalCostsQuery.cs,Yara,S6,planned-code,PLANNED,AGR-11,Implementation or support of AGR-11
+backend/src/FriendPeanut.Application/Features/Agriculture/GetAgriculturalCosts/GetAgriculturalCostsValidator.cs,Yara,S6,planned-code,PLANNED,AGR-11,Implementation or support of AGR-11
+backend/src/FriendPeanut.Application/Features/Agriculture/GetAgriculturalStock/GetAgriculturalStockHandler.cs,Yara,S6,planned-code,PLANNED,AGR-01,Implementation or support of AGR-01
+backend/src/FriendPeanut.Application/Features/Agriculture/GetAgriculturalStock/GetAgriculturalStockQuery.cs,Yara,S6,planned-code,PLANNED,AGR-01,Implementation or support of AGR-01
+backend/src/FriendPeanut.Application/Features/Agriculture/GetAgriculturalStock/GetAgriculturalStockValidator.cs,Yara,S6,planned-code,PLANNED,AGR-01,Implementation or support of AGR-01
+backend/src/FriendPeanut.Application/Features/Agriculture/IssueStageInputs/IssueStageInputsCommand.cs,Yara,S6,planned-code,PLANNED,AGR-05,Implementation or support of AGR-05
+backend/src/FriendPeanut.Application/Features/Agriculture/IssueStageInputs/IssueStageInputsHandler.cs,Yara,S6,planned-code,PLANNED,AGR-05,Implementation or support of AGR-05
+backend/src/FriendPeanut.Application/Features/Agriculture/IssueStageInputs/IssueStageInputsValidator.cs,Yara,S6,planned-code,PLANNED,AGR-05,Implementation or support of AGR-05
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageAgriculturalCash/ManageAgriculturalCashCommand.cs,Yara,S6,planned-code,PLANNED,AGR-08,Implementation or support of AGR-08
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageAgriculturalCash/ManageAgriculturalCashHandler.cs,Yara,S6,planned-code,PLANNED,AGR-08,Implementation or support of AGR-08
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageAgriculturalCash/ManageAgriculturalCashValidator.cs,Yara,S6,planned-code,PLANNED,AGR-08,Implementation or support of AGR-08
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageAgriculturalStages/ManageAgriculturalStagesCommand.cs,Yara,S6,planned-code,PLANNED,AGR-04,Implementation or support of AGR-04
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageAgriculturalStages/ManageAgriculturalStagesHandler.cs,Yara,S6,planned-code,PLANNED,AGR-04,Implementation or support of AGR-04
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageAgriculturalStages/ManageAgriculturalStagesValidator.cs,Yara,S6,planned-code,PLANNED,AGR-04,Implementation or support of AGR-04
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageEquipment/ManageEquipmentCommand.cs,Yara,S6,planned-code,PLANNED,AGR-06,Implementation or support of AGR-06
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageEquipment/ManageEquipmentHandler.cs,Yara,S6,planned-code,PLANNED,AGR-06,Implementation or support of AGR-06
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageEquipment/ManageEquipmentValidator.cs,Yara,S6,planned-code,PLANNED,AGR-06,Implementation or support of AGR-06
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageSeasons/ManageSeasonsCommand.cs,Yara,S6,planned-code,PLANNED,AGR-02,Implementation or support of AGR-02
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageSeasons/ManageSeasonsHandler.cs,Yara,S6,planned-code,PLANNED,AGR-02,Implementation or support of AGR-02
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageSeasons/ManageSeasonsValidator.cs,Yara,S6,planned-code,PLANNED,AGR-02,Implementation or support of AGR-02
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageTransport/ManageTransportCommand.cs,Yara,S6,planned-code,PLANNED,AGR-09,Implementation or support of AGR-09
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageTransport/ManageTransportHandler.cs,Yara,S6,planned-code,PLANNED,AGR-09,Implementation or support of AGR-09
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageTransport/ManageTransportValidator.cs,Yara,S6,planned-code,PLANNED,AGR-09,Implementation or support of AGR-09
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageWorkUnits/ManageWorkUnitsCommand.cs,Yara,S6,planned-code,PLANNED,AGR-03,Implementation or support of AGR-03
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageWorkUnits/ManageWorkUnitsHandler.cs,Yara,S6,planned-code,PLANNED,AGR-03,Implementation or support of AGR-03
+backend/src/FriendPeanut.Application/Features/Agriculture/ManageWorkUnits/ManageWorkUnitsValidator.cs,Yara,S6,planned-code,PLANNED,AGR-03,Implementation or support of AGR-03
+backend/src/FriendPeanut.Application/Features/Agriculture/ReceiveHarvest/ReceiveHarvestCommand.cs,Yara,S6,planned-code,PLANNED,AGR-10,Implementation or support of AGR-10
+backend/src/FriendPeanut.Application/Features/Agriculture/ReceiveHarvest/ReceiveHarvestHandler.cs,Yara,S6,planned-code,PLANNED,AGR-10,Implementation or support of AGR-10
+backend/src/FriendPeanut.Application/Features/Agriculture/ReceiveHarvest/ReceiveHarvestValidator.cs,Yara,S6,planned-code,PLANNED,AGR-10,Implementation or support of AGR-10
+backend/src/FriendPeanut.Application/Features/Agriculture/RecordEquipmentUsage/RecordEquipmentUsageCommand.cs,Yara,S6,planned-code,PLANNED,AGR-07,Implementation or support of AGR-07
+backend/src/FriendPeanut.Application/Features/Agriculture/RecordEquipmentUsage/RecordEquipmentUsageHandler.cs,Yara,S6,planned-code,PLANNED,AGR-07,Implementation or support of AGR-07
+backend/src/FriendPeanut.Application/Features/Agriculture/RecordEquipmentUsage/RecordEquipmentUsageValidator.cs,Yara,S6,planned-code,PLANNED,AGR-07,Implementation or support of AGR-07
+backend/src/FriendPeanut.Application/Features/Finance/GetActivityCosts/GetActivityCostsHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-04,Implementation or support of FIN-04
+backend/src/FriendPeanut.Application/Features/Finance/GetActivityCosts/GetActivityCostsQuery.cs,Mayar,S7,planned-code,PLANNED,FIN-04,Implementation or support of FIN-04
+backend/src/FriendPeanut.Application/Features/Finance/GetActivityCosts/GetActivityCostsValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-04,Implementation or support of FIN-04
+backend/src/FriendPeanut.Application/Features/Finance/GetPartyStatements/GetPartyStatementsHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-02,Implementation or support of FIN-02
+backend/src/FriendPeanut.Application/Features/Finance/GetPartyStatements/GetPartyStatementsQuery.cs,Mayar,S7,planned-code,PLANNED,FIN-02,Implementation or support of FIN-02
+backend/src/FriendPeanut.Application/Features/Finance/GetPartyStatements/GetPartyStatementsValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-02,Implementation or support of FIN-02
+backend/src/FriendPeanut.Application/Features/Finance/HoldAutomaticPosting/HoldAutomaticPostingCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-09,Implementation or support of FIN-09
+backend/src/FriendPeanut.Application/Features/Finance/HoldAutomaticPosting/HoldAutomaticPostingHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-09,Implementation or support of FIN-09
+backend/src/FriendPeanut.Application/Features/Finance/HoldAutomaticPosting/HoldAutomaticPostingValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-09,Implementation or support of FIN-09
+backend/src/FriendPeanut.Application/Features/Finance/ManageCashBankAccounts/ManageCashBankAccountsCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-01,Implementation or support of FIN-01
+backend/src/FriendPeanut.Application/Features/Finance/ManageCashBankAccounts/ManageCashBankAccountsHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-01,Implementation or support of FIN-01
+backend/src/FriendPeanut.Application/Features/Finance/ManageCashBankAccounts/ManageCashBankAccountsValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-01,Implementation or support of FIN-01
+backend/src/FriendPeanut.Application/Features/Finance/ManageChartOfAccounts/ManageChartOfAccountsCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-05,Implementation or support of FIN-05
+backend/src/FriendPeanut.Application/Features/Finance/ManageChartOfAccounts/ManageChartOfAccountsHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-05,Implementation or support of FIN-05
+backend/src/FriendPeanut.Application/Features/Finance/ManageChartOfAccounts/ManageChartOfAccountsValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-05,Implementation or support of FIN-05
+backend/src/FriendPeanut.Application/Features/Finance/ManageExpenses/ManageExpensesCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-03,Implementation or support of FIN-03
+backend/src/FriendPeanut.Application/Features/Finance/ManageExpenses/ManageExpensesHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-03,Implementation or support of FIN-03
+backend/src/FriendPeanut.Application/Features/Finance/ManageExpenses/ManageExpensesValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-03,Implementation or support of FIN-03
+backend/src/FriendPeanut.Application/Features/Finance/PostJournal/PostJournalCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-06,Implementation or support of FIN-06
+backend/src/FriendPeanut.Application/Features/Finance/PostJournal/PostJournalHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-06,Implementation or support of FIN-06
+backend/src/FriendPeanut.Application/Features/Finance/PostJournal/PostJournalValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-06,Implementation or support of FIN-06
+backend/src/FriendPeanut.Application/Features/Finance/ReverseJournal/ReverseJournalCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-07,Implementation or support of FIN-07
+backend/src/FriendPeanut.Application/Features/Finance/ReverseJournal/ReverseJournalHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-07,Implementation or support of FIN-07
+backend/src/FriendPeanut.Application/Features/Finance/ReverseJournal/ReverseJournalValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-07,Implementation or support of FIN-07
+backend/src/FriendPeanut.Application/Features/Finance/SettleOpenItems/SettleOpenItemsCommand.cs,Mayar,S7,planned-code,PLANNED,FIN-08,Implementation or support of FIN-08
+backend/src/FriendPeanut.Application/Features/Finance/SettleOpenItems/SettleOpenItemsHandler.cs,Mayar,S7,planned-code,PLANNED,FIN-08,Implementation or support of FIN-08
+backend/src/FriendPeanut.Application/Features/Finance/SettleOpenItems/SettleOpenItemsValidator.cs,Mayar,S7,planned-code,PLANNED,FIN-08,Implementation or support of FIN-08
+backend/src/FriendPeanut.Application/Features/Identity/AssignFactoryOperators/AssignFactoryOperatorsCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-09,Implementation or support of AUTH-09
+backend/src/FriendPeanut.Application/Features/Identity/AssignFactoryOperators/AssignFactoryOperatorsHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-09,Implementation or support of AUTH-09
+backend/src/FriendPeanut.Application/Features/Identity/AssignFactoryOperators/AssignFactoryOperatorsValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-09,Implementation or support of AUTH-09
+backend/src/FriendPeanut.Application/Features/Identity/AuthenticateUser/AuthenticateUserCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-01,Implementation or support of AUTH-01
+backend/src/FriendPeanut.Application/Features/Identity/AuthenticateUser/AuthenticateUserHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-01,Implementation or support of AUTH-01
+backend/src/FriendPeanut.Application/Features/Identity/AuthenticateUser/AuthenticateUserValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-01,Implementation or support of AUTH-01
+backend/src/FriendPeanut.Application/Features/Identity/ChangeFirstPassword/ChangeFirstPasswordCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-02,Implementation or support of AUTH-02
+backend/src/FriendPeanut.Application/Features/Identity/ChangeFirstPassword/ChangeFirstPasswordHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-02,Implementation or support of AUTH-02
+backend/src/FriendPeanut.Application/Features/Identity/ChangeFirstPassword/ChangeFirstPasswordValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-02,Implementation or support of AUTH-02
+backend/src/FriendPeanut.Application/Features/Identity/ConfigureMainUsers/ConfigureMainUsersCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-10,Implementation or support of AUTH-10
+backend/src/FriendPeanut.Application/Features/Identity/ConfigureMainUsers/ConfigureMainUsersHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-10,Implementation or support of AUTH-10
+backend/src/FriendPeanut.Application/Features/Identity/ConfigureMainUsers/ConfigureMainUsersValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-10,Implementation or support of AUTH-10
+backend/src/FriendPeanut.Application/Features/Identity/EnforceScopes/EnforceScopesCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-08,Implementation or support of AUTH-08
+backend/src/FriendPeanut.Application/Features/Identity/EnforceScopes/EnforceScopesHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-08,Implementation or support of AUTH-08
+backend/src/FriendPeanut.Application/Features/Identity/EnforceScopes/EnforceScopesValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-08,Implementation or support of AUTH-08
+backend/src/FriendPeanut.Application/Features/Identity/EnrollAndVerifyMfa/EnrollAndVerifyMfaCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-05,Implementation or support of AUTH-05
+backend/src/FriendPeanut.Application/Features/Identity/EnrollAndVerifyMfa/EnrollAndVerifyMfaHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-05,Implementation or support of AUTH-05
+backend/src/FriendPeanut.Application/Features/Identity/EnrollAndVerifyMfa/EnrollAndVerifyMfaValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-05,Implementation or support of AUTH-05
+backend/src/FriendPeanut.Application/Features/Identity/GetMyProfile/GetMyProfileHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-11,Implementation or support of AUTH-11
+backend/src/FriendPeanut.Application/Features/Identity/GetMyProfile/GetMyProfileQuery.cs,Mayar,S1,planned-code,PLANNED,AUTH-11,Implementation or support of AUTH-11
+backend/src/FriendPeanut.Application/Features/Identity/GetMyProfile/GetMyProfileValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-11,Implementation or support of AUTH-11
+backend/src/FriendPeanut.Application/Features/Identity/LockAccountAndLoginHistory/LockAccountAndLoginHistoryCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-04,Implementation or support of AUTH-04
+backend/src/FriendPeanut.Application/Features/Identity/LockAccountAndLoginHistory/LockAccountAndLoginHistoryHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-04,Implementation or support of AUTH-04
+backend/src/FriendPeanut.Application/Features/Identity/LockAccountAndLoginHistory/LockAccountAndLoginHistoryValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-04,Implementation or support of AUTH-04
+backend/src/FriendPeanut.Application/Features/Identity/ManageAccountStatus/ManageAccountStatusCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-03,Implementation or support of AUTH-03
+backend/src/FriendPeanut.Application/Features/Identity/ManageAccountStatus/ManageAccountStatusHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-03,Implementation or support of AUTH-03
+backend/src/FriendPeanut.Application/Features/Identity/ManageAccountStatus/ManageAccountStatusValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-03,Implementation or support of AUTH-03
+backend/src/FriendPeanut.Application/Features/Identity/ManageRoles/ManageRolesCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-07,Implementation or support of AUTH-07
+backend/src/FriendPeanut.Application/Features/Identity/ManageRoles/ManageRolesHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-07,Implementation or support of AUTH-07
+backend/src/FriendPeanut.Application/Features/Identity/ManageRoles/ManageRolesValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-07,Implementation or support of AUTH-07
+backend/src/FriendPeanut.Application/Features/Identity/RevokeSessions/RevokeSessionsCommand.cs,Mayar,S1,planned-code,PLANNED,AUTH-06,Implementation or support of AUTH-06
+backend/src/FriendPeanut.Application/Features/Identity/RevokeSessions/RevokeSessionsHandler.cs,Mayar,S1,planned-code,PLANNED,AUTH-06,Implementation or support of AUTH-06
+backend/src/FriendPeanut.Application/Features/Identity/RevokeSessions/RevokeSessionsValidator.cs,Mayar,S1,planned-code,PLANNED,AUTH-06,Implementation or support of AUTH-06
+backend/src/FriendPeanut.Application/Features/Inventory/AdjustStock/AdjustStockCommand.cs,Yara,S3,planned-code,PLANNED,INV-11,Implementation or support of INV-11
+backend/src/FriendPeanut.Application/Features/Inventory/AdjustStock/AdjustStockHandler.cs,Yara,S3,planned-code,PLANNED,INV-11,Implementation or support of INV-11
+backend/src/FriendPeanut.Application/Features/Inventory/AdjustStock/AdjustStockValidator.cs,Yara,S3,planned-code,PLANNED,INV-11,Implementation or support of INV-11
+backend/src/FriendPeanut.Application/Features/Inventory/AttachDocument/AttachDocumentCommand.cs,Yara,S3,planned-code,PLANNED,INV-20,Implementation or support of INV-20
+backend/src/FriendPeanut.Application/Features/Inventory/AttachDocument/AttachDocumentHandler.cs,Yara,S3,planned-code,PLANNED,INV-20,Implementation or support of INV-20
+backend/src/FriendPeanut.Application/Features/Inventory/AttachDocument/AttachDocumentValidator.cs,Yara,S3,planned-code,PLANNED,INV-20,Implementation or support of INV-20
+backend/src/FriendPeanut.Application/Features/Inventory/EnforceAvailability/EnforceAvailabilityCommand.cs,Emad,S2,planned-code,PLANNED,INV-15,Implementation or support of INV-15
+backend/src/FriendPeanut.Application/Features/Inventory/EnforceAvailability/EnforceAvailabilityHandler.cs,Emad,S2,planned-code,PLANNED,INV-15,Implementation or support of INV-15
+backend/src/FriendPeanut.Application/Features/Inventory/EnforceAvailability/EnforceAvailabilityValidator.cs,Emad,S2,planned-code,PLANNED,INV-15,Implementation or support of INV-15
+backend/src/FriendPeanut.Application/Features/Inventory/EnforceIdempotency/EnforceIdempotencyCommand.cs,Emad,S2,planned-code,PLANNED,INV-16,Implementation or support of INV-16
+backend/src/FriendPeanut.Application/Features/Inventory/EnforceIdempotency/EnforceIdempotencyHandler.cs,Emad,S2,planned-code,PLANNED,INV-16,Implementation or support of INV-16
+backend/src/FriendPeanut.Application/Features/Inventory/EnforceIdempotency/EnforceIdempotencyValidator.cs,Emad,S2,planned-code,PLANNED,INV-16,Implementation or support of INV-16
+backend/src/FriendPeanut.Application/Features/Inventory/FinalizeStockCount/FinalizeStockCountCommand.cs,Yara,S3,planned-code,PLANNED,INV-10,Implementation or support of INV-10
+backend/src/FriendPeanut.Application/Features/Inventory/FinalizeStockCount/FinalizeStockCountHandler.cs,Yara,S3,planned-code,PLANNED,INV-10,Implementation or support of INV-10
+backend/src/FriendPeanut.Application/Features/Inventory/FinalizeStockCount/FinalizeStockCountValidator.cs,Yara,S3,planned-code,PLANNED,INV-10,Implementation or support of INV-10
+backend/src/FriendPeanut.Application/Features/Inventory/GetStockBalances/GetStockBalancesHandler.cs,Emad,S2,planned-code,PLANNED,INV-17,Implementation or support of INV-17
+backend/src/FriendPeanut.Application/Features/Inventory/GetStockBalances/GetStockBalancesQuery.cs,Emad,S2,planned-code,PLANNED,INV-17,Implementation or support of INV-17
+backend/src/FriendPeanut.Application/Features/Inventory/GetStockBalances/GetStockBalancesValidator.cs,Emad,S2,planned-code,PLANNED,INV-17,Implementation or support of INV-17
+backend/src/FriendPeanut.Application/Features/Inventory/GetStockLedger/GetStockLedgerHandler.cs,Emad,S2,planned-code,PLANNED,INV-18,Implementation or support of INV-18
+backend/src/FriendPeanut.Application/Features/Inventory/GetStockLedger/GetStockLedgerQuery.cs,Emad,S2,planned-code,PLANNED,INV-18,Implementation or support of INV-18
+backend/src/FriendPeanut.Application/Features/Inventory/GetStockLedger/GetStockLedgerValidator.cs,Emad,S2,planned-code,PLANNED,INV-18,Implementation or support of INV-18
+backend/src/FriendPeanut.Application/Features/Inventory/IssueAgriculture/IssueAgricultureCommand.cs,Emad,S2,planned-code,PLANNED,INV-06,Implementation or support of INV-06
+backend/src/FriendPeanut.Application/Features/Inventory/IssueAgriculture/IssueAgricultureHandler.cs,Emad,S2,planned-code,PLANNED,INV-06,Implementation or support of INV-06
+backend/src/FriendPeanut.Application/Features/Inventory/IssueAgriculture/IssueAgricultureValidator.cs,Emad,S2,planned-code,PLANNED,INV-06,Implementation or support of INV-06
+backend/src/FriendPeanut.Application/Features/Inventory/IssueProduction/IssueProductionCommand.cs,Emad,S2,planned-code,PLANNED,INV-05,Implementation or support of INV-05
+backend/src/FriendPeanut.Application/Features/Inventory/IssueProduction/IssueProductionHandler.cs,Emad,S2,planned-code,PLANNED,INV-05,Implementation or support of INV-05
+backend/src/FriendPeanut.Application/Features/Inventory/IssueProduction/IssueProductionValidator.cs,Emad,S2,planned-code,PLANNED,INV-05,Implementation or support of INV-05
+backend/src/FriendPeanut.Application/Features/Inventory/IssueSales/IssueSalesCommand.cs,Emad,S2,planned-code,PLANNED,INV-07,Implementation or support of INV-07
+backend/src/FriendPeanut.Application/Features/Inventory/IssueSales/IssueSalesHandler.cs,Emad,S2,planned-code,PLANNED,INV-07,Implementation or support of INV-07
+backend/src/FriendPeanut.Application/Features/Inventory/IssueSales/IssueSalesValidator.cs,Emad,S2,planned-code,PLANNED,INV-07,Implementation or support of INV-07
+backend/src/FriendPeanut.Application/Features/Inventory/MoveIntermediateStock/MoveIntermediateStockCommand.cs,Emad,S2,planned-code,PLANNED,INV-12,Implementation or support of INV-12
+backend/src/FriendPeanut.Application/Features/Inventory/MoveIntermediateStock/MoveIntermediateStockHandler.cs,Emad,S2,planned-code,PLANNED,INV-12,Implementation or support of INV-12
+backend/src/FriendPeanut.Application/Features/Inventory/MoveIntermediateStock/MoveIntermediateStockValidator.cs,Emad,S2,planned-code,PLANNED,INV-12,Implementation or support of INV-12
+backend/src/FriendPeanut.Application/Features/Inventory/PostOpeningBalance/PostOpeningBalanceCommand.cs,Emad,S2,planned-code,PLANNED,INV-01,Implementation or support of INV-01
+backend/src/FriendPeanut.Application/Features/Inventory/PostOpeningBalance/PostOpeningBalanceHandler.cs,Emad,S2,planned-code,PLANNED,INV-01,Implementation or support of INV-01
+backend/src/FriendPeanut.Application/Features/Inventory/PostOpeningBalance/PostOpeningBalanceValidator.cs,Emad,S2,planned-code,PLANNED,INV-01,Implementation or support of INV-01
+backend/src/FriendPeanut.Application/Features/Inventory/PrintStockDocument/PrintStockDocumentCommand.cs,Yara,S3,planned-code,PLANNED,INV-19,Implementation or support of INV-19
+backend/src/FriendPeanut.Application/Features/Inventory/PrintStockDocument/PrintStockDocumentHandler.cs,Yara,S3,planned-code,PLANNED,INV-19,Implementation or support of INV-19
+backend/src/FriendPeanut.Application/Features/Inventory/PrintStockDocument/PrintStockDocumentValidator.cs,Yara,S3,planned-code,PLANNED,INV-19,Implementation or support of INV-19
+backend/src/FriendPeanut.Application/Features/Inventory/ReceiveHarvest/ReceiveHarvestCommand.cs,Emad,S2,planned-code,PLANNED,INV-03,Implementation or support of INV-03
+backend/src/FriendPeanut.Application/Features/Inventory/ReceiveHarvest/ReceiveHarvestHandler.cs,Emad,S2,planned-code,PLANNED,INV-03,Implementation or support of INV-03
+backend/src/FriendPeanut.Application/Features/Inventory/ReceiveHarvest/ReceiveHarvestValidator.cs,Emad,S2,planned-code,PLANNED,INV-03,Implementation or support of INV-03
+backend/src/FriendPeanut.Application/Features/Inventory/ReceiveProduction/ReceiveProductionCommand.cs,Emad,S2,planned-code,PLANNED,INV-04,Implementation or support of INV-04
+backend/src/FriendPeanut.Application/Features/Inventory/ReceiveProduction/ReceiveProductionHandler.cs,Emad,S2,planned-code,PLANNED,INV-04,Implementation or support of INV-04
+backend/src/FriendPeanut.Application/Features/Inventory/ReceiveProduction/ReceiveProductionValidator.cs,Emad,S2,planned-code,PLANNED,INV-04,Implementation or support of INV-04
+backend/src/FriendPeanut.Application/Features/Inventory/ReceivePurchase/ReceivePurchaseCommand.cs,Emad,S2,planned-code,PLANNED,INV-02,Implementation or support of INV-02
+backend/src/FriendPeanut.Application/Features/Inventory/ReceivePurchase/ReceivePurchaseHandler.cs,Emad,S2,planned-code,PLANNED,INV-02,Implementation or support of INV-02
+backend/src/FriendPeanut.Application/Features/Inventory/ReceivePurchase/ReceivePurchaseValidator.cs,Emad,S2,planned-code,PLANNED,INV-02,Implementation or support of INV-02
+backend/src/FriendPeanut.Application/Features/Inventory/ReturnStock/ReturnStockCommand.cs,Yara,S3,planned-code,PLANNED,INV-09,Implementation or support of INV-09
+backend/src/FriendPeanut.Application/Features/Inventory/ReturnStock/ReturnStockHandler.cs,Yara,S3,planned-code,PLANNED,INV-09,Implementation or support of INV-09
+backend/src/FriendPeanut.Application/Features/Inventory/ReturnStock/ReturnStockValidator.cs,Yara,S3,planned-code,PLANNED,INV-09,Implementation or support of INV-09
+backend/src/FriendPeanut.Application/Features/Inventory/ReverseStockDocument/ReverseStockDocumentCommand.cs,Yara,S3,planned-code,PLANNED,INV-13,Implementation or support of INV-13
+backend/src/FriendPeanut.Application/Features/Inventory/ReverseStockDocument/ReverseStockDocumentHandler.cs,Yara,S3,planned-code,PLANNED,INV-13,Implementation or support of INV-13
+backend/src/FriendPeanut.Application/Features/Inventory/ReverseStockDocument/ReverseStockDocumentValidator.cs,Yara,S3,planned-code,PLANNED,INV-13,Implementation or support of INV-13
+backend/src/FriendPeanut.Application/Features/Inventory/TransferStock/TransferStockCommand.cs,Emad,S3,planned-code,PLANNED,INV-08,Implementation or support of INV-08
+backend/src/FriendPeanut.Application/Features/Inventory/TransferStock/TransferStockHandler.cs,Emad,S3,planned-code,PLANNED,INV-08,Implementation or support of INV-08
+backend/src/FriendPeanut.Application/Features/Inventory/TransferStock/TransferStockValidator.cs,Emad,S3,planned-code,PLANNED,INV-08,Implementation or support of INV-08
+backend/src/FriendPeanut.Application/Features/Inventory/TransitionStockDocument/TransitionStockDocumentCommand.cs,Emad,S2,planned-code,PLANNED,INV-14,Implementation or support of INV-14
+backend/src/FriendPeanut.Application/Features/Inventory/TransitionStockDocument/TransitionStockDocumentHandler.cs,Emad,S2,planned-code,PLANNED,INV-14,Implementation or support of INV-14
+backend/src/FriendPeanut.Application/Features/Inventory/TransitionStockDocument/TransitionStockDocumentValidator.cs,Emad,S2,planned-code,PLANNED,INV-14,Implementation or support of INV-14
+backend/src/FriendPeanut.Application/Features/Manufacturing/CreateReprocessingOrder/CreateReprocessingOrderCommand.cs,Emad,S5,planned-code,PLANNED,F2-08,Implementation or support of F2-08
+backend/src/FriendPeanut.Application/Features/Manufacturing/CreateReprocessingOrder/CreateReprocessingOrderHandler.cs,Emad,S5,planned-code,PLANNED,F2-08,Implementation or support of F2-08
+backend/src/FriendPeanut.Application/Features/Manufacturing/CreateReprocessingOrder/CreateReprocessingOrderValidator.cs,Emad,S5,planned-code,PLANNED,F2-08,Implementation or support of F2-08
+backend/src/FriendPeanut.Application/Features/Manufacturing/CreateSortingOrder/CreateSortingOrderCommand.cs,Yara,S4,planned-code,PLANNED,F1-01,Implementation or support of F1-01
+backend/src/FriendPeanut.Application/Features/Manufacturing/CreateSortingOrder/CreateSortingOrderHandler.cs,Yara,S4,planned-code,PLANNED,F1-01,Implementation or support of F1-01
+backend/src/FriendPeanut.Application/Features/Manufacturing/CreateSortingOrder/CreateSortingOrderValidator.cs,Yara,S4,planned-code,PLANNED,F1-01,Implementation or support of F1-01
+backend/src/FriendPeanut.Application/Features/Manufacturing/GetProductionChain/GetProductionChainHandler.cs,Emad,S5,planned-code,PLANNED,F2-10,Implementation or support of F2-10
+backend/src/FriendPeanut.Application/Features/Manufacturing/GetProductionChain/GetProductionChainQuery.cs,Emad,S5,planned-code,PLANNED,F2-10,Implementation or support of F2-10
+backend/src/FriendPeanut.Application/Features/Manufacturing/GetProductionChain/GetProductionChainValidator.cs,Emad,S5,planned-code,PLANNED,F2-10,Implementation or support of F2-10
+backend/src/FriendPeanut.Application/Features/Manufacturing/PostSortingOrder/PostSortingOrderCommand.cs,Yara,S4,planned-code,PLANNED,F1-07,Implementation or support of F1-07
+backend/src/FriendPeanut.Application/Features/Manufacturing/PostSortingOrder/PostSortingOrderHandler.cs,Yara,S4,planned-code,PLANNED,F1-07,Implementation or support of F1-07
+backend/src/FriendPeanut.Application/Features/Manufacturing/PostSortingOrder/PostSortingOrderValidator.cs,Yara,S4,planned-code,PLANNED,F1-07,Implementation or support of F1-07
+backend/src/FriendPeanut.Application/Features/Manufacturing/PreventDoubleCounting/PreventDoubleCountingCommand.cs,Emad,S5,planned-code,PLANNED,F2-09,Implementation or support of F2-09
+backend/src/FriendPeanut.Application/Features/Manufacturing/PreventDoubleCounting/PreventDoubleCountingHandler.cs,Emad,S5,planned-code,PLANNED,F2-09,Implementation or support of F2-09
+backend/src/FriendPeanut.Application/Features/Manufacturing/PreventDoubleCounting/PreventDoubleCountingValidator.cs,Emad,S5,planned-code,PLANNED,F2-09,Implementation or support of F2-09
+backend/src/FriendPeanut.Application/Features/Manufacturing/ReconcileSortingOrder/ReconcileSortingOrderCommand.cs,Yara,S4,planned-code,PLANNED,F1-04,Implementation or support of F1-04
+backend/src/FriendPeanut.Application/Features/Manufacturing/ReconcileSortingOrder/ReconcileSortingOrderHandler.cs,Yara,S4,planned-code,PLANNED,F1-04,Implementation or support of F1-04
+backend/src/FriendPeanut.Application/Features/Manufacturing/ReconcileSortingOrder/ReconcileSortingOrderValidator.cs,Yara,S4,planned-code,PLANNED,F1-04,Implementation or support of F1-04
+backend/src/FriendPeanut.Application/Features/Manufacturing/ReconcileStage/ReconcileStageCommand.cs,Emad,S5,planned-code,PLANNED,F2-11,Implementation or support of F2-11
+backend/src/FriendPeanut.Application/Features/Manufacturing/ReconcileStage/ReconcileStageHandler.cs,Emad,S5,planned-code,PLANNED,F2-11,Implementation or support of F2-11
+backend/src/FriendPeanut.Application/Features/Manufacturing/ReconcileStage/ReconcileStageValidator.cs,Emad,S5,planned-code,PLANNED,F2-11,Implementation or support of F2-11
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordOvenStage/RecordOvenStageCommand.cs,Emad,S5,planned-code,PLANNED,F2-02,Implementation or support of F2-02
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordOvenStage/RecordOvenStageHandler.cs,Emad,S5,planned-code,PLANNED,F2-02,Implementation or support of F2-02
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordOvenStage/RecordOvenStageValidator.cs,Emad,S5,planned-code,PLANNED,F2-02,Implementation or support of F2-02
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordPeelingCosts/RecordPeelingCostsCommand.cs,Emad,S5,planned-code,PLANNED,F2-12,Implementation or support of F2-12
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordPeelingCosts/RecordPeelingCostsHandler.cs,Emad,S5,planned-code,PLANNED,F2-12,Implementation or support of F2-12
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordPeelingCosts/RecordPeelingCostsValidator.cs,Emad,S5,planned-code,PLANNED,F2-12,Implementation or support of F2-12
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordPeelingStage/RecordPeelingStageCommand.cs,Emad,S5,planned-code,PLANNED,F2-03,Implementation or support of F2-03
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordPeelingStage/RecordPeelingStageHandler.cs,Emad,S5,planned-code,PLANNED,F2-03,Implementation or support of F2-03
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordPeelingStage/RecordPeelingStageValidator.cs,Emad,S5,planned-code,PLANNED,F2-03,Implementation or support of F2-03
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSecondSort/RecordSecondSortCommand.cs,Emad,S5,planned-code,PLANNED,F2-07,Implementation or support of F2-07
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSecondSort/RecordSecondSortHandler.cs,Emad,S5,planned-code,PLANNED,F2-07,Implementation or support of F2-07
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSecondSort/RecordSecondSortValidator.cs,Emad,S5,planned-code,PLANNED,F2-07,Implementation or support of F2-07
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingCosts/RecordSortingCostsCommand.cs,Yara,S4,planned-code,PLANNED,F1-06,Implementation or support of F1-06
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingCosts/RecordSortingCostsHandler.cs,Yara,S4,planned-code,PLANNED,F1-06,Implementation or support of F1-06
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingCosts/RecordSortingCostsValidator.cs,Yara,S4,planned-code,PLANNED,F1-06,Implementation or support of F1-06
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingInputs/RecordSortingInputsCommand.cs,Yara,S4,planned-code,PLANNED,F1-02,Implementation or support of F1-02
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingInputs/RecordSortingInputsHandler.cs,Yara,S4,planned-code,PLANNED,F1-02,Implementation or support of F1-02
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingInputs/RecordSortingInputsValidator.cs,Yara,S4,planned-code,PLANNED,F1-02,Implementation or support of F1-02
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingLoss/RecordSortingLossCommand.cs,Yara,S4,planned-code,PLANNED,F1-05,Implementation or support of F1-05
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingLoss/RecordSortingLossHandler.cs,Yara,S4,planned-code,PLANNED,F1-05,Implementation or support of F1-05
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingLoss/RecordSortingLossValidator.cs,Yara,S4,planned-code,PLANNED,F1-05,Implementation or support of F1-05
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingOutputs/RecordSortingOutputsCommand.cs,Yara,S4,planned-code,PLANNED,F1-03,Implementation or support of F1-03
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingOutputs/RecordSortingOutputsHandler.cs,Yara,S4,planned-code,PLANNED,F1-03,Implementation or support of F1-03
+backend/src/FriendPeanut.Application/Features/Manufacturing/RecordSortingOutputs/RecordSortingOutputsValidator.cs,Yara,S4,planned-code,PLANNED,F1-03,Implementation or support of F1-03
+backend/src/FriendPeanut.Application/Features/Manufacturing/RouteNesbaDirect/RouteNesbaDirectCommand.cs,Emad,S5,planned-code,PLANNED,F2-04,Implementation or support of F2-04
+backend/src/FriendPeanut.Application/Features/Manufacturing/RouteNesbaDirect/RouteNesbaDirectHandler.cs,Emad,S5,planned-code,PLANNED,F2-04,Implementation or support of F2-04
+backend/src/FriendPeanut.Application/Features/Manufacturing/RouteNesbaDirect/RouteNesbaDirectValidator.cs,Emad,S5,planned-code,PLANNED,F2-04,Implementation or support of F2-04
+backend/src/FriendPeanut.Application/Features/Manufacturing/RouteNesbaStored/RouteNesbaStoredCommand.cs,Emad,S5,planned-code,PLANNED,F2-05,Implementation or support of F2-05
+backend/src/FriendPeanut.Application/Features/Manufacturing/RouteNesbaStored/RouteNesbaStoredHandler.cs,Emad,S5,planned-code,PLANNED,F2-05,Implementation or support of F2-05
+backend/src/FriendPeanut.Application/Features/Manufacturing/RouteNesbaStored/RouteNesbaStoredValidator.cs,Emad,S5,planned-code,PLANNED,F2-05,Implementation or support of F2-05
+backend/src/FriendPeanut.Application/Features/Manufacturing/SelectNesbaPath/SelectNesbaPathCommand.cs,Emad,S5,planned-code,PLANNED,F2-06,Implementation or support of F2-06
+backend/src/FriendPeanut.Application/Features/Manufacturing/SelectNesbaPath/SelectNesbaPathHandler.cs,Emad,S5,planned-code,PLANNED,F2-06,Implementation or support of F2-06
+backend/src/FriendPeanut.Application/Features/Manufacturing/SelectNesbaPath/SelectNesbaPathValidator.cs,Emad,S5,planned-code,PLANNED,F2-06,Implementation or support of F2-06
+backend/src/FriendPeanut.Application/Features/Manufacturing/SelectPeelingRawItem/SelectPeelingRawItemCommand.cs,Emad,S5,planned-code,PLANNED,F2-01,Implementation or support of F2-01
+backend/src/FriendPeanut.Application/Features/Manufacturing/SelectPeelingRawItem/SelectPeelingRawItemHandler.cs,Emad,S5,planned-code,PLANNED,F2-01,Implementation or support of F2-01
+backend/src/FriendPeanut.Application/Features/Manufacturing/SelectPeelingRawItem/SelectPeelingRawItemValidator.cs,Emad,S5,planned-code,PLANNED,F2-01,Implementation or support of F2-01
+backend/src/FriendPeanut.Application/Features/MasterData/ConvertQuantity/ConvertQuantityCommand.cs,Yara,S1,planned-code,PLANNED,MD-09,Implementation or support of MD-09
+backend/src/FriendPeanut.Application/Features/MasterData/ConvertQuantity/ConvertQuantityHandler.cs,Yara,S1,planned-code,PLANNED,MD-09,Implementation or support of MD-09
+backend/src/FriendPeanut.Application/Features/MasterData/ConvertQuantity/ConvertQuantityValidator.cs,Yara,S1,planned-code,PLANNED,MD-09,Implementation or support of MD-09
+backend/src/FriendPeanut.Application/Features/MasterData/CreateSeedItem/CreateSeedItemCommand.cs,Yara,S1,planned-code,PLANNED,MD-05,Implementation or support of MD-05
+backend/src/FriendPeanut.Application/Features/MasterData/CreateSeedItem/CreateSeedItemHandler.cs,Yara,S1,planned-code,PLANNED,MD-05,Implementation or support of MD-05
+backend/src/FriendPeanut.Application/Features/MasterData/CreateSeedItem/CreateSeedItemValidator.cs,Yara,S1,planned-code,PLANNED,MD-05,Implementation or support of MD-05
+backend/src/FriendPeanut.Application/Features/MasterData/DeactivateItem/DeactivateItemCommand.cs,Yara,S1,planned-code,PLANNED,MD-07,Implementation or support of MD-07
+backend/src/FriendPeanut.Application/Features/MasterData/DeactivateItem/DeactivateItemHandler.cs,Yara,S1,planned-code,PLANNED,MD-07,Implementation or support of MD-07
+backend/src/FriendPeanut.Application/Features/MasterData/DeactivateItem/DeactivateItemValidator.cs,Yara,S1,planned-code,PLANNED,MD-07,Implementation or support of MD-07
+backend/src/FriendPeanut.Application/Features/MasterData/HoldPendingUnits/HoldPendingUnitsCommand.cs,Yara,S1,planned-code,PLANNED,MD-10,Implementation or support of MD-10
+backend/src/FriendPeanut.Application/Features/MasterData/HoldPendingUnits/HoldPendingUnitsHandler.cs,Yara,S1,planned-code,PLANNED,MD-10,Implementation or support of MD-10
+backend/src/FriendPeanut.Application/Features/MasterData/HoldPendingUnits/HoldPendingUnitsValidator.cs,Yara,S1,planned-code,PLANNED,MD-10,Implementation or support of MD-10
+backend/src/FriendPeanut.Application/Features/MasterData/HoldRojektGrades/HoldRojektGradesCommand.cs,Yara,S1,planned-code,PLANNED,MD-06,Implementation or support of MD-06
+backend/src/FriendPeanut.Application/Features/MasterData/HoldRojektGrades/HoldRojektGradesHandler.cs,Yara,S1,planned-code,PLANNED,MD-06,Implementation or support of MD-06
+backend/src/FriendPeanut.Application/Features/MasterData/HoldRojektGrades/HoldRojektGradesValidator.cs,Yara,S1,planned-code,PLANNED,MD-06,Implementation or support of MD-06
+backend/src/FriendPeanut.Application/Features/MasterData/ListItemCategories/ListItemCategoriesHandler.cs,Yara,S1,planned-code,PLANNED,MD-02,Implementation or support of MD-02
+backend/src/FriendPeanut.Application/Features/MasterData/ListItemCategories/ListItemCategoriesQuery.cs,Yara,S1,planned-code,PLANNED,MD-02,Implementation or support of MD-02
+backend/src/FriendPeanut.Application/Features/MasterData/ListItemCategories/ListItemCategoriesValidator.cs,Yara,S1,planned-code,PLANNED,MD-02,Implementation or support of MD-02
+backend/src/FriendPeanut.Application/Features/MasterData/ListWarehouses/ListWarehousesHandler.cs,Yara,S1,planned-code,PLANNED,MD-08,Implementation or support of MD-08
+backend/src/FriendPeanut.Application/Features/MasterData/ListWarehouses/ListWarehousesQuery.cs,Yara,S1,planned-code,PLANNED,MD-08,Implementation or support of MD-08
+backend/src/FriendPeanut.Application/Features/MasterData/ListWarehouses/ListWarehousesValidator.cs,Yara,S1,planned-code,PLANNED,MD-08,Implementation or support of MD-08
+backend/src/FriendPeanut.Application/Features/MasterData/ManageCostCenters/ManageCostCentersCommand.cs,Yara,S1,planned-code,PLANNED,MD-12,Implementation or support of MD-12
+backend/src/FriendPeanut.Application/Features/MasterData/ManageCostCenters/ManageCostCentersHandler.cs,Yara,S1,planned-code,PLANNED,MD-12,Implementation or support of MD-12
+backend/src/FriendPeanut.Application/Features/MasterData/ManageCostCenters/ManageCostCentersValidator.cs,Yara,S1,planned-code,PLANNED,MD-12,Implementation or support of MD-12
+backend/src/FriendPeanut.Application/Features/MasterData/ManageItems/ManageItemsCommand.cs,Yara,S1,planned-code,PLANNED,MD-01,Implementation or support of MD-01
+backend/src/FriendPeanut.Application/Features/MasterData/ManageItems/ManageItemsHandler.cs,Yara,S1,planned-code,PLANNED,MD-01,Implementation or support of MD-01
+backend/src/FriendPeanut.Application/Features/MasterData/ManageItems/ManageItemsValidator.cs,Yara,S1,planned-code,PLANNED,MD-01,Implementation or support of MD-01
+backend/src/FriendPeanut.Application/Features/MasterData/ManageLots/ManageLotsCommand.cs,Yara,S1,planned-code,PLANNED,MD-13,Implementation or support of MD-13
+backend/src/FriendPeanut.Application/Features/MasterData/ManageLots/ManageLotsHandler.cs,Yara,S1,planned-code,PLANNED,MD-13,Implementation or support of MD-13
+backend/src/FriendPeanut.Application/Features/MasterData/ManageLots/ManageLotsValidator.cs,Yara,S1,planned-code,PLANNED,MD-13,Implementation or support of MD-13
+backend/src/FriendPeanut.Application/Features/MasterData/ManageParties/ManagePartiesCommand.cs,Yara,S1,planned-code,PLANNED,MD-11,Implementation or support of MD-11
+backend/src/FriendPeanut.Application/Features/MasterData/ManageParties/ManagePartiesHandler.cs,Yara,S1,planned-code,PLANNED,MD-11,Implementation or support of MD-11
+backend/src/FriendPeanut.Application/Features/MasterData/ManageParties/ManagePartiesValidator.cs,Yara,S1,planned-code,PLANNED,MD-11,Implementation or support of MD-11
+backend/src/FriendPeanut.Application/Features/MasterData/SearchItemAliases/SearchItemAliasesHandler.cs,Yara,S1,planned-code,PLANNED,MD-03,Implementation or support of MD-03
+backend/src/FriendPeanut.Application/Features/MasterData/SearchItemAliases/SearchItemAliasesQuery.cs,Yara,S1,planned-code,PLANNED,MD-03,Implementation or support of MD-03
+backend/src/FriendPeanut.Application/Features/MasterData/SearchItemAliases/SearchItemAliasesValidator.cs,Yara,S1,planned-code,PLANNED,MD-03,Implementation or support of MD-03
+backend/src/FriendPeanut.Application/Features/MasterData/SeparateItemIdentities/SeparateItemIdentitiesCommand.cs,Yara,S1,planned-code,PLANNED,MD-04,Implementation or support of MD-04
+backend/src/FriendPeanut.Application/Features/MasterData/SeparateItemIdentities/SeparateItemIdentitiesHandler.cs,Yara,S1,planned-code,PLANNED,MD-04,Implementation or support of MD-04
+backend/src/FriendPeanut.Application/Features/MasterData/SeparateItemIdentities/SeparateItemIdentitiesValidator.cs,Yara,S1,planned-code,PLANNED,MD-04,Implementation or support of MD-04
+backend/src/FriendPeanut.Application/Features/Operations/ImportLegacyData/ImportLegacyDataHandler.cs,Emad,S9,planned-code,PLANNED,OPS-05,Implementation or support of OPS-05
+backend/src/FriendPeanut.Application/Features/Reporting/AgriculturalCosts/AgriculturalCostsHandler.cs,Mayar,S8,planned-code,PLANNED,REP-11,Implementation or support of REP-11
+backend/src/FriendPeanut.Application/Features/Reporting/AgriculturalCosts/AgriculturalCostsQuery.cs,Mayar,S8,planned-code,PLANNED,REP-11,Implementation or support of REP-11
+backend/src/FriendPeanut.Application/Features/Reporting/AgriculturalCosts/AgriculturalCostsValidator.cs,Mayar,S8,planned-code,PLANNED,REP-11,Implementation or support of REP-11
+backend/src/FriendPeanut.Application/Features/Reporting/DashboardKpis/DashboardKpisHandler.cs,Emad,S8,planned-code,PLANNED,REP-19,Implementation or support of REP-19
+backend/src/FriendPeanut.Application/Features/Reporting/DashboardKpis/DashboardKpisQuery.cs,Emad,S8,planned-code,PLANNED,REP-19,Implementation or support of REP-19
+backend/src/FriendPeanut.Application/Features/Reporting/DashboardKpis/DashboardKpisValidator.cs,Emad,S8,planned-code,PLANNED,REP-19,Implementation or support of REP-19
+backend/src/FriendPeanut.Application/Features/Reporting/EquipmentUsage/EquipmentUsageHandler.cs,Emad,S8,planned-code,PLANNED,REP-13,Implementation or support of REP-13
+backend/src/FriendPeanut.Application/Features/Reporting/EquipmentUsage/EquipmentUsageQuery.cs,Emad,S8,planned-code,PLANNED,REP-13,Implementation or support of REP-13
+backend/src/FriendPeanut.Application/Features/Reporting/EquipmentUsage/EquipmentUsageValidator.cs,Emad,S8,planned-code,PLANNED,REP-13,Implementation or support of REP-13
+backend/src/FriendPeanut.Application/Features/Reporting/ExecutiveReports/ExecutiveReportsHandler.cs,Yara,S8,planned-code,PLANNED,REP-18,Implementation or support of REP-18
+backend/src/FriendPeanut.Application/Features/Reporting/ExecutiveReports/ExecutiveReportsQuery.cs,Yara,S8,planned-code,PLANNED,REP-18,Implementation or support of REP-18
+backend/src/FriendPeanut.Application/Features/Reporting/ExecutiveReports/ExecutiveReportsValidator.cs,Yara,S8,planned-code,PLANNED,REP-18,Implementation or support of REP-18
+backend/src/FriendPeanut.Application/Features/Reporting/ExportReports/ExportReportsHandler.cs,Mayar,S8,planned-code,PLANNED,"UI-07,REP-20",Implementation or support of UI-07
+backend/src/FriendPeanut.Application/Features/Reporting/ExportReports/ExportReportsQuery.cs,Mayar,S8,planned-code,PLANNED,REP-20,Implementation or support of REP-20
+backend/src/FriendPeanut.Application/Features/Reporting/ExportReports/ExportReportsValidator.cs,Mayar,S8,planned-code,PLANNED,REP-20,Implementation or support of REP-20
+backend/src/FriendPeanut.Application/Features/Reporting/FinanceExpenses/FinanceExpensesHandler.cs,Mayar,S8,planned-code,PLANNED,REP-17,Implementation or support of REP-17
+backend/src/FriendPeanut.Application/Features/Reporting/FinanceExpenses/FinanceExpensesQuery.cs,Mayar,S8,planned-code,PLANNED,REP-17,Implementation or support of REP-17
+backend/src/FriendPeanut.Application/Features/Reporting/FinanceExpenses/FinanceExpensesValidator.cs,Mayar,S8,planned-code,PLANNED,REP-17,Implementation or support of REP-17
+backend/src/FriendPeanut.Application/Features/Reporting/ItemMovement/ItemMovementHandler.cs,Mayar,S8,planned-code,PLANNED,REP-02,Implementation or support of REP-02
+backend/src/FriendPeanut.Application/Features/Reporting/ItemMovement/ItemMovementQuery.cs,Mayar,S8,planned-code,PLANNED,REP-02,Implementation or support of REP-02
+backend/src/FriendPeanut.Application/Features/Reporting/ItemMovement/ItemMovementValidator.cs,Mayar,S8,planned-code,PLANNED,REP-02,Implementation or support of REP-02
+backend/src/FriendPeanut.Application/Features/Reporting/NesbaRecovered/NesbaRecoveredHandler.cs,Yara,S8,planned-code,PLANNED,REP-09,Implementation or support of REP-09
+backend/src/FriendPeanut.Application/Features/Reporting/NesbaRecovered/NesbaRecoveredQuery.cs,Yara,S8,planned-code,PLANNED,REP-09,Implementation or support of REP-09
+backend/src/FriendPeanut.Application/Features/Reporting/NesbaRecovered/NesbaRecoveredValidator.cs,Yara,S8,planned-code,PLANNED,REP-09,Implementation or support of REP-09
+backend/src/FriendPeanut.Application/Features/Reporting/PartyActivity/PartyActivityHandler.cs,Yara,S8,planned-code,PLANNED,REP-15,Implementation or support of REP-15
+backend/src/FriendPeanut.Application/Features/Reporting/PartyActivity/PartyActivityQuery.cs,Yara,S8,planned-code,PLANNED,REP-15,Implementation or support of REP-15
+backend/src/FriendPeanut.Application/Features/Reporting/PartyActivity/PartyActivityValidator.cs,Yara,S8,planned-code,PLANNED,REP-15,Implementation or support of REP-15
+backend/src/FriendPeanut.Application/Features/Reporting/PeelingProduction/PeelingProductionHandler.cs,Emad,S8,planned-code,PLANNED,REP-07,Implementation or support of REP-07
+backend/src/FriendPeanut.Application/Features/Reporting/PeelingProduction/PeelingProductionQuery.cs,Emad,S8,planned-code,PLANNED,REP-07,Implementation or support of REP-07
+backend/src/FriendPeanut.Application/Features/Reporting/PeelingProduction/PeelingProductionValidator.cs,Emad,S8,planned-code,PLANNED,REP-07,Implementation or support of REP-07
+backend/src/FriendPeanut.Application/Features/Reporting/ProductionCosts/ProductionCostsHandler.cs,Emad,S8,planned-code,PLANNED,REP-10,Implementation or support of REP-10
+backend/src/FriendPeanut.Application/Features/Reporting/ProductionCosts/ProductionCostsQuery.cs,Emad,S8,planned-code,PLANNED,REP-10,Implementation or support of REP-10
+backend/src/FriendPeanut.Application/Features/Reporting/ProductionCosts/ProductionCostsValidator.cs,Emad,S8,planned-code,PLANNED,REP-10,Implementation or support of REP-10
+backend/src/FriendPeanut.Application/Features/Reporting/ProductionLoss/ProductionLossHandler.cs,Mayar,S8,planned-code,PLANNED,REP-08,Implementation or support of REP-08
+backend/src/FriendPeanut.Application/Features/Reporting/ProductionLoss/ProductionLossQuery.cs,Mayar,S8,planned-code,PLANNED,REP-08,Implementation or support of REP-08
+backend/src/FriendPeanut.Application/Features/Reporting/ProductionLoss/ProductionLossValidator.cs,Mayar,S8,planned-code,PLANNED,REP-08,Implementation or support of REP-08
+backend/src/FriendPeanut.Application/Features/Reporting/PurchaseSales/PurchaseSalesHandler.cs,Emad,S8,planned-code,PLANNED,REP-16,Implementation or support of REP-16
+backend/src/FriendPeanut.Application/Features/Reporting/PurchaseSales/PurchaseSalesQuery.cs,Emad,S8,planned-code,PLANNED,REP-16,Implementation or support of REP-16
+backend/src/FriendPeanut.Application/Features/Reporting/PurchaseSales/PurchaseSalesValidator.cs,Emad,S8,planned-code,PLANNED,REP-16,Implementation or support of REP-16
+backend/src/FriendPeanut.Application/Features/Reporting/ReceiptsIssues/ReceiptsIssuesHandler.cs,Yara,S8,planned-code,PLANNED,REP-03,Implementation or support of REP-03
+backend/src/FriendPeanut.Application/Features/Reporting/ReceiptsIssues/ReceiptsIssuesQuery.cs,Yara,S8,planned-code,PLANNED,REP-03,Implementation or support of REP-03
+backend/src/FriendPeanut.Application/Features/Reporting/ReceiptsIssues/ReceiptsIssuesValidator.cs,Yara,S8,planned-code,PLANNED,REP-03,Implementation or support of REP-03
+backend/src/FriendPeanut.Application/Features/Reporting/SortingProduction/SortingProductionHandler.cs,Yara,S8,planned-code,PLANNED,REP-06,Implementation or support of REP-06
+backend/src/FriendPeanut.Application/Features/Reporting/SortingProduction/SortingProductionQuery.cs,Yara,S8,planned-code,PLANNED,REP-06,Implementation or support of REP-06
+backend/src/FriendPeanut.Application/Features/Reporting/SortingProduction/SortingProductionValidator.cs,Yara,S8,planned-code,PLANNED,REP-06,Implementation or support of REP-06
+backend/src/FriendPeanut.Application/Features/Reporting/StockCounts/StockCountsHandler.cs,Mayar,S8,planned-code,PLANNED,REP-05,Implementation or support of REP-05
+backend/src/FriendPeanut.Application/Features/Reporting/StockCounts/StockCountsQuery.cs,Mayar,S8,planned-code,PLANNED,REP-05,Implementation or support of REP-05
+backend/src/FriendPeanut.Application/Features/Reporting/StockCounts/StockCountsValidator.cs,Mayar,S8,planned-code,PLANNED,REP-05,Implementation or support of REP-05
+backend/src/FriendPeanut.Application/Features/Reporting/StockTransfers/StockTransfersHandler.cs,Emad,S8,planned-code,PLANNED,REP-04,Implementation or support of REP-04
+backend/src/FriendPeanut.Application/Features/Reporting/StockTransfers/StockTransfersQuery.cs,Emad,S8,planned-code,PLANNED,REP-04,Implementation or support of REP-04
+backend/src/FriendPeanut.Application/Features/Reporting/StockTransfers/StockTransfersValidator.cs,Emad,S8,planned-code,PLANNED,REP-04,Implementation or support of REP-04
+backend/src/FriendPeanut.Application/Features/Reporting/TransportTrips/TransportTripsHandler.cs,Mayar,S8,planned-code,PLANNED,REP-14,Implementation or support of REP-14
+backend/src/FriendPeanut.Application/Features/Reporting/TransportTrips/TransportTripsQuery.cs,Mayar,S8,planned-code,PLANNED,REP-14,Implementation or support of REP-14
+backend/src/FriendPeanut.Application/Features/Reporting/TransportTrips/TransportTripsValidator.cs,Mayar,S8,planned-code,PLANNED,REP-14,Implementation or support of REP-14
+backend/src/FriendPeanut.Application/Features/Reporting/WarehouseBalances/WarehouseBalancesHandler.cs,Emad,S8,planned-code,PLANNED,REP-01,Implementation or support of REP-01
+backend/src/FriendPeanut.Application/Features/Reporting/WarehouseBalances/WarehouseBalancesQuery.cs,Emad,S8,planned-code,PLANNED,REP-01,Implementation or support of REP-01
+backend/src/FriendPeanut.Application/Features/Reporting/WarehouseBalances/WarehouseBalancesValidator.cs,Emad,S8,planned-code,PLANNED,REP-01,Implementation or support of REP-01
+backend/src/FriendPeanut.Application/Features/Reporting/WorkUnits/WorkUnitsHandler.cs,Yara,S8,planned-code,PLANNED,REP-12,Implementation or support of REP-12
+backend/src/FriendPeanut.Application/Features/Reporting/WorkUnits/WorkUnitsQuery.cs,Yara,S8,planned-code,PLANNED,REP-12,Implementation or support of REP-12
+backend/src/FriendPeanut.Application/Features/Reporting/WorkUnits/WorkUnitsValidator.cs,Yara,S8,planned-code,PLANNED,REP-12,Implementation or support of REP-12
+backend/src/FriendPeanut.Application/Features/System/ApprovalNotifications/ApprovalNotificationsCommand.cs,Mayar,S8,planned-code,PLANNED,SYS-01,Implementation or support of SYS-01
+backend/src/FriendPeanut.Application/Features/System/ApprovalNotifications/ApprovalNotificationsHandler.cs,Mayar,S8,planned-code,PLANNED,SYS-01,Implementation or support of SYS-01
+backend/src/FriendPeanut.Application/Features/System/ApprovalNotifications/ApprovalNotificationsValidator.cs,Mayar,S8,planned-code,PLANNED,SYS-01,Implementation or support of SYS-01
+backend/src/FriendPeanut.Application/Features/System/LowStockAlerts/LowStockAlertsCommand.cs,Mayar,S8,planned-code,PLANNED,SYS-02,Implementation or support of SYS-02
+backend/src/FriendPeanut.Application/Features/System/LowStockAlerts/LowStockAlertsHandler.cs,Mayar,S8,planned-code,PLANNED,SYS-02,Implementation or support of SYS-02
+backend/src/FriendPeanut.Application/Features/System/LowStockAlerts/LowStockAlertsValidator.cs,Mayar,S8,planned-code,PLANNED,SYS-02,Implementation or support of SYS-02
+backend/src/FriendPeanut.Application/Features/System/ManageSettings/ManageSettingsCommand.cs,Mayar,S8,planned-code,PLANNED,SYS-03,Implementation or support of SYS-03
+backend/src/FriendPeanut.Application/Features/System/ManageSettings/ManageSettingsHandler.cs,Mayar,S8,planned-code,PLANNED,SYS-03,Implementation or support of SYS-03
+backend/src/FriendPeanut.Application/Features/System/ManageSettings/ManageSettingsValidator.cs,Mayar,S8,planned-code,PLANNED,SYS-03,Implementation or support of SYS-03
+backend/src/FriendPeanut.Application/Features/System/ViewAuditLog/ViewAuditLogHandler.cs,Mayar,S8,planned-code,PLANNED,SYS-05,Implementation or support of SYS-05
+backend/src/FriendPeanut.Application/Features/System/ViewAuditLog/ViewAuditLogQuery.cs,Mayar,S8,planned-code,PLANNED,SYS-05,Implementation or support of SYS-05
+backend/src/FriendPeanut.Application/Features/System/ViewAuditLog/ViewAuditLogValidator.cs,Mayar,S8,planned-code,PLANNED,SYS-05,Implementation or support of SYS-05
+backend/src/FriendPeanut.Application/Features/Trading/ConfigureInvoiceTemplate/ConfigureInvoiceTemplateCommand.cs,Mayar,S3,planned-code,PLANNED,PS-05,Implementation or support of PS-05
+backend/src/FriendPeanut.Application/Features/Trading/ConfigureInvoiceTemplate/ConfigureInvoiceTemplateHandler.cs,Mayar,S3,planned-code,PLANNED,PS-05,Implementation or support of PS-05
+backend/src/FriendPeanut.Application/Features/Trading/ConfigureInvoiceTemplate/ConfigureInvoiceTemplateValidator.cs,Mayar,S3,planned-code,PLANNED,PS-05,Implementation or support of PS-05
+backend/src/FriendPeanut.Application/Features/Trading/CreatePurchase/CreatePurchaseCommand.cs,Mayar,S3,planned-code,PLANNED,PS-01,Implementation or support of PS-01
+backend/src/FriendPeanut.Application/Features/Trading/CreatePurchase/CreatePurchaseHandler.cs,Mayar,S3,planned-code,PLANNED,PS-01,Implementation or support of PS-01
+backend/src/FriendPeanut.Application/Features/Trading/CreatePurchase/CreatePurchaseValidator.cs,Mayar,S3,planned-code,PLANNED,PS-01,Implementation or support of PS-01
+backend/src/FriendPeanut.Application/Features/Trading/CreateSale/CreateSaleCommand.cs,Mayar,S3,planned-code,PLANNED,PS-02,Implementation or support of PS-02
+backend/src/FriendPeanut.Application/Features/Trading/CreateSale/CreateSaleHandler.cs,Mayar,S3,planned-code,PLANNED,PS-02,Implementation or support of PS-02
+backend/src/FriendPeanut.Application/Features/Trading/CreateSale/CreateSaleValidator.cs,Mayar,S3,planned-code,PLANNED,PS-02,Implementation or support of PS-02
+backend/src/FriendPeanut.Application/Features/Trading/HoldAutomaticReceivables/HoldAutomaticReceivablesCommand.cs,Mayar,S3,planned-code,PLANNED,PS-04,Implementation or support of PS-04
+backend/src/FriendPeanut.Application/Features/Trading/HoldAutomaticReceivables/HoldAutomaticReceivablesHandler.cs,Mayar,S3,planned-code,PLANNED,PS-04,Implementation or support of PS-04
+backend/src/FriendPeanut.Application/Features/Trading/HoldAutomaticReceivables/HoldAutomaticReceivablesValidator.cs,Mayar,S3,planned-code,PLANNED,PS-04,Implementation or support of PS-04
+backend/src/FriendPeanut.Application/Features/Trading/SnapshotParty/SnapshotPartyCommand.cs,Mayar,S3,planned-code,PLANNED,PS-03,Implementation or support of PS-03
+backend/src/FriendPeanut.Application/Features/Trading/SnapshotParty/SnapshotPartyHandler.cs,Mayar,S3,planned-code,PLANNED,PS-03,Implementation or support of PS-03
+backend/src/FriendPeanut.Application/Features/Trading/SnapshotParty/SnapshotPartyValidator.cs,Mayar,S3,planned-code,PLANNED,PS-03,Implementation or support of PS-03
+backend/src/FriendPeanut.Application/FriendPeanut.Application.csproj,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Application/Services/PostingService.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Agriculture/AgriculturalStage.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Agriculture/Equipment.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Agriculture/EquipmentUsage.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Agriculture/HarvestReceipt.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Agriculture/Season.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Agriculture/TransportTrip.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Agriculture/WorkUnit.cs,Yara,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Common/AggregateRoot.cs,Yara,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Common/DomainException.cs,Yara,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Common/Money.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Common/Quantity.cs,Yara,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Documents/DocumentHeader.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Documents/DocumentStatus.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Finance/Account.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/CashBankAccount.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/Expense.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/FinancialDocument.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/JournalEntry.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/JournalLine.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/OpenItem.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Finance/SettlementAllocation.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/FriendPeanut.Domain.csproj,Yara,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Domain/Inventory/StockAvailabilityPolicy.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Inventory/StockBalance.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Inventory/StockCount.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Inventory/StockDocument.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Inventory/StockDocumentLine.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Manufacturing/MaterialFlowReconciler.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Manufacturing/ProductionInput.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Manufacturing/ProductionOrder.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Manufacturing/ProductionOutput.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Manufacturing/ProductionStage.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Manufacturing/ReprocessingLink.cs,Emad,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/CostCenter.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/Factory.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/Item.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/ItemCategory.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/Lot.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/Party.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/Unit.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/UnitConversion.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/MasterData/Warehouse.cs,Yara,S1,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Trading/PurchaseDocument.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Trading/PurchaseLine.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Trading/SalesDocument.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Domain/Trading/SalesLine.cs,Mayar,S2,planned-code,PLANNED,,"Domain entity, value object or policy; BCL only."
+backend/src/FriendPeanut.Infrastructure/FriendPeanut.Infrastructure.csproj,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Identity/MfaService.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Identity/PasswordHashingService.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Identity/ServerSessionStore.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Networking/TrustedDeviceIdentityResolver.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Persistence/ApplicationDbContext.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AccountsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table accounts
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AgriExpenseLinksTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table agri_expense_links
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AgriSeasonsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table agri_seasons
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AgriStageInputsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table agri_stage_inputs
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AgriStagesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table agri_stages
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AgriWorkUnitsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table agri_work_units
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AppUsersTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table app_users
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AuditEventsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table audit_events
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AuthChallengesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table auth_challenges
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/AuthSessionsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table auth_sessions
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/CashBankAccountsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table cash_bank_accounts
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/CostAllocationsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table cost_allocations
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/CostCentersTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table cost_centers
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/DocumentAttachmentsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table document_attachments
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/DocumentReversalsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table document_reversals
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/DocumentSequencesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table document_sequences
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/DocumentsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table documents
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/EquipmentTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table equipment
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/EquipmentUsageTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table equipment_usage
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ExpensesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table expenses
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/FactoriesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table factories
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/FinancialDocumentsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table financial_documents
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/HarvestReceiptsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table harvest_receipts
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/IdempotencyRecordsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table idempotency_records
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ItemAliasesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table item_aliases
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ItemCategoriesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table item_categories
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ItemWarehouseRulesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table item_warehouse_rules
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ItemsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table items
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/JournalEntriesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table journal_entries
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/JournalLinesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table journal_lines
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/LegacyImportJobsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table legacy_import_jobs
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/LegacyImportRowsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table legacy_import_rows
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/LoginAttemptsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table login_attempts
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/LotsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table lots
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/MfaCredentialsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table mfa_credentials
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/MfaRecoveryCodesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table mfa_recovery_codes
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/NotificationsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table notifications
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PartiesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table parties
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PartyContactsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table party_contacts
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PartyRolesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table party_roles
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PermissionsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table permissions
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PolicyDecisionsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table policy_decisions
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PostingBatchesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table posting_batches
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionCostsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_costs
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionInputsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_inputs
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionLossesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_losses
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionOrdersTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_orders
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionOutputsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_outputs
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionQualityChecksTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_quality_checks
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ProductionStagesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table production_stages
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PurchaseDocumentsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table purchase_documents
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/PurchaseLinesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table purchase_lines
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ReceivablePayableItemsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table receivable_payable_items
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/RegisteredDevicesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table registered_devices
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/ReprocessingLinksTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table reprocessing_links
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/RolePermissionsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table role_permissions
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/RolesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table roles
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/SalesDocumentsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table sales_documents
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/SalesLinesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table sales_lines
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/SettingsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table settings
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/SettlementAllocationsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table settlement_allocations
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/SitesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table sites
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockBalancesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_balances
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockCountLinesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_count_lines
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockCountsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_counts
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockDocumentLinesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_document_lines
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockDocumentsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_documents
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockLedgerEntriesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_ledger_entries
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/StockReservationsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table stock_reservations
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/TransportTripsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table transport_trips
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/TransportVehiclesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table transport_vehicles
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/UnitConversionsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table unit_conversions
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/UnitsTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table units
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/UserDevicesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table user_devices
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/UserRolesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table user_roles
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/UserScopesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table user_scopes
+backend/src/FriendPeanut.Infrastructure/Persistence/Configurations/WarehousesTableConfiguration.cs,Emad,S0,planned-code,PLANNED,,EF mapping matching table warehouses
+backend/src/FriendPeanut.Infrastructure/Persistence/DocumentSequenceGenerator.cs,Emad,S0,planned-code,PLANNED,SYS-04,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.Infrastructure/Persistence/Migrations/ApplicationDbContextModelSnapshot.cs,Emad,S0,planned-code,PLANNED,,Shared quality or migration setup; review before merge.
+backend/src/FriendPeanut.Infrastructure/Persistence/Migrations/InitialSchema.cs,Emad,S0,planned-code,PLANNED,,Shared quality or migration setup; review before merge.
+backend/src/FriendPeanut.WebApi/Authorization/PermissionAuthorizationHandler.cs,Mayar,S0,planned-code,PLANNED,UI-08,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.WebApi/Endpoints/AccountingEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/AccountsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/AgriEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/AuditLogsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/AuthEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/CashBankAccountsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/CostCentersEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/DevicesEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/DocumentsEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/ExpensesEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/FactoriesEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/FinancialDocumentsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/HealthEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/InvoiceTemplateEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/ItemCategoriesEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/ItemsEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/JournalEntriesEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/LegacyImportsEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/LoginAttemptsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/LotsEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/MeEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/NotificationsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/OpenItemsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/PartiesEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/PermissionsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/PolicyDecisionsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/ProductionOrdersEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/PurchaseDocumentsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/ReportsEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/RolesEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/SalesDocumentsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/SettingsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/SettlementsEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/StockCountsEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/StockDocumentsEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/StockEndpoints.cs,Emad,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/TransportEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/UnitConversionsEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/UnitsEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/UsersEndpoints.cs,Mayar,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/Endpoints/WarehousesEndpoints.cs,Yara,S1,planned-code,PLANNED,,Thin HTTP resource mappings; no business rules.
+backend/src/FriendPeanut.WebApi/FriendPeanut.WebApi.csproj,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.WebApi/Health/HealthEndpoints.cs,Emad,S0,planned-code,PLANNED,UI-05,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.WebApi/Middleware/ProblemDetailsMiddleware.cs,Mayar,S0,planned-code,PLANNED,UI-09,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.WebApi/Program.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/src/FriendPeanut.WebApi/appsettings.example.json,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/tests/FriendPeanut.AcceptanceTests/AGR_01Tests.cs,Yara,S6,planned-code,PLANNED,AGR-01,Test for AT-AGR-01
+backend/tests/FriendPeanut.AcceptanceTests/AGR_02Tests.cs,Yara,S6,planned-code,PLANNED,AGR-02,Test for AT-AGR-02
+backend/tests/FriendPeanut.AcceptanceTests/AGR_03Tests.cs,Yara,S6,planned-code,PLANNED,AGR-03,Test for AT-AGR-03
+backend/tests/FriendPeanut.AcceptanceTests/AGR_04Tests.cs,Yara,S6,planned-code,PLANNED,AGR-04,Test for AT-AGR-04
+backend/tests/FriendPeanut.AcceptanceTests/AGR_05Tests.cs,Yara,S6,planned-code,PLANNED,AGR-05,Test for AT-AGR-05
+backend/tests/FriendPeanut.AcceptanceTests/AGR_06Tests.cs,Yara,S6,planned-code,PLANNED,AGR-06,Test for AT-AGR-06
+backend/tests/FriendPeanut.AcceptanceTests/AGR_07Tests.cs,Yara,S6,planned-code,PLANNED,AGR-07,Test for AT-AGR-07
+backend/tests/FriendPeanut.AcceptanceTests/AGR_08Tests.cs,Yara,S6,planned-code,PLANNED,AGR-08,Test for AT-AGR-08
+backend/tests/FriendPeanut.AcceptanceTests/AGR_09Tests.cs,Yara,S6,planned-code,PLANNED,AGR-09,Test for AT-AGR-09
+backend/tests/FriendPeanut.AcceptanceTests/AGR_10Tests.cs,Yara,S6,planned-code,PLANNED,AGR-10,Test for AT-AGR-10
+backend/tests/FriendPeanut.AcceptanceTests/AGR_11Tests.cs,Yara,S6,planned-code,PLANNED,AGR-11,Test for AT-AGR-11
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_01Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-01,Test for AT-AUTH-01
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_02Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-02,Test for AT-AUTH-02
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_03Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-03,Test for AT-AUTH-03
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_04Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-04,Test for AT-AUTH-04
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_05Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-05,Test for AT-AUTH-05
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_06Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-06,Test for AT-AUTH-06
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_07Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-07,Test for AT-AUTH-07
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_08Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-08,Test for AT-AUTH-08
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_09Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-09,Test for AT-AUTH-09
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_10Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-10,Test for AT-AUTH-10
+backend/tests/FriendPeanut.AcceptanceTests/AUTH_11Tests.cs,Mayar,S1,planned-code,PLANNED,AUTH-11,Test for AT-AUTH-11
+backend/tests/FriendPeanut.AcceptanceTests/F1_01Tests.cs,Yara,S4,planned-code,PLANNED,F1-01,Test for AT-F1-01
+backend/tests/FriendPeanut.AcceptanceTests/F1_02Tests.cs,Yara,S4,planned-code,PLANNED,F1-02,Test for AT-F1-02
+backend/tests/FriendPeanut.AcceptanceTests/F1_03Tests.cs,Yara,S4,planned-code,PLANNED,F1-03,Test for AT-F1-03
+backend/tests/FriendPeanut.AcceptanceTests/F1_04Tests.cs,Yara,S4,planned-code,PLANNED,F1-04,Test for AT-F1-04
+backend/tests/FriendPeanut.AcceptanceTests/F1_05Tests.cs,Yara,S4,planned-code,PLANNED,F1-05,Test for AT-F1-05
+backend/tests/FriendPeanut.AcceptanceTests/F1_06Tests.cs,Yara,S4,planned-code,PLANNED,F1-06,Test for AT-F1-06
+backend/tests/FriendPeanut.AcceptanceTests/F1_07Tests.cs,Yara,S4,planned-code,PLANNED,F1-07,Test for AT-F1-07
+backend/tests/FriendPeanut.AcceptanceTests/F2_01Tests.cs,Emad,S5,planned-code,PLANNED,F2-01,Test for AT-F2-01
+backend/tests/FriendPeanut.AcceptanceTests/F2_02Tests.cs,Emad,S5,planned-code,PLANNED,F2-02,Test for AT-F2-02
+backend/tests/FriendPeanut.AcceptanceTests/F2_03Tests.cs,Emad,S5,planned-code,PLANNED,F2-03,Test for AT-F2-03
+backend/tests/FriendPeanut.AcceptanceTests/F2_04Tests.cs,Emad,S5,planned-code,PLANNED,F2-04,Test for AT-F2-04
+backend/tests/FriendPeanut.AcceptanceTests/F2_05Tests.cs,Emad,S5,planned-code,PLANNED,F2-05,Test for AT-F2-05
+backend/tests/FriendPeanut.AcceptanceTests/F2_06Tests.cs,Emad,S5,planned-code,PLANNED,F2-06,Test for AT-F2-06
+backend/tests/FriendPeanut.AcceptanceTests/F2_07Tests.cs,Emad,S5,planned-code,PLANNED,F2-07,Test for AT-F2-07
+backend/tests/FriendPeanut.AcceptanceTests/F2_08Tests.cs,Emad,S5,planned-code,PLANNED,F2-08,Test for AT-F2-08
+backend/tests/FriendPeanut.AcceptanceTests/F2_09Tests.cs,Emad,S5,planned-code,PLANNED,F2-09,Test for AT-F2-09
+backend/tests/FriendPeanut.AcceptanceTests/F2_10Tests.cs,Emad,S5,planned-code,PLANNED,F2-10,Test for AT-F2-10
+backend/tests/FriendPeanut.AcceptanceTests/F2_11Tests.cs,Emad,S5,planned-code,PLANNED,F2-11,Test for AT-F2-11
+backend/tests/FriendPeanut.AcceptanceTests/F2_12Tests.cs,Emad,S5,planned-code,PLANNED,F2-12,Test for AT-F2-12
+backend/tests/FriendPeanut.AcceptanceTests/FIN_01Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-01,Test for AT-FIN-01
+backend/tests/FriendPeanut.AcceptanceTests/FIN_02Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-02,Test for AT-FIN-02
+backend/tests/FriendPeanut.AcceptanceTests/FIN_03Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-03,Test for AT-FIN-03
+backend/tests/FriendPeanut.AcceptanceTests/FIN_04Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-04,Test for AT-FIN-04
+backend/tests/FriendPeanut.AcceptanceTests/FIN_05Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-05,Test for AT-FIN-05
+backend/tests/FriendPeanut.AcceptanceTests/FIN_06Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-06,Test for AT-FIN-06
+backend/tests/FriendPeanut.AcceptanceTests/FIN_07Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-07,Test for AT-FIN-07
+backend/tests/FriendPeanut.AcceptanceTests/FIN_08Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-08,Test for AT-FIN-08
+backend/tests/FriendPeanut.AcceptanceTests/FIN_09Tests.cs,Mayar,S7,planned-code,PLANNED,FIN-09,Test for AT-FIN-09
+backend/tests/FriendPeanut.AcceptanceTests/INV_01Tests.cs,Emad,S2,planned-code,PLANNED,INV-01,Test for AT-INV-01
+backend/tests/FriendPeanut.AcceptanceTests/INV_02Tests.cs,Emad,S2,planned-code,PLANNED,INV-02,Test for AT-INV-02
+backend/tests/FriendPeanut.AcceptanceTests/INV_03Tests.cs,Emad,S2,planned-code,PLANNED,INV-03,Test for AT-INV-03
+backend/tests/FriendPeanut.AcceptanceTests/INV_04Tests.cs,Emad,S2,planned-code,PLANNED,INV-04,Test for AT-INV-04
+backend/tests/FriendPeanut.AcceptanceTests/INV_05Tests.cs,Emad,S2,planned-code,PLANNED,INV-05,Test for AT-INV-05
+backend/tests/FriendPeanut.AcceptanceTests/INV_06Tests.cs,Emad,S2,planned-code,PLANNED,INV-06,Test for AT-INV-06
+backend/tests/FriendPeanut.AcceptanceTests/INV_07Tests.cs,Emad,S2,planned-code,PLANNED,INV-07,Test for AT-INV-07
+backend/tests/FriendPeanut.AcceptanceTests/INV_08Tests.cs,Emad,S3,planned-code,PLANNED,INV-08,Test for AT-INV-08
+backend/tests/FriendPeanut.AcceptanceTests/INV_09Tests.cs,Yara,S3,planned-code,PLANNED,INV-09,Test for AT-INV-09
+backend/tests/FriendPeanut.AcceptanceTests/INV_10Tests.cs,Yara,S3,planned-code,PLANNED,INV-10,Test for AT-INV-10
+backend/tests/FriendPeanut.AcceptanceTests/INV_11Tests.cs,Yara,S3,planned-code,PLANNED,INV-11,Test for AT-INV-11
+backend/tests/FriendPeanut.AcceptanceTests/INV_12Tests.cs,Emad,S2,planned-code,PLANNED,INV-12,Test for AT-INV-12
+backend/tests/FriendPeanut.AcceptanceTests/INV_13Tests.cs,Yara,S3,planned-code,PLANNED,INV-13,Test for AT-INV-13
+backend/tests/FriendPeanut.AcceptanceTests/INV_14Tests.cs,Emad,S2,planned-code,PLANNED,INV-14,Test for AT-INV-14
+backend/tests/FriendPeanut.AcceptanceTests/INV_15Tests.cs,Emad,S2,planned-code,PLANNED,INV-15,Test for AT-INV-15
+backend/tests/FriendPeanut.AcceptanceTests/INV_16Tests.cs,Emad,S2,planned-code,PLANNED,INV-16,Test for AT-INV-16
+backend/tests/FriendPeanut.AcceptanceTests/INV_17Tests.cs,Emad,S2,planned-code,PLANNED,INV-17,Test for AT-INV-17
+backend/tests/FriendPeanut.AcceptanceTests/INV_18Tests.cs,Emad,S2,planned-code,PLANNED,INV-18,Test for AT-INV-18
+backend/tests/FriendPeanut.AcceptanceTests/INV_19Tests.cs,Yara,S3,planned-code,PLANNED,INV-19,Test for AT-INV-19
+backend/tests/FriendPeanut.AcceptanceTests/INV_20Tests.cs,Yara,S3,planned-code,PLANNED,INV-20,Test for AT-INV-20
+backend/tests/FriendPeanut.AcceptanceTests/MD_01Tests.cs,Yara,S1,planned-code,PLANNED,MD-01,Test for AT-MD-01
+backend/tests/FriendPeanut.AcceptanceTests/MD_02Tests.cs,Yara,S1,planned-code,PLANNED,MD-02,Test for AT-MD-02
+backend/tests/FriendPeanut.AcceptanceTests/MD_03Tests.cs,Yara,S1,planned-code,PLANNED,MD-03,Test for AT-MD-03
+backend/tests/FriendPeanut.AcceptanceTests/MD_04Tests.cs,Yara,S1,planned-code,PLANNED,MD-04,Test for AT-MD-04
+backend/tests/FriendPeanut.AcceptanceTests/MD_05Tests.cs,Yara,S1,planned-code,PLANNED,MD-05,Test for AT-MD-05
+backend/tests/FriendPeanut.AcceptanceTests/MD_06Tests.cs,Yara,S1,planned-code,PLANNED,MD-06,Test for AT-MD-06
+backend/tests/FriendPeanut.AcceptanceTests/MD_07Tests.cs,Yara,S1,planned-code,PLANNED,MD-07,Test for AT-MD-07
+backend/tests/FriendPeanut.AcceptanceTests/MD_08Tests.cs,Yara,S1,planned-code,PLANNED,MD-08,Test for AT-MD-08
+backend/tests/FriendPeanut.AcceptanceTests/MD_09Tests.cs,Yara,S1,planned-code,PLANNED,MD-09,Test for AT-MD-09
+backend/tests/FriendPeanut.AcceptanceTests/MD_10Tests.cs,Yara,S1,planned-code,PLANNED,MD-10,Test for AT-MD-10
+backend/tests/FriendPeanut.AcceptanceTests/MD_11Tests.cs,Yara,S1,planned-code,PLANNED,MD-11,Test for AT-MD-11
+backend/tests/FriendPeanut.AcceptanceTests/MD_12Tests.cs,Yara,S1,planned-code,PLANNED,MD-12,Test for AT-MD-12
+backend/tests/FriendPeanut.AcceptanceTests/MD_13Tests.cs,Yara,S1,planned-code,PLANNED,MD-13,Test for AT-MD-13
+backend/tests/FriendPeanut.AcceptanceTests/OPS_01Tests.cs,Emad,S8,planned-code,PLANNED,OPS-01,Test for AT-OPS-01
+backend/tests/FriendPeanut.AcceptanceTests/OPS_02Tests.cs,Emad,S8,planned-code,PLANNED,OPS-02,Test for AT-OPS-02
+backend/tests/FriendPeanut.AcceptanceTests/OPS_03Tests.cs,Emad,S8,planned-code,PLANNED,OPS-03,Test for AT-OPS-03
+backend/tests/FriendPeanut.AcceptanceTests/OPS_04Tests.cs,Emad,S8,planned-code,PLANNED,OPS-04,Test for AT-OPS-04
+backend/tests/FriendPeanut.AcceptanceTests/OPS_05Tests.cs,Emad,S9,planned-code,PLANNED,OPS-05,Test for AT-OPS-05
+backend/tests/FriendPeanut.AcceptanceTests/OPS_06Tests.cs,Emad,S9,planned-code,PLANNED,OPS-06,Test for AT-OPS-06
+backend/tests/FriendPeanut.AcceptanceTests/PS_01Tests.cs,Mayar,S3,planned-code,PLANNED,PS-01,Test for AT-PS-01
+backend/tests/FriendPeanut.AcceptanceTests/PS_02Tests.cs,Mayar,S3,planned-code,PLANNED,PS-02,Test for AT-PS-02
+backend/tests/FriendPeanut.AcceptanceTests/PS_03Tests.cs,Mayar,S3,planned-code,PLANNED,PS-03,Test for AT-PS-03
+backend/tests/FriendPeanut.AcceptanceTests/PS_04Tests.cs,Mayar,S3,planned-code,PLANNED,PS-04,Test for AT-PS-04
+backend/tests/FriendPeanut.AcceptanceTests/PS_05Tests.cs,Mayar,S3,planned-code,PLANNED,PS-05,Test for AT-PS-05
+backend/tests/FriendPeanut.AcceptanceTests/REP_01Tests.cs,Emad,S8,planned-code,PLANNED,REP-01,Test for AT-REP-01
+backend/tests/FriendPeanut.AcceptanceTests/REP_02Tests.cs,Mayar,S8,planned-code,PLANNED,REP-02,Test for AT-REP-02
+backend/tests/FriendPeanut.AcceptanceTests/REP_03Tests.cs,Yara,S8,planned-code,PLANNED,REP-03,Test for AT-REP-03
+backend/tests/FriendPeanut.AcceptanceTests/REP_04Tests.cs,Emad,S8,planned-code,PLANNED,REP-04,Test for AT-REP-04
+backend/tests/FriendPeanut.AcceptanceTests/REP_05Tests.cs,Mayar,S8,planned-code,PLANNED,REP-05,Test for AT-REP-05
+backend/tests/FriendPeanut.AcceptanceTests/REP_06Tests.cs,Yara,S8,planned-code,PLANNED,REP-06,Test for AT-REP-06
+backend/tests/FriendPeanut.AcceptanceTests/REP_07Tests.cs,Emad,S8,planned-code,PLANNED,REP-07,Test for AT-REP-07
+backend/tests/FriendPeanut.AcceptanceTests/REP_08Tests.cs,Mayar,S8,planned-code,PLANNED,REP-08,Test for AT-REP-08
+backend/tests/FriendPeanut.AcceptanceTests/REP_09Tests.cs,Yara,S8,planned-code,PLANNED,REP-09,Test for AT-REP-09
+backend/tests/FriendPeanut.AcceptanceTests/REP_10Tests.cs,Emad,S8,planned-code,PLANNED,REP-10,Test for AT-REP-10
+backend/tests/FriendPeanut.AcceptanceTests/REP_11Tests.cs,Mayar,S8,planned-code,PLANNED,REP-11,Test for AT-REP-11
+backend/tests/FriendPeanut.AcceptanceTests/REP_12Tests.cs,Yara,S8,planned-code,PLANNED,REP-12,Test for AT-REP-12
+backend/tests/FriendPeanut.AcceptanceTests/REP_13Tests.cs,Emad,S8,planned-code,PLANNED,REP-13,Test for AT-REP-13
+backend/tests/FriendPeanut.AcceptanceTests/REP_14Tests.cs,Mayar,S8,planned-code,PLANNED,REP-14,Test for AT-REP-14
+backend/tests/FriendPeanut.AcceptanceTests/REP_15Tests.cs,Yara,S8,planned-code,PLANNED,REP-15,Test for AT-REP-15
+backend/tests/FriendPeanut.AcceptanceTests/REP_16Tests.cs,Emad,S8,planned-code,PLANNED,REP-16,Test for AT-REP-16
+backend/tests/FriendPeanut.AcceptanceTests/REP_17Tests.cs,Mayar,S8,planned-code,PLANNED,REP-17,Test for AT-REP-17
+backend/tests/FriendPeanut.AcceptanceTests/REP_18Tests.cs,Yara,S8,planned-code,PLANNED,REP-18,Test for AT-REP-18
+backend/tests/FriendPeanut.AcceptanceTests/REP_19Tests.cs,Emad,S8,planned-code,PLANNED,REP-19,Test for AT-REP-19
+backend/tests/FriendPeanut.AcceptanceTests/REP_20Tests.cs,Mayar,S8,planned-code,PLANNED,REP-20,Test for AT-REP-20
+backend/tests/FriendPeanut.AcceptanceTests/SYS_01Tests.cs,Mayar,S8,planned-code,PLANNED,SYS-01,Test for AT-SYS-01
+backend/tests/FriendPeanut.AcceptanceTests/SYS_02Tests.cs,Mayar,S8,planned-code,PLANNED,SYS-02,Test for AT-SYS-02
+backend/tests/FriendPeanut.AcceptanceTests/SYS_03Tests.cs,Mayar,S8,planned-code,PLANNED,SYS-03,Test for AT-SYS-03
+backend/tests/FriendPeanut.AcceptanceTests/SYS_04Tests.cs,Mayar,S8,planned-code,PLANNED,SYS-04,Test for AT-SYS-04
+backend/tests/FriendPeanut.AcceptanceTests/SYS_05Tests.cs,Mayar,S8,planned-code,PLANNED,SYS-05,Test for AT-SYS-05
+backend/tests/FriendPeanut.AcceptanceTests/UI_01Tests.cs,Mayar,S0,planned-code,PLANNED,UI-01,Test for AT-UI-01
+backend/tests/FriendPeanut.AcceptanceTests/UI_02Tests.cs,Mayar,S0,planned-code,PLANNED,UI-02,Test for AT-UI-02
+backend/tests/FriendPeanut.AcceptanceTests/UI_03Tests.cs,Mayar,S1,planned-code,PLANNED,UI-03,Test for AT-UI-03
+backend/tests/FriendPeanut.AcceptanceTests/UI_04Tests.cs,Mayar,S0,planned-code,PLANNED,UI-04,Test for AT-UI-04
+backend/tests/FriendPeanut.AcceptanceTests/UI_05Tests.cs,Mayar,S1,planned-code,PLANNED,UI-05,Test for AT-UI-05
+backend/tests/FriendPeanut.AcceptanceTests/UI_06Tests.cs,Mayar,S8,planned-code,PLANNED,UI-06,Test for AT-UI-06
+backend/tests/FriendPeanut.AcceptanceTests/UI_07Tests.cs,Mayar,S8,planned-code,PLANNED,UI-07,Test for AT-UI-07
+backend/tests/FriendPeanut.AcceptanceTests/UI_08Tests.cs,Mayar,S1,planned-code,PLANNED,UI-08,Test for AT-UI-08
+backend/tests/FriendPeanut.AcceptanceTests/UI_09Tests.cs,Mayar,S0,planned-code,PLANNED,UI-09,Test for AT-UI-09
+backend/tests/FriendPeanut.ApiTests/ContractTests.cs,Mayar,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/tests/FriendPeanut.ArchitectureTests/LayerDependencyTests.cs,Yara,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+backend/tests/FriendPeanut.IntegrationTests/PostingConcurrencyTests.cs,Emad,S0,planned-code,PLANNED,,Shared component; review changes with its recorded owner.
+contracts/feature-registry.json,Mayar,S0,delivered-design,DELIVERED_DESIGN,,Generated shared design asset; do not edit a separate copy.
+contracts/openapi.v1.json,Mayar,S1,planned-code,DELIVERED_DESIGN,UI-03,Implementation or support of UI-03
+database/001_schema.sql,Yara,S0,delivered-design,DELIVERED_DESIGN,,Generated shared design asset; do not edit a separate copy.
+database/002_integrity.sql,Emad,S0,delivered-design,DELIVERED_DESIGN,,Generated shared design asset; do not edit a separate copy.
+frontend/analysis_options.yaml,Ayman,S0,planned-code,PLANNED,,Shared quality or migration setup; review before merge.
+frontend/docs/operations/BackUpDatabase.md,Shahanda,S8,planned-doc,PLANNED,OPS-03,Implementation or presentation of OPS-03
+frontend/docs/operations/ConfigurePrivateRemoteAccess.md,Shahanda,S8,planned-doc,PLANNED,OPS-02,Implementation or presentation of OPS-02
+frontend/docs/operations/ImportLegacyData.md,Shahanda,S9,planned-doc,PLANNED,OPS-05,Implementation or presentation of OPS-05
+frontend/docs/operations/InspectBackupDisks.md,Shahanda,S9,planned-doc,PLANNED,OPS-06,Implementation or presentation of OPS-06
+frontend/docs/operations/InstallOnPremise.md,Shahanda,S8,planned-doc,PLANNED,OPS-01,Implementation or presentation of OPS-01
+frontend/docs/operations/RestoreDatabase.md,Shahanda,S8,planned-doc,PLANNED,OPS-04,Implementation or presentation of OPS-04
+frontend/integration_test/auth_and_permissions_test.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/app/app.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/app/di/injection.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/app/router/app_router.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/data/network/api_client.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/data/network/idempotency_context.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/data/network/problem_details_dto.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/domain/decimal_value.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/domain/result.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/domain/session_repository.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/presentation/arabic_errors.dart,Ayman,S0,planned-code,PLANNED,UI-09,Implementation or presentation of UI-09
+frontend/lib/core/presentation/arabic_rtl.dart,Ayman,S0,planned-code,PLANNED,UI-01,Implementation or presentation of UI-01
+frontend/lib/core/presentation/connection_health.dart,Ayman,S1,planned-code,PLANNED,UI-05,Implementation or presentation of UI-05
+frontend/lib/core/presentation/connection_status.dart,Shahanda,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/presentation/navigation_shell.dart,Ayman,S0,planned-code,PLANNED,UI-02,Implementation or presentation of UI-02
+frontend/lib/core/presentation/permission_actions.dart,Ayman,S1,planned-code,PLANNED,UI-08,Implementation or presentation of UI-08
+frontend/lib/core/presentation/permission_gate.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/presentation/print_export.dart,Ayman,S8,planned-code,PLANNED,UI-07,Implementation or presentation of UI-07
+frontend/lib/core/presentation/responsive_layout.dart,Shahanda,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/core/presentation/search_filters.dart,Ayman,S8,planned-code,PLANNED,UI-06,Implementation or presentation of UI-06
+frontend/lib/core/presentation/section_dashboard.dart,Ayman,S1,planned-code,PLANNED,UI-03,Implementation or presentation of UI-03
+frontend/lib/core/presentation/section_identity.dart,Ayman,S0,planned-code,PLANNED,UI-04,Implementation or presentation of UI-04
+frontend/lib/core/presentation/widgets/decimal_text.dart,Shahanda,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/features/agriculture/data/data_sources/agriculture_remote_data_source.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Agriculture
+frontend/lib/features/agriculture/data/dtos/agriculture_dto.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Agriculture
+frontend/lib/features/agriculture/data/repositories/agriculture_repository_impl.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Agriculture
+frontend/lib/features/agriculture/domain/repositories/agriculture_repository.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Agriculture
+frontend/lib/features/agriculture/domain/use_cases/get_agricultural_costs.dart,Ayman,S6,planned-code,PLANNED,AGR-11,Implementation or presentation of AGR-11
+frontend/lib/features/agriculture/domain/use_cases/get_agricultural_stock.dart,Ayman,S6,planned-code,PLANNED,AGR-01,Implementation or presentation of AGR-01
+frontend/lib/features/agriculture/domain/use_cases/issue_stage_inputs.dart,Ayman,S6,planned-code,PLANNED,AGR-05,Implementation or presentation of AGR-05
+frontend/lib/features/agriculture/domain/use_cases/manage_agricultural_cash.dart,Ayman,S6,planned-code,PLANNED,AGR-08,Implementation or presentation of AGR-08
+frontend/lib/features/agriculture/domain/use_cases/manage_agricultural_stages.dart,Ayman,S6,planned-code,PLANNED,AGR-04,Implementation or presentation of AGR-04
+frontend/lib/features/agriculture/domain/use_cases/manage_equipment.dart,Ayman,S6,planned-code,PLANNED,AGR-06,Implementation or presentation of AGR-06
+frontend/lib/features/agriculture/domain/use_cases/manage_seasons.dart,Ayman,S6,planned-code,PLANNED,AGR-02,Implementation or presentation of AGR-02
+frontend/lib/features/agriculture/domain/use_cases/manage_transport.dart,Ayman,S6,planned-code,PLANNED,AGR-09,Implementation or presentation of AGR-09
+frontend/lib/features/agriculture/domain/use_cases/manage_work_units.dart,Ayman,S6,planned-code,PLANNED,AGR-03,Implementation or presentation of AGR-03
+frontend/lib/features/agriculture/domain/use_cases/receive_harvest.dart,Ayman,S6,planned-code,PLANNED,AGR-10,Implementation or presentation of AGR-10
+frontend/lib/features/agriculture/domain/use_cases/record_equipment_usage.dart,Ayman,S6,planned-code,PLANNED,AGR-07,Implementation or presentation of AGR-07
+frontend/lib/features/agriculture/presentation/bloc/get_agricultural_costs_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-11,Implementation or presentation of AGR-11
+frontend/lib/features/agriculture/presentation/bloc/get_agricultural_stock_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-01,Implementation or presentation of AGR-01
+frontend/lib/features/agriculture/presentation/bloc/issue_stage_inputs_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-05,Implementation or presentation of AGR-05
+frontend/lib/features/agriculture/presentation/bloc/manage_agricultural_cash_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-08,Implementation or presentation of AGR-08
+frontend/lib/features/agriculture/presentation/bloc/manage_agricultural_stages_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-04,Implementation or presentation of AGR-04
+frontend/lib/features/agriculture/presentation/bloc/manage_equipment_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-06,Implementation or presentation of AGR-06
+frontend/lib/features/agriculture/presentation/bloc/manage_seasons_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-02,Implementation or presentation of AGR-02
+frontend/lib/features/agriculture/presentation/bloc/manage_transport_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-09,Implementation or presentation of AGR-09
+frontend/lib/features/agriculture/presentation/bloc/manage_work_units_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-03,Implementation or presentation of AGR-03
+frontend/lib/features/agriculture/presentation/bloc/receive_harvest_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-10,Implementation or presentation of AGR-10
+frontend/lib/features/agriculture/presentation/bloc/record_equipment_usage_bloc.dart,Ayman,S6,planned-code,PLANNED,AGR-07,Implementation or presentation of AGR-07
+frontend/lib/features/agriculture/presentation/pages/get_agricultural_costs_page.dart,Ayman,S6,planned-code,PLANNED,AGR-11,Implementation or presentation of AGR-11
+frontend/lib/features/agriculture/presentation/pages/get_agricultural_stock_page.dart,Ayman,S6,planned-code,PLANNED,AGR-01,Implementation or presentation of AGR-01
+frontend/lib/features/agriculture/presentation/pages/issue_stage_inputs_page.dart,Ayman,S6,planned-code,PLANNED,AGR-05,Implementation or presentation of AGR-05
+frontend/lib/features/agriculture/presentation/pages/manage_agricultural_cash_page.dart,Ayman,S6,planned-code,PLANNED,AGR-08,Implementation or presentation of AGR-08
+frontend/lib/features/agriculture/presentation/pages/manage_agricultural_stages_page.dart,Ayman,S6,planned-code,PLANNED,AGR-04,Implementation or presentation of AGR-04
+frontend/lib/features/agriculture/presentation/pages/manage_equipment_page.dart,Ayman,S6,planned-code,PLANNED,AGR-06,Implementation or presentation of AGR-06
+frontend/lib/features/agriculture/presentation/pages/manage_seasons_page.dart,Ayman,S6,planned-code,PLANNED,AGR-02,Implementation or presentation of AGR-02
+frontend/lib/features/agriculture/presentation/pages/manage_transport_page.dart,Ayman,S6,planned-code,PLANNED,AGR-09,Implementation or presentation of AGR-09
+frontend/lib/features/agriculture/presentation/pages/manage_work_units_page.dart,Ayman,S6,planned-code,PLANNED,AGR-03,Implementation or presentation of AGR-03
+frontend/lib/features/agriculture/presentation/pages/receive_harvest_page.dart,Ayman,S6,planned-code,PLANNED,AGR-10,Implementation or presentation of AGR-10
+frontend/lib/features/agriculture/presentation/pages/record_equipment_usage_page.dart,Ayman,S6,planned-code,PLANNED,AGR-07,Implementation or presentation of AGR-07
+frontend/lib/features/auth/data/data_sources/auth_remote_data_source.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/features/auth/data/dtos/auth_dto.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Auth
+frontend/lib/features/auth/data/dtos/auth_step_dto.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/features/auth/data/repositories/auth_repository_impl.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/features/auth/domain/repositories/auth_repository.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/lib/features/auth/domain/use_cases/assign_factory_operators.dart,Ayman,S1,planned-code,PLANNED,AUTH-09,Implementation or presentation of AUTH-09
+frontend/lib/features/auth/domain/use_cases/authenticate_user.dart,Ayman,S1,planned-code,PLANNED,AUTH-01,Implementation or presentation of AUTH-01
+frontend/lib/features/auth/domain/use_cases/change_first_password.dart,Ayman,S1,planned-code,PLANNED,AUTH-02,Implementation or presentation of AUTH-02
+frontend/lib/features/auth/domain/use_cases/configure_main_users.dart,Ayman,S1,planned-code,PLANNED,AUTH-10,Implementation or presentation of AUTH-10
+frontend/lib/features/auth/domain/use_cases/enforce_scopes.dart,Ayman,S1,planned-code,PLANNED,AUTH-08,Implementation or presentation of AUTH-08
+frontend/lib/features/auth/domain/use_cases/enroll_and_verify_mfa.dart,Ayman,S1,planned-code,PLANNED,AUTH-05,Implementation or presentation of AUTH-05
+frontend/lib/features/auth/domain/use_cases/get_my_profile.dart,Ayman,S1,planned-code,PLANNED,AUTH-11,Implementation or presentation of AUTH-11
+frontend/lib/features/auth/domain/use_cases/lock_account_and_login_history.dart,Ayman,S1,planned-code,PLANNED,AUTH-04,Implementation or presentation of AUTH-04
+frontend/lib/features/auth/domain/use_cases/manage_account_status.dart,Ayman,S1,planned-code,PLANNED,AUTH-03,Implementation or presentation of AUTH-03
+frontend/lib/features/auth/domain/use_cases/manage_roles.dart,Ayman,S1,planned-code,PLANNED,AUTH-07,Implementation or presentation of AUTH-07
+frontend/lib/features/auth/domain/use_cases/revoke_sessions.dart,Ayman,S1,planned-code,PLANNED,AUTH-06,Implementation or presentation of AUTH-06
+frontend/lib/features/auth/presentation/bloc/assign_factory_operators_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-09,Implementation or presentation of AUTH-09
+frontend/lib/features/auth/presentation/bloc/authenticate_user_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-01,Implementation or presentation of AUTH-01
+frontend/lib/features/auth/presentation/bloc/change_first_password_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-02,Implementation or presentation of AUTH-02
+frontend/lib/features/auth/presentation/bloc/configure_main_users_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-10,Implementation or presentation of AUTH-10
+frontend/lib/features/auth/presentation/bloc/enforce_scopes_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-08,Implementation or presentation of AUTH-08
+frontend/lib/features/auth/presentation/bloc/enroll_and_verify_mfa_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-05,Implementation or presentation of AUTH-05
+frontend/lib/features/auth/presentation/bloc/get_my_profile_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-11,Implementation or presentation of AUTH-11
+frontend/lib/features/auth/presentation/bloc/lock_account_and_login_history_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-04,Implementation or presentation of AUTH-04
+frontend/lib/features/auth/presentation/bloc/manage_account_status_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-03,Implementation or presentation of AUTH-03
+frontend/lib/features/auth/presentation/bloc/manage_roles_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-07,Implementation or presentation of AUTH-07
+frontend/lib/features/auth/presentation/bloc/revoke_sessions_bloc.dart,Ayman,S1,planned-code,PLANNED,AUTH-06,Implementation or presentation of AUTH-06
+frontend/lib/features/auth/presentation/pages/assign_factory_operators_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-09,Implementation or presentation of AUTH-09
+frontend/lib/features/auth/presentation/pages/authenticate_user_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-01,Implementation or presentation of AUTH-01
+frontend/lib/features/auth/presentation/pages/change_first_password_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-02,Implementation or presentation of AUTH-02
+frontend/lib/features/auth/presentation/pages/configure_main_users_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-10,Implementation or presentation of AUTH-10
+frontend/lib/features/auth/presentation/pages/enforce_scopes_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-08,Implementation or presentation of AUTH-08
+frontend/lib/features/auth/presentation/pages/enroll_and_verify_mfa_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-05,Implementation or presentation of AUTH-05
+frontend/lib/features/auth/presentation/pages/get_my_profile_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-11,Implementation or presentation of AUTH-11
+frontend/lib/features/auth/presentation/pages/lock_account_and_login_history_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-04,Implementation or presentation of AUTH-04
+frontend/lib/features/auth/presentation/pages/manage_account_status_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-03,Implementation or presentation of AUTH-03
+frontend/lib/features/auth/presentation/pages/manage_roles_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-07,Implementation or presentation of AUTH-07
+frontend/lib/features/auth/presentation/pages/revoke_sessions_page.dart,Ayman,S1,planned-code,PLANNED,AUTH-06,Implementation or presentation of AUTH-06
+frontend/lib/features/finance/data/data_sources/finance_remote_data_source.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Finance
+frontend/lib/features/finance/data/dtos/finance_dto.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Finance
+frontend/lib/features/finance/data/repositories/finance_repository_impl.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Finance
+frontend/lib/features/finance/domain/repositories/finance_repository.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for Finance
+frontend/lib/features/finance/domain/use_cases/get_activity_costs.dart,Ayman,S7,planned-code,PLANNED,FIN-04,Implementation or presentation of FIN-04
+frontend/lib/features/finance/domain/use_cases/get_party_statements.dart,Ayman,S7,planned-code,PLANNED,FIN-02,Implementation or presentation of FIN-02
+frontend/lib/features/finance/domain/use_cases/manage_cash_bank_accounts.dart,Ayman,S7,planned-code,PLANNED,FIN-01,Implementation or presentation of FIN-01
+frontend/lib/features/finance/domain/use_cases/manage_chart_of_accounts.dart,Ayman,S7,planned-code,PLANNED,FIN-05,Implementation or presentation of FIN-05
+frontend/lib/features/finance/domain/use_cases/manage_expenses.dart,Ayman,S7,planned-code,PLANNED,FIN-03,Implementation or presentation of FIN-03
+frontend/lib/features/finance/domain/use_cases/post_journal.dart,Ayman,S7,planned-code,PLANNED,FIN-06,Implementation or presentation of FIN-06
+frontend/lib/features/finance/domain/use_cases/reverse_journal.dart,Ayman,S7,planned-code,PLANNED,FIN-07,Implementation or presentation of FIN-07
+frontend/lib/features/finance/domain/use_cases/settle_open_items.dart,Ayman,S7,planned-code,PLANNED,FIN-08,Implementation or presentation of FIN-08
+frontend/lib/features/finance/presentation/bloc/get_activity_costs_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-04,Implementation or presentation of FIN-04
+frontend/lib/features/finance/presentation/bloc/get_party_statements_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-02,Implementation or presentation of FIN-02
+frontend/lib/features/finance/presentation/bloc/manage_cash_bank_accounts_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-01,Implementation or presentation of FIN-01
+frontend/lib/features/finance/presentation/bloc/manage_chart_of_accounts_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-05,Implementation or presentation of FIN-05
+frontend/lib/features/finance/presentation/bloc/manage_expenses_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-03,Implementation or presentation of FIN-03
+frontend/lib/features/finance/presentation/bloc/post_journal_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-06,Implementation or presentation of FIN-06
+frontend/lib/features/finance/presentation/bloc/reverse_journal_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-07,Implementation or presentation of FIN-07
+frontend/lib/features/finance/presentation/bloc/settle_open_items_bloc.dart,Ayman,S7,planned-code,PLANNED,FIN-08,Implementation or presentation of FIN-08
+frontend/lib/features/finance/presentation/mappers/hold_automatic_posting_mapper.dart,Ayman,S7,planned-code,PLANNED,FIN-09,Implementation or presentation of FIN-09
+frontend/lib/features/finance/presentation/pages/get_activity_costs_page.dart,Ayman,S7,planned-code,PLANNED,FIN-04,Implementation or presentation of FIN-04
+frontend/lib/features/finance/presentation/pages/get_party_statements_page.dart,Ayman,S7,planned-code,PLANNED,FIN-02,Implementation or presentation of FIN-02
+frontend/lib/features/finance/presentation/pages/manage_cash_bank_accounts_page.dart,Ayman,S7,planned-code,PLANNED,FIN-01,Implementation or presentation of FIN-01
+frontend/lib/features/finance/presentation/pages/manage_chart_of_accounts_page.dart,Ayman,S7,planned-code,PLANNED,FIN-05,Implementation or presentation of FIN-05
+frontend/lib/features/finance/presentation/pages/manage_expenses_page.dart,Ayman,S7,planned-code,PLANNED,FIN-03,Implementation or presentation of FIN-03
+frontend/lib/features/finance/presentation/pages/post_journal_page.dart,Ayman,S7,planned-code,PLANNED,FIN-06,Implementation or presentation of FIN-06
+frontend/lib/features/finance/presentation/pages/reverse_journal_page.dart,Ayman,S7,planned-code,PLANNED,FIN-07,Implementation or presentation of FIN-07
+frontend/lib/features/finance/presentation/pages/settle_open_items_page.dart,Ayman,S7,planned-code,PLANNED,FIN-08,Implementation or presentation of FIN-08
+frontend/lib/features/inventory/data/data_sources/inventory_remote_data_source.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Inventory
+frontend/lib/features/inventory/data/dtos/inventory_dto.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Inventory
+frontend/lib/features/inventory/data/repositories/inventory_repository_impl.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Inventory
+frontend/lib/features/inventory/domain/repositories/inventory_repository.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Inventory
+frontend/lib/features/inventory/domain/use_cases/adjust_stock.dart,Shahanda,S3,planned-code,PLANNED,INV-11,Implementation or presentation of INV-11
+frontend/lib/features/inventory/domain/use_cases/attach_document.dart,Shahanda,S3,planned-code,PLANNED,INV-20,Implementation or presentation of INV-20
+frontend/lib/features/inventory/domain/use_cases/finalize_stock_count.dart,Shahanda,S3,planned-code,PLANNED,INV-10,Implementation or presentation of INV-10
+frontend/lib/features/inventory/domain/use_cases/get_stock_balances.dart,Shahanda,S2,planned-code,PLANNED,INV-17,Implementation or presentation of INV-17
+frontend/lib/features/inventory/domain/use_cases/get_stock_ledger.dart,Shahanda,S2,planned-code,PLANNED,INV-18,Implementation or presentation of INV-18
+frontend/lib/features/inventory/domain/use_cases/issue_agriculture.dart,Shahanda,S2,planned-code,PLANNED,INV-06,Implementation or presentation of INV-06
+frontend/lib/features/inventory/domain/use_cases/issue_production.dart,Shahanda,S2,planned-code,PLANNED,INV-05,Implementation or presentation of INV-05
+frontend/lib/features/inventory/domain/use_cases/issue_sales.dart,Shahanda,S2,planned-code,PLANNED,INV-07,Implementation or presentation of INV-07
+frontend/lib/features/inventory/domain/use_cases/move_intermediate_stock.dart,Shahanda,S2,planned-code,PLANNED,INV-12,Implementation or presentation of INV-12
+frontend/lib/features/inventory/domain/use_cases/post_opening_balance.dart,Shahanda,S2,planned-code,PLANNED,INV-01,Implementation or presentation of INV-01
+frontend/lib/features/inventory/domain/use_cases/print_stock_document.dart,Shahanda,S3,planned-code,PLANNED,INV-19,Implementation or presentation of INV-19
+frontend/lib/features/inventory/domain/use_cases/receive_harvest.dart,Shahanda,S2,planned-code,PLANNED,INV-03,Implementation or presentation of INV-03
+frontend/lib/features/inventory/domain/use_cases/receive_production.dart,Shahanda,S2,planned-code,PLANNED,INV-04,Implementation or presentation of INV-04
+frontend/lib/features/inventory/domain/use_cases/receive_purchase.dart,Shahanda,S2,planned-code,PLANNED,INV-02,Implementation or presentation of INV-02
+frontend/lib/features/inventory/domain/use_cases/return_stock.dart,Shahanda,S3,planned-code,PLANNED,INV-09,Implementation or presentation of INV-09
+frontend/lib/features/inventory/domain/use_cases/reverse_stock_document.dart,Shahanda,S3,planned-code,PLANNED,INV-13,Implementation or presentation of INV-13
+frontend/lib/features/inventory/domain/use_cases/transfer_stock.dart,Shahanda,S3,planned-code,PLANNED,INV-08,Implementation or presentation of INV-08
+frontend/lib/features/inventory/domain/use_cases/transition_stock_document.dart,Shahanda,S2,planned-code,PLANNED,INV-14,Implementation or presentation of INV-14
+frontend/lib/features/inventory/presentation/bloc/adjust_stock_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-11,Implementation or presentation of INV-11
+frontend/lib/features/inventory/presentation/bloc/attach_document_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-20,Implementation or presentation of INV-20
+frontend/lib/features/inventory/presentation/bloc/finalize_stock_count_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-10,Implementation or presentation of INV-10
+frontend/lib/features/inventory/presentation/bloc/get_stock_balances_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-17,Implementation or presentation of INV-17
+frontend/lib/features/inventory/presentation/bloc/get_stock_ledger_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-18,Implementation or presentation of INV-18
+frontend/lib/features/inventory/presentation/bloc/issue_agriculture_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-06,Implementation or presentation of INV-06
+frontend/lib/features/inventory/presentation/bloc/issue_production_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-05,Implementation or presentation of INV-05
+frontend/lib/features/inventory/presentation/bloc/issue_sales_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-07,Implementation or presentation of INV-07
+frontend/lib/features/inventory/presentation/bloc/move_intermediate_stock_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-12,Implementation or presentation of INV-12
+frontend/lib/features/inventory/presentation/bloc/post_opening_balance_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-01,Implementation or presentation of INV-01
+frontend/lib/features/inventory/presentation/bloc/print_stock_document_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-19,Implementation or presentation of INV-19
+frontend/lib/features/inventory/presentation/bloc/receive_harvest_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-03,Implementation or presentation of INV-03
+frontend/lib/features/inventory/presentation/bloc/receive_production_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-04,Implementation or presentation of INV-04
+frontend/lib/features/inventory/presentation/bloc/receive_purchase_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-02,Implementation or presentation of INV-02
+frontend/lib/features/inventory/presentation/bloc/return_stock_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-09,Implementation or presentation of INV-09
+frontend/lib/features/inventory/presentation/bloc/reverse_stock_document_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-13,Implementation or presentation of INV-13
+frontend/lib/features/inventory/presentation/bloc/transfer_stock_bloc.dart,Shahanda,S3,planned-code,PLANNED,INV-08,Implementation or presentation of INV-08
+frontend/lib/features/inventory/presentation/bloc/transition_stock_document_bloc.dart,Shahanda,S2,planned-code,PLANNED,INV-14,Implementation or presentation of INV-14
+frontend/lib/features/inventory/presentation/mappers/enforce_availability_mapper.dart,Shahanda,S2,planned-code,PLANNED,INV-15,Implementation or presentation of INV-15
+frontend/lib/features/inventory/presentation/mappers/enforce_idempotency_mapper.dart,Shahanda,S2,planned-code,PLANNED,INV-16,Implementation or presentation of INV-16
+frontend/lib/features/inventory/presentation/pages/adjust_stock_page.dart,Shahanda,S3,planned-code,PLANNED,INV-11,Implementation or presentation of INV-11
+frontend/lib/features/inventory/presentation/pages/attach_document_page.dart,Shahanda,S3,planned-code,PLANNED,INV-20,Implementation or presentation of INV-20
+frontend/lib/features/inventory/presentation/pages/finalize_stock_count_page.dart,Shahanda,S3,planned-code,PLANNED,INV-10,Implementation or presentation of INV-10
+frontend/lib/features/inventory/presentation/pages/get_stock_balances_page.dart,Shahanda,S2,planned-code,PLANNED,INV-17,Implementation or presentation of INV-17
+frontend/lib/features/inventory/presentation/pages/get_stock_ledger_page.dart,Shahanda,S2,planned-code,PLANNED,INV-18,Implementation or presentation of INV-18
+frontend/lib/features/inventory/presentation/pages/issue_agriculture_page.dart,Shahanda,S2,planned-code,PLANNED,INV-06,Implementation or presentation of INV-06
+frontend/lib/features/inventory/presentation/pages/issue_production_page.dart,Shahanda,S2,planned-code,PLANNED,INV-05,Implementation or presentation of INV-05
+frontend/lib/features/inventory/presentation/pages/issue_sales_page.dart,Shahanda,S2,planned-code,PLANNED,INV-07,Implementation or presentation of INV-07
+frontend/lib/features/inventory/presentation/pages/move_intermediate_stock_page.dart,Shahanda,S2,planned-code,PLANNED,INV-12,Implementation or presentation of INV-12
+frontend/lib/features/inventory/presentation/pages/post_opening_balance_page.dart,Shahanda,S2,planned-code,PLANNED,INV-01,Implementation or presentation of INV-01
+frontend/lib/features/inventory/presentation/pages/print_stock_document_page.dart,Shahanda,S3,planned-code,PLANNED,INV-19,Implementation or presentation of INV-19
+frontend/lib/features/inventory/presentation/pages/receive_harvest_page.dart,Shahanda,S2,planned-code,PLANNED,INV-03,Implementation or presentation of INV-03
+frontend/lib/features/inventory/presentation/pages/receive_production_page.dart,Shahanda,S2,planned-code,PLANNED,INV-04,Implementation or presentation of INV-04
+frontend/lib/features/inventory/presentation/pages/receive_purchase_page.dart,Shahanda,S2,planned-code,PLANNED,INV-02,Implementation or presentation of INV-02
+frontend/lib/features/inventory/presentation/pages/return_stock_page.dart,Shahanda,S3,planned-code,PLANNED,INV-09,Implementation or presentation of INV-09
+frontend/lib/features/inventory/presentation/pages/reverse_stock_document_page.dart,Shahanda,S3,planned-code,PLANNED,INV-13,Implementation or presentation of INV-13
+frontend/lib/features/inventory/presentation/pages/transfer_stock_page.dart,Shahanda,S3,planned-code,PLANNED,INV-08,Implementation or presentation of INV-08
+frontend/lib/features/inventory/presentation/pages/transition_stock_document_page.dart,Shahanda,S2,planned-code,PLANNED,INV-14,Implementation or presentation of INV-14
+frontend/lib/features/manufacturing/data/data_sources/manufacturing_remote_data_source.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Manufacturing
+frontend/lib/features/manufacturing/data/dtos/manufacturing_dto.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Manufacturing
+frontend/lib/features/manufacturing/data/repositories/manufacturing_repository_impl.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Manufacturing
+frontend/lib/features/manufacturing/domain/repositories/manufacturing_repository.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Manufacturing
+frontend/lib/features/manufacturing/domain/use_cases/create_reprocessing_order.dart,Shahanda,S5,planned-code,PLANNED,F2-08,Implementation or presentation of F2-08
+frontend/lib/features/manufacturing/domain/use_cases/create_sorting_order.dart,Ayman,S4,planned-code,PLANNED,F1-01,Implementation or presentation of F1-01
+frontend/lib/features/manufacturing/domain/use_cases/get_production_chain.dart,Shahanda,S5,planned-code,PLANNED,F2-10,Implementation or presentation of F2-10
+frontend/lib/features/manufacturing/domain/use_cases/post_sorting_order.dart,Ayman,S4,planned-code,PLANNED,F1-07,Implementation or presentation of F1-07
+frontend/lib/features/manufacturing/domain/use_cases/reconcile_sorting_order.dart,Ayman,S4,planned-code,PLANNED,F1-04,Implementation or presentation of F1-04
+frontend/lib/features/manufacturing/domain/use_cases/reconcile_stage.dart,Shahanda,S5,planned-code,PLANNED,F2-11,Implementation or presentation of F2-11
+frontend/lib/features/manufacturing/domain/use_cases/record_oven_stage.dart,Shahanda,S5,planned-code,PLANNED,F2-02,Implementation or presentation of F2-02
+frontend/lib/features/manufacturing/domain/use_cases/record_peeling_costs.dart,Shahanda,S5,planned-code,PLANNED,F2-12,Implementation or presentation of F2-12
+frontend/lib/features/manufacturing/domain/use_cases/record_peeling_stage.dart,Shahanda,S5,planned-code,PLANNED,F2-03,Implementation or presentation of F2-03
+frontend/lib/features/manufacturing/domain/use_cases/record_second_sort.dart,Shahanda,S5,planned-code,PLANNED,F2-07,Implementation or presentation of F2-07
+frontend/lib/features/manufacturing/domain/use_cases/record_sorting_costs.dart,Ayman,S4,planned-code,PLANNED,F1-06,Implementation or presentation of F1-06
+frontend/lib/features/manufacturing/domain/use_cases/record_sorting_inputs.dart,Ayman,S4,planned-code,PLANNED,F1-02,Implementation or presentation of F1-02
+frontend/lib/features/manufacturing/domain/use_cases/record_sorting_loss.dart,Ayman,S4,planned-code,PLANNED,F1-05,Implementation or presentation of F1-05
+frontend/lib/features/manufacturing/domain/use_cases/record_sorting_outputs.dart,Ayman,S4,planned-code,PLANNED,F1-03,Implementation or presentation of F1-03
+frontend/lib/features/manufacturing/domain/use_cases/route_nesba_direct.dart,Shahanda,S5,planned-code,PLANNED,F2-04,Implementation or presentation of F2-04
+frontend/lib/features/manufacturing/domain/use_cases/route_nesba_stored.dart,Shahanda,S5,planned-code,PLANNED,F2-05,Implementation or presentation of F2-05
+frontend/lib/features/manufacturing/domain/use_cases/select_nesba_path.dart,Shahanda,S5,planned-code,PLANNED,F2-06,Implementation or presentation of F2-06
+frontend/lib/features/manufacturing/domain/use_cases/select_peeling_raw_item.dart,Shahanda,S5,planned-code,PLANNED,F2-01,Implementation or presentation of F2-01
+frontend/lib/features/manufacturing/presentation/bloc/create_reprocessing_order_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-08,Implementation or presentation of F2-08
+frontend/lib/features/manufacturing/presentation/bloc/create_sorting_order_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-01,Implementation or presentation of F1-01
+frontend/lib/features/manufacturing/presentation/bloc/get_production_chain_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-10,Implementation or presentation of F2-10
+frontend/lib/features/manufacturing/presentation/bloc/post_sorting_order_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-07,Implementation or presentation of F1-07
+frontend/lib/features/manufacturing/presentation/bloc/reconcile_sorting_order_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-04,Implementation or presentation of F1-04
+frontend/lib/features/manufacturing/presentation/bloc/reconcile_stage_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-11,Implementation or presentation of F2-11
+frontend/lib/features/manufacturing/presentation/bloc/record_oven_stage_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-02,Implementation or presentation of F2-02
+frontend/lib/features/manufacturing/presentation/bloc/record_peeling_costs_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-12,Implementation or presentation of F2-12
+frontend/lib/features/manufacturing/presentation/bloc/record_peeling_stage_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-03,Implementation or presentation of F2-03
+frontend/lib/features/manufacturing/presentation/bloc/record_second_sort_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-07,Implementation or presentation of F2-07
+frontend/lib/features/manufacturing/presentation/bloc/record_sorting_costs_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-06,Implementation or presentation of F1-06
+frontend/lib/features/manufacturing/presentation/bloc/record_sorting_inputs_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-02,Implementation or presentation of F1-02
+frontend/lib/features/manufacturing/presentation/bloc/record_sorting_loss_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-05,Implementation or presentation of F1-05
+frontend/lib/features/manufacturing/presentation/bloc/record_sorting_outputs_bloc.dart,Ayman,S4,planned-code,PLANNED,F1-03,Implementation or presentation of F1-03
+frontend/lib/features/manufacturing/presentation/bloc/route_nesba_direct_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-04,Implementation or presentation of F2-04
+frontend/lib/features/manufacturing/presentation/bloc/route_nesba_stored_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-05,Implementation or presentation of F2-05
+frontend/lib/features/manufacturing/presentation/bloc/select_nesba_path_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-06,Implementation or presentation of F2-06
+frontend/lib/features/manufacturing/presentation/bloc/select_peeling_raw_item_bloc.dart,Shahanda,S5,planned-code,PLANNED,F2-01,Implementation or presentation of F2-01
+frontend/lib/features/manufacturing/presentation/mappers/prevent_double_counting_mapper.dart,Shahanda,S5,planned-code,PLANNED,F2-09,Implementation or presentation of F2-09
+frontend/lib/features/manufacturing/presentation/pages/create_reprocessing_order_page.dart,Shahanda,S5,planned-code,PLANNED,F2-08,Implementation or presentation of F2-08
+frontend/lib/features/manufacturing/presentation/pages/create_sorting_order_page.dart,Ayman,S4,planned-code,PLANNED,F1-01,Implementation or presentation of F1-01
+frontend/lib/features/manufacturing/presentation/pages/get_production_chain_page.dart,Shahanda,S5,planned-code,PLANNED,F2-10,Implementation or presentation of F2-10
+frontend/lib/features/manufacturing/presentation/pages/post_sorting_order_page.dart,Ayman,S4,planned-code,PLANNED,F1-07,Implementation or presentation of F1-07
+frontend/lib/features/manufacturing/presentation/pages/reconcile_sorting_order_page.dart,Ayman,S4,planned-code,PLANNED,F1-04,Implementation or presentation of F1-04
+frontend/lib/features/manufacturing/presentation/pages/reconcile_stage_page.dart,Shahanda,S5,planned-code,PLANNED,F2-11,Implementation or presentation of F2-11
+frontend/lib/features/manufacturing/presentation/pages/record_oven_stage_page.dart,Shahanda,S5,planned-code,PLANNED,F2-02,Implementation or presentation of F2-02
+frontend/lib/features/manufacturing/presentation/pages/record_peeling_costs_page.dart,Shahanda,S5,planned-code,PLANNED,F2-12,Implementation or presentation of F2-12
+frontend/lib/features/manufacturing/presentation/pages/record_peeling_stage_page.dart,Shahanda,S5,planned-code,PLANNED,F2-03,Implementation or presentation of F2-03
+frontend/lib/features/manufacturing/presentation/pages/record_second_sort_page.dart,Shahanda,S5,planned-code,PLANNED,F2-07,Implementation or presentation of F2-07
+frontend/lib/features/manufacturing/presentation/pages/record_sorting_costs_page.dart,Ayman,S4,planned-code,PLANNED,F1-06,Implementation or presentation of F1-06
+frontend/lib/features/manufacturing/presentation/pages/record_sorting_inputs_page.dart,Ayman,S4,planned-code,PLANNED,F1-02,Implementation or presentation of F1-02
+frontend/lib/features/manufacturing/presentation/pages/record_sorting_loss_page.dart,Ayman,S4,planned-code,PLANNED,F1-05,Implementation or presentation of F1-05
+frontend/lib/features/manufacturing/presentation/pages/record_sorting_outputs_page.dart,Ayman,S4,planned-code,PLANNED,F1-03,Implementation or presentation of F1-03
+frontend/lib/features/manufacturing/presentation/pages/route_nesba_direct_page.dart,Shahanda,S5,planned-code,PLANNED,F2-04,Implementation or presentation of F2-04
+frontend/lib/features/manufacturing/presentation/pages/route_nesba_stored_page.dart,Shahanda,S5,planned-code,PLANNED,F2-05,Implementation or presentation of F2-05
+frontend/lib/features/manufacturing/presentation/pages/select_nesba_path_page.dart,Shahanda,S5,planned-code,PLANNED,F2-06,Implementation or presentation of F2-06
+frontend/lib/features/manufacturing/presentation/pages/select_peeling_raw_item_page.dart,Shahanda,S5,planned-code,PLANNED,F2-01,Implementation or presentation of F2-01
+frontend/lib/features/master_data/data/data_sources/master_data_remote_data_source.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for MasterData
+frontend/lib/features/master_data/data/dtos/master_data_dto.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for MasterData
+frontend/lib/features/master_data/data/repositories/master_data_repository_impl.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for MasterData
+frontend/lib/features/master_data/domain/repositories/master_data_repository.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for MasterData
+frontend/lib/features/master_data/domain/use_cases/convert_quantity.dart,Shahanda,S1,planned-code,PLANNED,MD-09,Implementation or presentation of MD-09
+frontend/lib/features/master_data/domain/use_cases/create_seed_item.dart,Shahanda,S1,planned-code,PLANNED,MD-05,Implementation or presentation of MD-05
+frontend/lib/features/master_data/domain/use_cases/hold_rojekt_grades.dart,Shahanda,S1,planned-code,PLANNED,MD-06,Implementation or presentation of MD-06
+frontend/lib/features/master_data/domain/use_cases/list_item_categories.dart,Shahanda,S1,planned-code,PLANNED,MD-02,Implementation or presentation of MD-02
+frontend/lib/features/master_data/domain/use_cases/list_warehouses.dart,Shahanda,S1,planned-code,PLANNED,MD-08,Implementation or presentation of MD-08
+frontend/lib/features/master_data/domain/use_cases/manage_cost_centers.dart,Shahanda,S1,planned-code,PLANNED,MD-12,Implementation or presentation of MD-12
+frontend/lib/features/master_data/domain/use_cases/manage_items.dart,Shahanda,S1,planned-code,PLANNED,MD-01,Implementation or presentation of MD-01
+frontend/lib/features/master_data/domain/use_cases/manage_lots.dart,Shahanda,S1,planned-code,PLANNED,MD-13,Implementation or presentation of MD-13
+frontend/lib/features/master_data/domain/use_cases/manage_parties.dart,Shahanda,S1,planned-code,PLANNED,MD-11,Implementation or presentation of MD-11
+frontend/lib/features/master_data/domain/use_cases/search_item_aliases.dart,Shahanda,S1,planned-code,PLANNED,MD-03,Implementation or presentation of MD-03
+frontend/lib/features/master_data/presentation/bloc/convert_quantity_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-09,Implementation or presentation of MD-09
+frontend/lib/features/master_data/presentation/bloc/create_seed_item_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-05,Implementation or presentation of MD-05
+frontend/lib/features/master_data/presentation/bloc/hold_rojekt_grades_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-06,Implementation or presentation of MD-06
+frontend/lib/features/master_data/presentation/bloc/list_item_categories_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-02,Implementation or presentation of MD-02
+frontend/lib/features/master_data/presentation/bloc/list_warehouses_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-08,Implementation or presentation of MD-08
+frontend/lib/features/master_data/presentation/bloc/manage_cost_centers_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-12,Implementation or presentation of MD-12
+frontend/lib/features/master_data/presentation/bloc/manage_items_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-01,Implementation or presentation of MD-01
+frontend/lib/features/master_data/presentation/bloc/manage_lots_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-13,Implementation or presentation of MD-13
+frontend/lib/features/master_data/presentation/bloc/manage_parties_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-11,Implementation or presentation of MD-11
+frontend/lib/features/master_data/presentation/bloc/search_item_aliases_bloc.dart,Shahanda,S1,planned-code,PLANNED,MD-03,Implementation or presentation of MD-03
+frontend/lib/features/master_data/presentation/mappers/deactivate_item_mapper.dart,Shahanda,S1,planned-code,PLANNED,MD-07,Implementation or presentation of MD-07
+frontend/lib/features/master_data/presentation/mappers/hold_pending_units_mapper.dart,Shahanda,S1,planned-code,PLANNED,MD-10,Implementation or presentation of MD-10
+frontend/lib/features/master_data/presentation/mappers/separate_item_identities_mapper.dart,Shahanda,S1,planned-code,PLANNED,MD-04,Implementation or presentation of MD-04
+frontend/lib/features/master_data/presentation/pages/convert_quantity_page.dart,Shahanda,S1,planned-code,PLANNED,MD-09,Implementation or presentation of MD-09
+frontend/lib/features/master_data/presentation/pages/create_seed_item_page.dart,Shahanda,S1,planned-code,PLANNED,MD-05,Implementation or presentation of MD-05
+frontend/lib/features/master_data/presentation/pages/hold_rojekt_grades_page.dart,Shahanda,S1,planned-code,PLANNED,MD-06,Implementation or presentation of MD-06
+frontend/lib/features/master_data/presentation/pages/list_item_categories_page.dart,Shahanda,S1,planned-code,PLANNED,MD-02,Implementation or presentation of MD-02
+frontend/lib/features/master_data/presentation/pages/list_warehouses_page.dart,Shahanda,S1,planned-code,PLANNED,MD-08,Implementation or presentation of MD-08
+frontend/lib/features/master_data/presentation/pages/manage_cost_centers_page.dart,Shahanda,S1,planned-code,PLANNED,MD-12,Implementation or presentation of MD-12
+frontend/lib/features/master_data/presentation/pages/manage_items_page.dart,Shahanda,S1,planned-code,PLANNED,MD-01,Implementation or presentation of MD-01
+frontend/lib/features/master_data/presentation/pages/manage_lots_page.dart,Shahanda,S1,planned-code,PLANNED,MD-13,Implementation or presentation of MD-13
+frontend/lib/features/master_data/presentation/pages/manage_parties_page.dart,Shahanda,S1,planned-code,PLANNED,MD-11,Implementation or presentation of MD-11
+frontend/lib/features/master_data/presentation/pages/search_item_aliases_page.dart,Shahanda,S1,planned-code,PLANNED,MD-03,Implementation or presentation of MD-03
+frontend/lib/features/reporting/data/data_sources/reporting_remote_data_source.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Reporting
+frontend/lib/features/reporting/data/dtos/reporting_dto.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Reporting
+frontend/lib/features/reporting/data/repositories/reporting_repository_impl.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Reporting
+frontend/lib/features/reporting/domain/repositories/reporting_repository.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Reporting
+frontend/lib/features/reporting/domain/use_cases/agricultural_costs.dart,Ayman,S8,planned-code,PLANNED,REP-11,Implementation or presentation of REP-11
+frontend/lib/features/reporting/domain/use_cases/dashboard_kpis.dart,Ayman,S8,planned-code,PLANNED,REP-19,Implementation or presentation of REP-19
+frontend/lib/features/reporting/domain/use_cases/equipment_usage.dart,Ayman,S8,planned-code,PLANNED,REP-13,Implementation or presentation of REP-13
+frontend/lib/features/reporting/domain/use_cases/executive_reports.dart,Ayman,S8,planned-code,PLANNED,REP-18,Implementation or presentation of REP-18
+frontend/lib/features/reporting/domain/use_cases/export_reports.dart,Ayman,S8,planned-code,PLANNED,REP-20,Implementation or presentation of REP-20
+frontend/lib/features/reporting/domain/use_cases/finance_expenses.dart,Ayman,S8,planned-code,PLANNED,REP-17,Implementation or presentation of REP-17
+frontend/lib/features/reporting/domain/use_cases/item_movement.dart,Shahanda,S8,planned-code,PLANNED,REP-02,Implementation or presentation of REP-02
+frontend/lib/features/reporting/domain/use_cases/nesba_recovered.dart,Shahanda,S8,planned-code,PLANNED,REP-09,Implementation or presentation of REP-09
+frontend/lib/features/reporting/domain/use_cases/party_activity.dart,Ayman,S8,planned-code,PLANNED,REP-15,Implementation or presentation of REP-15
+frontend/lib/features/reporting/domain/use_cases/peeling_production.dart,Shahanda,S8,planned-code,PLANNED,REP-07,Implementation or presentation of REP-07
+frontend/lib/features/reporting/domain/use_cases/production_costs.dart,Shahanda,S8,planned-code,PLANNED,REP-10,Implementation or presentation of REP-10
+frontend/lib/features/reporting/domain/use_cases/production_loss.dart,Shahanda,S8,planned-code,PLANNED,REP-08,Implementation or presentation of REP-08
+frontend/lib/features/reporting/domain/use_cases/purchase_sales.dart,Ayman,S8,planned-code,PLANNED,REP-16,Implementation or presentation of REP-16
+frontend/lib/features/reporting/domain/use_cases/receipts_issues.dart,Shahanda,S8,planned-code,PLANNED,REP-03,Implementation or presentation of REP-03
+frontend/lib/features/reporting/domain/use_cases/sorting_production.dart,Shahanda,S8,planned-code,PLANNED,REP-06,Implementation or presentation of REP-06
+frontend/lib/features/reporting/domain/use_cases/stock_counts.dart,Shahanda,S8,planned-code,PLANNED,REP-05,Implementation or presentation of REP-05
+frontend/lib/features/reporting/domain/use_cases/stock_transfers.dart,Shahanda,S8,planned-code,PLANNED,REP-04,Implementation or presentation of REP-04
+frontend/lib/features/reporting/domain/use_cases/transport_trips.dart,Ayman,S8,planned-code,PLANNED,REP-14,Implementation or presentation of REP-14
+frontend/lib/features/reporting/domain/use_cases/warehouse_balances.dart,Shahanda,S8,planned-code,PLANNED,REP-01,Implementation or presentation of REP-01
+frontend/lib/features/reporting/domain/use_cases/work_units.dart,Ayman,S8,planned-code,PLANNED,REP-12,Implementation or presentation of REP-12
+frontend/lib/features/reporting/presentation/bloc/agricultural_costs_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-11,Implementation or presentation of REP-11
+frontend/lib/features/reporting/presentation/bloc/dashboard_kpis_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-19,Implementation or presentation of REP-19
+frontend/lib/features/reporting/presentation/bloc/equipment_usage_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-13,Implementation or presentation of REP-13
+frontend/lib/features/reporting/presentation/bloc/executive_reports_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-18,Implementation or presentation of REP-18
+frontend/lib/features/reporting/presentation/bloc/export_reports_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-20,Implementation or presentation of REP-20
+frontend/lib/features/reporting/presentation/bloc/finance_expenses_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-17,Implementation or presentation of REP-17
+frontend/lib/features/reporting/presentation/bloc/item_movement_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-02,Implementation or presentation of REP-02
+frontend/lib/features/reporting/presentation/bloc/nesba_recovered_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-09,Implementation or presentation of REP-09
+frontend/lib/features/reporting/presentation/bloc/party_activity_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-15,Implementation or presentation of REP-15
+frontend/lib/features/reporting/presentation/bloc/peeling_production_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-07,Implementation or presentation of REP-07
+frontend/lib/features/reporting/presentation/bloc/production_costs_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-10,Implementation or presentation of REP-10
+frontend/lib/features/reporting/presentation/bloc/production_loss_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-08,Implementation or presentation of REP-08
+frontend/lib/features/reporting/presentation/bloc/purchase_sales_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-16,Implementation or presentation of REP-16
+frontend/lib/features/reporting/presentation/bloc/receipts_issues_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-03,Implementation or presentation of REP-03
+frontend/lib/features/reporting/presentation/bloc/sorting_production_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-06,Implementation or presentation of REP-06
+frontend/lib/features/reporting/presentation/bloc/stock_counts_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-05,Implementation or presentation of REP-05
+frontend/lib/features/reporting/presentation/bloc/stock_transfers_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-04,Implementation or presentation of REP-04
+frontend/lib/features/reporting/presentation/bloc/transport_trips_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-14,Implementation or presentation of REP-14
+frontend/lib/features/reporting/presentation/bloc/warehouse_balances_bloc.dart,Shahanda,S8,planned-code,PLANNED,REP-01,Implementation or presentation of REP-01
+frontend/lib/features/reporting/presentation/bloc/work_units_bloc.dart,Ayman,S8,planned-code,PLANNED,REP-12,Implementation or presentation of REP-12
+frontend/lib/features/reporting/presentation/pages/agricultural_costs_page.dart,Ayman,S8,planned-code,PLANNED,REP-11,Implementation or presentation of REP-11
+frontend/lib/features/reporting/presentation/pages/dashboard_kpis_page.dart,Ayman,S8,planned-code,PLANNED,REP-19,Implementation or presentation of REP-19
+frontend/lib/features/reporting/presentation/pages/equipment_usage_page.dart,Ayman,S8,planned-code,PLANNED,REP-13,Implementation or presentation of REP-13
+frontend/lib/features/reporting/presentation/pages/executive_reports_page.dart,Ayman,S8,planned-code,PLANNED,REP-18,Implementation or presentation of REP-18
+frontend/lib/features/reporting/presentation/pages/export_reports_page.dart,Ayman,S8,planned-code,PLANNED,REP-20,Implementation or presentation of REP-20
+frontend/lib/features/reporting/presentation/pages/finance_expenses_page.dart,Ayman,S8,planned-code,PLANNED,REP-17,Implementation or presentation of REP-17
+frontend/lib/features/reporting/presentation/pages/item_movement_page.dart,Shahanda,S8,planned-code,PLANNED,REP-02,Implementation or presentation of REP-02
+frontend/lib/features/reporting/presentation/pages/nesba_recovered_page.dart,Shahanda,S8,planned-code,PLANNED,REP-09,Implementation or presentation of REP-09
+frontend/lib/features/reporting/presentation/pages/party_activity_page.dart,Ayman,S8,planned-code,PLANNED,REP-15,Implementation or presentation of REP-15
+frontend/lib/features/reporting/presentation/pages/peeling_production_page.dart,Shahanda,S8,planned-code,PLANNED,REP-07,Implementation or presentation of REP-07
+frontend/lib/features/reporting/presentation/pages/production_costs_page.dart,Shahanda,S8,planned-code,PLANNED,REP-10,Implementation or presentation of REP-10
+frontend/lib/features/reporting/presentation/pages/production_loss_page.dart,Shahanda,S8,planned-code,PLANNED,REP-08,Implementation or presentation of REP-08
+frontend/lib/features/reporting/presentation/pages/purchase_sales_page.dart,Ayman,S8,planned-code,PLANNED,REP-16,Implementation or presentation of REP-16
+frontend/lib/features/reporting/presentation/pages/receipts_issues_page.dart,Shahanda,S8,planned-code,PLANNED,REP-03,Implementation or presentation of REP-03
+frontend/lib/features/reporting/presentation/pages/sorting_production_page.dart,Shahanda,S8,planned-code,PLANNED,REP-06,Implementation or presentation of REP-06
+frontend/lib/features/reporting/presentation/pages/stock_counts_page.dart,Shahanda,S8,planned-code,PLANNED,REP-05,Implementation or presentation of REP-05
+frontend/lib/features/reporting/presentation/pages/stock_transfers_page.dart,Shahanda,S8,planned-code,PLANNED,REP-04,Implementation or presentation of REP-04
+frontend/lib/features/reporting/presentation/pages/transport_trips_page.dart,Ayman,S8,planned-code,PLANNED,REP-14,Implementation or presentation of REP-14
+frontend/lib/features/reporting/presentation/pages/warehouse_balances_page.dart,Shahanda,S8,planned-code,PLANNED,REP-01,Implementation or presentation of REP-01
+frontend/lib/features/reporting/presentation/pages/work_units_page.dart,Ayman,S8,planned-code,PLANNED,REP-12,Implementation or presentation of REP-12
+frontend/lib/features/system/data/data_sources/system_remote_data_source.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for System
+frontend/lib/features/system/data/dtos/system_dto.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for System
+frontend/lib/features/system/data/repositories/system_repository_impl.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for System
+frontend/lib/features/system/domain/repositories/system_repository.dart,Ayman,S1,planned-code,PLANNED,,Domain interface or data adapter for System
+frontend/lib/features/system/domain/use_cases/approval_notifications.dart,Ayman,S8,planned-code,PLANNED,SYS-01,Implementation or presentation of SYS-01
+frontend/lib/features/system/domain/use_cases/low_stock_alerts.dart,Ayman,S8,planned-code,PLANNED,SYS-02,Implementation or presentation of SYS-02
+frontend/lib/features/system/domain/use_cases/manage_settings.dart,Ayman,S8,planned-code,PLANNED,SYS-03,Implementation or presentation of SYS-03
+frontend/lib/features/system/domain/use_cases/view_audit_log.dart,Ayman,S8,planned-code,PLANNED,SYS-05,Implementation or presentation of SYS-05
+frontend/lib/features/system/presentation/bloc/approval_notifications_bloc.dart,Ayman,S8,planned-code,PLANNED,SYS-01,Implementation or presentation of SYS-01
+frontend/lib/features/system/presentation/bloc/low_stock_alerts_bloc.dart,Ayman,S8,planned-code,PLANNED,SYS-02,Implementation or presentation of SYS-02
+frontend/lib/features/system/presentation/bloc/manage_settings_bloc.dart,Ayman,S8,planned-code,PLANNED,SYS-03,Implementation or presentation of SYS-03
+frontend/lib/features/system/presentation/bloc/view_audit_log_bloc.dart,Ayman,S8,planned-code,PLANNED,SYS-05,Implementation or presentation of SYS-05
+frontend/lib/features/system/presentation/mappers/number_documents_mapper.dart,Ayman,S8,planned-code,PLANNED,SYS-04,Implementation or presentation of SYS-04
+frontend/lib/features/system/presentation/pages/approval_notifications_page.dart,Ayman,S8,planned-code,PLANNED,SYS-01,Implementation or presentation of SYS-01
+frontend/lib/features/system/presentation/pages/low_stock_alerts_page.dart,Ayman,S8,planned-code,PLANNED,SYS-02,Implementation or presentation of SYS-02
+frontend/lib/features/system/presentation/pages/manage_settings_page.dart,Ayman,S8,planned-code,PLANNED,SYS-03,Implementation or presentation of SYS-03
+frontend/lib/features/system/presentation/pages/view_audit_log_page.dart,Ayman,S8,planned-code,PLANNED,SYS-05,Implementation or presentation of SYS-05
+frontend/lib/features/trading/data/data_sources/trading_remote_data_source.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Trading
+frontend/lib/features/trading/data/dtos/trading_dto.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Trading
+frontend/lib/features/trading/data/repositories/trading_repository_impl.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Trading
+frontend/lib/features/trading/domain/repositories/trading_repository.dart,Shahanda,S1,planned-code,PLANNED,,Domain interface or data adapter for Trading
+frontend/lib/features/trading/domain/use_cases/configure_invoice_template.dart,Shahanda,S3,planned-code,PLANNED,PS-05,Implementation or presentation of PS-05
+frontend/lib/features/trading/domain/use_cases/create_purchase.dart,Shahanda,S3,planned-code,PLANNED,PS-01,Implementation or presentation of PS-01
+frontend/lib/features/trading/domain/use_cases/create_sale.dart,Shahanda,S3,planned-code,PLANNED,PS-02,Implementation or presentation of PS-02
+frontend/lib/features/trading/presentation/bloc/configure_invoice_template_bloc.dart,Shahanda,S3,planned-code,PLANNED,PS-05,Implementation or presentation of PS-05
+frontend/lib/features/trading/presentation/bloc/create_purchase_bloc.dart,Shahanda,S3,planned-code,PLANNED,PS-01,Implementation or presentation of PS-01
+frontend/lib/features/trading/presentation/bloc/create_sale_bloc.dart,Shahanda,S3,planned-code,PLANNED,PS-02,Implementation or presentation of PS-02
+frontend/lib/features/trading/presentation/mappers/hold_automatic_receivables_mapper.dart,Shahanda,S3,planned-code,PLANNED,PS-04,Implementation or presentation of PS-04
+frontend/lib/features/trading/presentation/mappers/snapshot_party_mapper.dart,Shahanda,S3,planned-code,PLANNED,PS-03,Implementation or presentation of PS-03
+frontend/lib/features/trading/presentation/pages/configure_invoice_template_page.dart,Shahanda,S3,planned-code,PLANNED,PS-05,Implementation or presentation of PS-05
+frontend/lib/features/trading/presentation/pages/create_purchase_page.dart,Shahanda,S3,planned-code,PLANNED,PS-01,Implementation or presentation of PS-01
+frontend/lib/features/trading/presentation/pages/create_sale_page.dart,Shahanda,S3,planned-code,PLANNED,PS-02,Implementation or presentation of PS-02
+frontend/lib/main.dart,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/pubspec.yaml,Ayman,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/test/architecture/import_boundaries_test.dart,Shahanda,S0,planned-code,PLANNED,,Shared Flutter component; requires review by the other Flutter member.
+frontend/test/features/agriculture/get_agricultural_costs_test.dart,Ayman,S6,planned-code,PLANNED,AGR-11,UI/state test for AT-AGR-11
+frontend/test/features/agriculture/get_agricultural_stock_test.dart,Ayman,S6,planned-code,PLANNED,AGR-01,UI/state test for AT-AGR-01
+frontend/test/features/agriculture/issue_stage_inputs_test.dart,Ayman,S6,planned-code,PLANNED,AGR-05,UI/state test for AT-AGR-05
+frontend/test/features/agriculture/manage_agricultural_cash_test.dart,Ayman,S6,planned-code,PLANNED,AGR-08,UI/state test for AT-AGR-08
+frontend/test/features/agriculture/manage_agricultural_stages_test.dart,Ayman,S6,planned-code,PLANNED,AGR-04,UI/state test for AT-AGR-04
+frontend/test/features/agriculture/manage_equipment_test.dart,Ayman,S6,planned-code,PLANNED,AGR-06,UI/state test for AT-AGR-06
+frontend/test/features/agriculture/manage_seasons_test.dart,Ayman,S6,planned-code,PLANNED,AGR-02,UI/state test for AT-AGR-02
+frontend/test/features/agriculture/manage_transport_test.dart,Ayman,S6,planned-code,PLANNED,AGR-09,UI/state test for AT-AGR-09
+frontend/test/features/agriculture/manage_work_units_test.dart,Ayman,S6,planned-code,PLANNED,AGR-03,UI/state test for AT-AGR-03
+frontend/test/features/agriculture/receive_harvest_test.dart,Ayman,S6,planned-code,PLANNED,AGR-10,UI/state test for AT-AGR-10
+frontend/test/features/agriculture/record_equipment_usage_test.dart,Ayman,S6,planned-code,PLANNED,AGR-07,UI/state test for AT-AGR-07
+frontend/test/features/auth/assign_factory_operators_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-09,UI/state test for AT-AUTH-09
+frontend/test/features/auth/authenticate_user_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-01,UI/state test for AT-AUTH-01
+frontend/test/features/auth/change_first_password_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-02,UI/state test for AT-AUTH-02
+frontend/test/features/auth/configure_main_users_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-10,UI/state test for AT-AUTH-10
+frontend/test/features/auth/enforce_scopes_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-08,UI/state test for AT-AUTH-08
+frontend/test/features/auth/enroll_and_verify_mfa_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-05,UI/state test for AT-AUTH-05
+frontend/test/features/auth/get_my_profile_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-11,UI/state test for AT-AUTH-11
+frontend/test/features/auth/lock_account_and_login_history_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-04,UI/state test for AT-AUTH-04
+frontend/test/features/auth/manage_account_status_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-03,UI/state test for AT-AUTH-03
+frontend/test/features/auth/manage_roles_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-07,UI/state test for AT-AUTH-07
+frontend/test/features/auth/revoke_sessions_test.dart,Ayman,S1,planned-code,PLANNED,AUTH-06,UI/state test for AT-AUTH-06
+frontend/test/features/finance/get_activity_costs_test.dart,Ayman,S7,planned-code,PLANNED,FIN-04,UI/state test for AT-FIN-04
+frontend/test/features/finance/get_party_statements_test.dart,Ayman,S7,planned-code,PLANNED,FIN-02,UI/state test for AT-FIN-02
+frontend/test/features/finance/hold_automatic_posting_test.dart,Ayman,S7,planned-code,PLANNED,FIN-09,UI/state test for AT-FIN-09
+frontend/test/features/finance/manage_cash_bank_accounts_test.dart,Ayman,S7,planned-code,PLANNED,FIN-01,UI/state test for AT-FIN-01
+frontend/test/features/finance/manage_chart_of_accounts_test.dart,Ayman,S7,planned-code,PLANNED,FIN-05,UI/state test for AT-FIN-05
+frontend/test/features/finance/manage_expenses_test.dart,Ayman,S7,planned-code,PLANNED,FIN-03,UI/state test for AT-FIN-03
+frontend/test/features/finance/post_journal_test.dart,Ayman,S7,planned-code,PLANNED,FIN-06,UI/state test for AT-FIN-06
+frontend/test/features/finance/reverse_journal_test.dart,Ayman,S7,planned-code,PLANNED,FIN-07,UI/state test for AT-FIN-07
+frontend/test/features/finance/settle_open_items_test.dart,Ayman,S7,planned-code,PLANNED,FIN-08,UI/state test for AT-FIN-08
+frontend/test/features/inventory/adjust_stock_test.dart,Shahanda,S3,planned-code,PLANNED,INV-11,UI/state test for AT-INV-11
+frontend/test/features/inventory/attach_document_test.dart,Shahanda,S3,planned-code,PLANNED,INV-20,UI/state test for AT-INV-20
+frontend/test/features/inventory/enforce_availability_test.dart,Shahanda,S2,planned-code,PLANNED,INV-15,UI/state test for AT-INV-15
+frontend/test/features/inventory/enforce_idempotency_test.dart,Shahanda,S2,planned-code,PLANNED,INV-16,UI/state test for AT-INV-16
+frontend/test/features/inventory/finalize_stock_count_test.dart,Shahanda,S3,planned-code,PLANNED,INV-10,UI/state test for AT-INV-10
+frontend/test/features/inventory/get_stock_balances_test.dart,Shahanda,S2,planned-code,PLANNED,INV-17,UI/state test for AT-INV-17
+frontend/test/features/inventory/get_stock_ledger_test.dart,Shahanda,S2,planned-code,PLANNED,INV-18,UI/state test for AT-INV-18
+frontend/test/features/inventory/issue_agriculture_test.dart,Shahanda,S2,planned-code,PLANNED,INV-06,UI/state test for AT-INV-06
+frontend/test/features/inventory/issue_production_test.dart,Shahanda,S2,planned-code,PLANNED,INV-05,UI/state test for AT-INV-05
+frontend/test/features/inventory/issue_sales_test.dart,Shahanda,S2,planned-code,PLANNED,INV-07,UI/state test for AT-INV-07
+frontend/test/features/inventory/move_intermediate_stock_test.dart,Shahanda,S2,planned-code,PLANNED,INV-12,UI/state test for AT-INV-12
+frontend/test/features/inventory/post_opening_balance_test.dart,Shahanda,S2,planned-code,PLANNED,INV-01,UI/state test for AT-INV-01
+frontend/test/features/inventory/print_stock_document_test.dart,Shahanda,S3,planned-code,PLANNED,INV-19,UI/state test for AT-INV-19
+frontend/test/features/inventory/receive_harvest_test.dart,Shahanda,S2,planned-code,PLANNED,INV-03,UI/state test for AT-INV-03
+frontend/test/features/inventory/receive_production_test.dart,Shahanda,S2,planned-code,PLANNED,INV-04,UI/state test for AT-INV-04
+frontend/test/features/inventory/receive_purchase_test.dart,Shahanda,S2,planned-code,PLANNED,INV-02,UI/state test for AT-INV-02
+frontend/test/features/inventory/return_stock_test.dart,Shahanda,S3,planned-code,PLANNED,INV-09,UI/state test for AT-INV-09
+frontend/test/features/inventory/reverse_stock_document_test.dart,Shahanda,S3,planned-code,PLANNED,INV-13,UI/state test for AT-INV-13
+frontend/test/features/inventory/transfer_stock_test.dart,Shahanda,S3,planned-code,PLANNED,INV-08,UI/state test for AT-INV-08
+frontend/test/features/inventory/transition_stock_document_test.dart,Shahanda,S2,planned-code,PLANNED,INV-14,UI/state test for AT-INV-14
+frontend/test/features/manufacturing/create_reprocessing_order_test.dart,Shahanda,S5,planned-code,PLANNED,F2-08,UI/state test for AT-F2-08
+frontend/test/features/manufacturing/create_sorting_order_test.dart,Ayman,S4,planned-code,PLANNED,F1-01,UI/state test for AT-F1-01
+frontend/test/features/manufacturing/get_production_chain_test.dart,Shahanda,S5,planned-code,PLANNED,F2-10,UI/state test for AT-F2-10
+frontend/test/features/manufacturing/post_sorting_order_test.dart,Ayman,S4,planned-code,PLANNED,F1-07,UI/state test for AT-F1-07
+frontend/test/features/manufacturing/prevent_double_counting_test.dart,Shahanda,S5,planned-code,PLANNED,F2-09,UI/state test for AT-F2-09
+frontend/test/features/manufacturing/reconcile_sorting_order_test.dart,Ayman,S4,planned-code,PLANNED,F1-04,UI/state test for AT-F1-04
+frontend/test/features/manufacturing/reconcile_stage_test.dart,Shahanda,S5,planned-code,PLANNED,F2-11,UI/state test for AT-F2-11
+frontend/test/features/manufacturing/record_oven_stage_test.dart,Shahanda,S5,planned-code,PLANNED,F2-02,UI/state test for AT-F2-02
+frontend/test/features/manufacturing/record_peeling_costs_test.dart,Shahanda,S5,planned-code,PLANNED,F2-12,UI/state test for AT-F2-12
+frontend/test/features/manufacturing/record_peeling_stage_test.dart,Shahanda,S5,planned-code,PLANNED,F2-03,UI/state test for AT-F2-03
+frontend/test/features/manufacturing/record_second_sort_test.dart,Shahanda,S5,planned-code,PLANNED,F2-07,UI/state test for AT-F2-07
+frontend/test/features/manufacturing/record_sorting_costs_test.dart,Ayman,S4,planned-code,PLANNED,F1-06,UI/state test for AT-F1-06
+frontend/test/features/manufacturing/record_sorting_inputs_test.dart,Ayman,S4,planned-code,PLANNED,F1-02,UI/state test for AT-F1-02
+frontend/test/features/manufacturing/record_sorting_loss_test.dart,Ayman,S4,planned-code,PLANNED,F1-05,UI/state test for AT-F1-05
+frontend/test/features/manufacturing/record_sorting_outputs_test.dart,Ayman,S4,planned-code,PLANNED,F1-03,UI/state test for AT-F1-03
+frontend/test/features/manufacturing/route_nesba_direct_test.dart,Shahanda,S5,planned-code,PLANNED,F2-04,UI/state test for AT-F2-04
+frontend/test/features/manufacturing/route_nesba_stored_test.dart,Shahanda,S5,planned-code,PLANNED,F2-05,UI/state test for AT-F2-05
+frontend/test/features/manufacturing/select_nesba_path_test.dart,Shahanda,S5,planned-code,PLANNED,F2-06,UI/state test for AT-F2-06
+frontend/test/features/manufacturing/select_peeling_raw_item_test.dart,Shahanda,S5,planned-code,PLANNED,F2-01,UI/state test for AT-F2-01
+frontend/test/features/master_data/convert_quantity_test.dart,Shahanda,S1,planned-code,PLANNED,MD-09,UI/state test for AT-MD-09
+frontend/test/features/master_data/create_seed_item_test.dart,Shahanda,S1,planned-code,PLANNED,MD-05,UI/state test for AT-MD-05
+frontend/test/features/master_data/deactivate_item_test.dart,Shahanda,S1,planned-code,PLANNED,MD-07,UI/state test for AT-MD-07
+frontend/test/features/master_data/hold_pending_units_test.dart,Shahanda,S1,planned-code,PLANNED,MD-10,UI/state test for AT-MD-10
+frontend/test/features/master_data/hold_rojekt_grades_test.dart,Shahanda,S1,planned-code,PLANNED,MD-06,UI/state test for AT-MD-06
+frontend/test/features/master_data/list_item_categories_test.dart,Shahanda,S1,planned-code,PLANNED,MD-02,UI/state test for AT-MD-02
+frontend/test/features/master_data/list_warehouses_test.dart,Shahanda,S1,planned-code,PLANNED,MD-08,UI/state test for AT-MD-08
+frontend/test/features/master_data/manage_cost_centers_test.dart,Shahanda,S1,planned-code,PLANNED,MD-12,UI/state test for AT-MD-12
+frontend/test/features/master_data/manage_items_test.dart,Shahanda,S1,planned-code,PLANNED,MD-01,UI/state test for AT-MD-01
+frontend/test/features/master_data/manage_lots_test.dart,Shahanda,S1,planned-code,PLANNED,MD-13,UI/state test for AT-MD-13
+frontend/test/features/master_data/manage_parties_test.dart,Shahanda,S1,planned-code,PLANNED,MD-11,UI/state test for AT-MD-11
+frontend/test/features/master_data/search_item_aliases_test.dart,Shahanda,S1,planned-code,PLANNED,MD-03,UI/state test for AT-MD-03
+frontend/test/features/master_data/separate_item_identities_test.dart,Shahanda,S1,planned-code,PLANNED,MD-04,UI/state test for AT-MD-04
+frontend/test/features/platform/arabic_errors_test.dart,Ayman,S0,planned-code,PLANNED,UI-09,UI/state test for AT-UI-09
+frontend/test/features/platform/arabic_rtl_test.dart,Ayman,S0,planned-code,PLANNED,UI-01,UI/state test for AT-UI-01
+frontend/test/features/platform/connection_health_test.dart,Ayman,S1,planned-code,PLANNED,UI-05,UI/state test for AT-UI-05
+frontend/test/features/platform/navigation_shell_test.dart,Ayman,S0,planned-code,PLANNED,UI-02,UI/state test for AT-UI-02
+frontend/test/features/platform/permission_actions_test.dart,Ayman,S1,planned-code,PLANNED,UI-08,UI/state test for AT-UI-08
+frontend/test/features/platform/print_export_test.dart,Ayman,S8,planned-code,PLANNED,UI-07,UI/state test for AT-UI-07
+frontend/test/features/platform/search_filters_test.dart,Ayman,S8,planned-code,PLANNED,UI-06,UI/state test for AT-UI-06
+frontend/test/features/platform/section_dashboard_test.dart,Ayman,S1,planned-code,PLANNED,UI-03,UI/state test for AT-UI-03
+frontend/test/features/platform/section_identity_test.dart,Ayman,S0,planned-code,PLANNED,UI-04,UI/state test for AT-UI-04
+frontend/test/features/reporting/agricultural_costs_test.dart,Ayman,S8,planned-code,PLANNED,REP-11,UI/state test for AT-REP-11
+frontend/test/features/reporting/dashboard_kpis_test.dart,Ayman,S8,planned-code,PLANNED,REP-19,UI/state test for AT-REP-19
+frontend/test/features/reporting/equipment_usage_test.dart,Ayman,S8,planned-code,PLANNED,REP-13,UI/state test for AT-REP-13
+frontend/test/features/reporting/executive_reports_test.dart,Ayman,S8,planned-code,PLANNED,REP-18,UI/state test for AT-REP-18
+frontend/test/features/reporting/export_reports_test.dart,Ayman,S8,planned-code,PLANNED,REP-20,UI/state test for AT-REP-20
+frontend/test/features/reporting/finance_expenses_test.dart,Ayman,S8,planned-code,PLANNED,REP-17,UI/state test for AT-REP-17
+frontend/test/features/reporting/item_movement_test.dart,Shahanda,S8,planned-code,PLANNED,REP-02,UI/state test for AT-REP-02
+frontend/test/features/reporting/nesba_recovered_test.dart,Shahanda,S8,planned-code,PLANNED,REP-09,UI/state test for AT-REP-09
+frontend/test/features/reporting/party_activity_test.dart,Ayman,S8,planned-code,PLANNED,REP-15,UI/state test for AT-REP-15
+frontend/test/features/reporting/peeling_production_test.dart,Shahanda,S8,planned-code,PLANNED,REP-07,UI/state test for AT-REP-07
+frontend/test/features/reporting/production_costs_test.dart,Shahanda,S8,planned-code,PLANNED,REP-10,UI/state test for AT-REP-10
+frontend/test/features/reporting/production_loss_test.dart,Shahanda,S8,planned-code,PLANNED,REP-08,UI/state test for AT-REP-08
+frontend/test/features/reporting/purchase_sales_test.dart,Ayman,S8,planned-code,PLANNED,REP-16,UI/state test for AT-REP-16
+frontend/test/features/reporting/receipts_issues_test.dart,Shahanda,S8,planned-code,PLANNED,REP-03,UI/state test for AT-REP-03
+frontend/test/features/reporting/sorting_production_test.dart,Shahanda,S8,planned-code,PLANNED,REP-06,UI/state test for AT-REP-06
+frontend/test/features/reporting/stock_counts_test.dart,Shahanda,S8,planned-code,PLANNED,REP-05,UI/state test for AT-REP-05
+frontend/test/features/reporting/stock_transfers_test.dart,Shahanda,S8,planned-code,PLANNED,REP-04,UI/state test for AT-REP-04
+frontend/test/features/reporting/transport_trips_test.dart,Ayman,S8,planned-code,PLANNED,REP-14,UI/state test for AT-REP-14
+frontend/test/features/reporting/warehouse_balances_test.dart,Shahanda,S8,planned-code,PLANNED,REP-01,UI/state test for AT-REP-01
+frontend/test/features/reporting/work_units_test.dart,Ayman,S8,planned-code,PLANNED,REP-12,UI/state test for AT-REP-12
+frontend/test/features/system/approval_notifications_test.dart,Ayman,S8,planned-code,PLANNED,SYS-01,UI/state test for AT-SYS-01
+frontend/test/features/system/low_stock_alerts_test.dart,Ayman,S8,planned-code,PLANNED,SYS-02,UI/state test for AT-SYS-02
+frontend/test/features/system/manage_settings_test.dart,Ayman,S8,planned-code,PLANNED,SYS-03,UI/state test for AT-SYS-03
+frontend/test/features/system/number_documents_test.dart,Ayman,S8,planned-code,PLANNED,SYS-04,UI/state test for AT-SYS-04
+frontend/test/features/system/view_audit_log_test.dart,Ayman,S8,planned-code,PLANNED,SYS-05,UI/state test for AT-SYS-05
+frontend/test/features/trading/configure_invoice_template_test.dart,Shahanda,S3,planned-code,PLANNED,PS-05,UI/state test for AT-PS-05
+frontend/test/features/trading/create_purchase_test.dart,Shahanda,S3,planned-code,PLANNED,PS-01,UI/state test for AT-PS-01
+frontend/test/features/trading/create_sale_test.dart,Shahanda,S3,planned-code,PLANNED,PS-02,UI/state test for AT-PS-02
+frontend/test/features/trading/hold_automatic_receivables_test.dart,Shahanda,S3,planned-code,PLANNED,PS-04,UI/state test for AT-PS-04
+frontend/test/features/trading/snapshot_party_test.dart,Shahanda,S3,planned-code,PLANNED,PS-03,UI/state test for AT-PS-03
+ops/backup/Backup-Database.ps1,Emad,S8,planned-code,PLANNED,OPS-03,Implementation or support of OPS-03
+ops/backup/Restore-Database.ps1,Emad,S8,planned-code,PLANNED,OPS-04,Implementation or support of OPS-04
+ops/runbooks/DISK_INSPECTION_AR.md,Emad,S9,planned-code,PLANNED,OPS-06,Implementation or support of OPS-06
+ops/vpn/tailscale-policy.example.hujson,Emad,S8,planned-code,PLANNED,OPS-02,Implementation or support of OPS-02
+ops/windows/Install-Services.ps1,Emad,S8,planned-code,PLANNED,OPS-01,Implementation or support of OPS-01

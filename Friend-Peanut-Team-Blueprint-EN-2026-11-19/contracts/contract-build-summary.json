@@ -1,0 +1,15 @@
+{
+  "features": 128,
+  "tables": 77,
+  "operations": 245,
+  "sprints": 10,
+  "backendOwners": {
+    "Mayar": 46,
+    "Yara": 43,
+    "Emad": 39
+  },
+  "frontendOwners": {
+    "Ayman": 62,
+    "Shahanda": 66
+  }
+}

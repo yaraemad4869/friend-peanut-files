@@ -1,0 +1,96 @@
+classDiagram
+direction LR
+class DocumentHeader {
+ +Guid Id
+ +DocumentStatus Status
+ +long Version
+ +Submit()
+ +Approve(actor)
+ +Post(actor)
+ +Cancel(reason)
+}
+class StockDocument {
+ +DocumentHeader Header
+ +WarehouseId Warehouse
+ +AddLine(line)
+ +EnsureDraft()
+}
+class StockLine {
+ +ItemId Item
+ +LotId Lot
+ +Quantity EnteredQuantity
+ +Quantity BaseQuantity
+}
+class Quantity {
+ +decimal Value
+ +UnitId Unit
+ +AddCompatible(other)
+}
+class Money {
+ +decimal Amount
+ +string CurrencyCode
+ +AddSameCurrency(other)
+}
+class JournalEntry {
+ +DocumentHeader Header
+ +EnsureBalanced()
+}
+class JournalLine {
+ +Money Debit
+ +Money Credit
+}
+class ProductionOrder {
+ +DocumentHeader Header
+ +FactoryId Factory
+ +ReconcileMaterialFlow()
+}
+class ProductionStage {
+ +NesbaPath Path
+ +ConsumeSourceOutput()
+ +EnsureNoDoubleCount()
+}
+class PostingService {
+ +PostAsync(command, cancellationToken)
+}
+class IUnitOfWork {
+ <<interface>>
+ +BeginAsync(cancellationToken)
+ +CommitAsync(cancellationToken)
+}
+class IStockRepository {
+ <<interface>>
+ +LockBalancesAsync(sortedKeys, cancellationToken)
+}
+class ICurrentUser {
+ <<interface>>
+ +UserId Id
+ +HasPermission(code)
+ +AllowsScope(resource)
+}
+class IIdempotencyStore {
+ <<interface>>
+ +ReserveOrReplayAsync(key, hash)
+}
+class StockRepository {
+ +NpgsqlDatabase Database
+}
+class PostStockDocumentHandler {
+ +HandleAsync(command, cancellationToken)
+}
+StockDocument *-- DocumentHeader
+StockDocument *-- StockLine
+StockLine *-- Quantity
+JournalEntry *-- DocumentHeader
+JournalEntry *-- JournalLine
+JournalLine *-- Money
+ProductionOrder *-- DocumentHeader
+ProductionOrder *-- ProductionStage
+PostStockDocumentHandler --> PostingService
+PostStockDocumentHandler --> ICurrentUser
+PostingService --> IUnitOfWork
+PostingService --> IStockRepository
+PostingService --> IIdempotencyStore
+PostingService --> StockDocument
+StockRepository ..|> IStockRepository
+note for StockDocument "Domain: no EF, HTTP, Flutter or NuGet dependency"
+note for PostingService "Application orchestration; Domain owns invariants"

@@ -1,0 +1,734 @@
+{
+  "date": "2026-11-19",
+  "scope": "English edition translation, identity/equivalence and portable design checks only",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Model and registry contain the same 128 features",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: UI-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AUTH-11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-12",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: MD-13",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-12",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-13",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-14",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-15",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-16",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-17",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-18",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-19",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: INV-20",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F1-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: F2-12",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: AGR-11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: FIN-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: PS-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: PS-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: PS-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: PS-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: PS-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-07",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-08",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-09",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-11",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-12",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-13",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-14",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-15",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-16",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-17",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-18",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-19",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: REP-20",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: SYS-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: SYS-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: SYS-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: SYS-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: SYS-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: OPS-01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: OPS-02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: OPS-03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: OPS-04",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: OPS-05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Preserved technical identity: OPS-06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All feature owners, reviewers, source states and acceptance translations match the approved mapping",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Unchanged shared technical model: compositeForeignKeys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Unchanged shared technical model: typedDocumentKinds",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Unchanged shared technical model: operations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All table definitions are unchanged; only the Bayft display note is translated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "SQL/OpenAPI and all diagram assets are byte-identical to the validated baseline",
+      "status": "PASS",
+      "detail": "4 SQL, 1 OpenAPI, 5 Mermaid, 5 SVG and 5 PNG"
+    },
+    {
+      "name": "All 1,183 planned file entries are preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Planned paths, sprint assignments, statuses and feature references are unchanged",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Both independent specifications cover every requirement and its acceptance criterion exactly once",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All 128 use cases are present exactly once",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Data dictionary covers all 77 tables and all modeled columns",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All 19 explicit architecture decisions are translated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Ten logical sprints remain without schedule dates or durations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All authored working text is English",
+      "status": "PASS",
+      "detail": "Original references and Arabic business seed literals are intentionally preserved."
+    },
+    {
+      "name": "Portable standard-library consistency validator passes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "All five original source hashes are preserved",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "checks_count": 145,
+  "not_checked": "Application implementation, EF migration deployment, production network/VPN, production concurrency/performance or physical backup restoration."
+}

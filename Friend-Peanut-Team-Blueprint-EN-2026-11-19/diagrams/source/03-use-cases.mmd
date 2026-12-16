@@ -1,0 +1,45 @@
+flowchart LR
+  Admin["Administrator"]
+  Main["Three main users"]
+  Accountant["Accountant"]
+  Warehouse["Warehouse officer"]
+  Agriculture["Agriculture officer"]
+  Operator["Factory operator role"]
+  IT["Deployment operator"]
+  subgraph BOS["Friend Peanut private system boundary"]
+   Login(["Login, password change and MFA"])
+   Permission(["Check action and resource scope"])
+   Users(["Manage 15 accounts, roles and sessions"])
+   Devices(["Approve or revoke remote devices"])
+   Master(["Maintain items, parties, lots and units"])
+   Inventory(["Receive, issue, transfer and count stock"])
+   Posting(["Approve, post or reverse documents"])
+   Factory1(["Run sorting with multiple outputs"])
+   Factory2(["Run oven, peeling, Nesba and reprocessing"])
+   Agri(["Manage seasons, work units and harvest"])
+   Finance(["Cash, expenses, journals and settlements"])
+   Trade(["Purchase and sell without duplicate stock"])
+   Reports(["Scoped reports, print and export"])
+   Audit(["Review protected audit history"])
+   Backups(["Back up, restore and migrate legacy data"])
+  end
+  Admin --> Users & Devices & Audit
+  Main --> Reports
+  Accountant --> Finance & Trade
+  Warehouse --> Inventory & Master
+  Agriculture --> Agri
+  Operator --> Factory1 & Factory2
+  IT --> Backups
+  Inventory -. "include" .-> Permission
+  Posting -. "include" .-> Permission
+  Finance -. "include" .-> Permission
+  Devices -. "include" .-> Permission
+  Permission -. "include" .-> Login
+  Inventory --> Posting
+  Trade --> Posting
+  Factory1 --> Posting
+  Factory2 --> Posting
+  Agri --> Posting
+  Finance --> Posting
+  Reports -. "include" .-> Permission
+  Main -. "only if explicitly granted" .-> Posting

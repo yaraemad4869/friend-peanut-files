@@ -1,0 +1,129 @@
+﻿feature,title,sprint,flutter_owner,flutter_reviewer,backend_owner,backend_reviewer,gate,acceptance,api_operations
+UI-01,Arabic RTL interface,S0,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-01,
+UI-02,Navigation sidebar,S0,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-02,
+UI-03,Home page and five business sections,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-03,getMyPermissions
+UI-04,Consistent section identity,S0,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-04,
+UI-05,Real connection status,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-05,getLiveness;getReadiness
+UI-06,Search and filters,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-06,searchItemAliases
+UI-07,Printing and report export,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-07,printStockDocument;exportReport
+UI-08,Permission-aware actions,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-08,getMyPermissions
+UI-09,Arabic user-facing errors,S0,Ayman,Shahanda,Mayar,Yara,NONE,AT-UI-09,
+AUTH-01,Login and logout,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-01,getCsrfToken;login;logout
+AUTH-02,Mandatory first password change,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-02,changePassword;adminResetPassword
+AUTH-03,Account status management,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-03,listUsers;setUserStatus;setRemoteAccess;adminResetPassword
+AUTH-04,Account lockout and login history,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-04,login;setUserStatus;listLoginAttempts
+AUTH-05,TOTP multifactor authentication,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-05,setupMfa;verifyMfa;recoverMfa;regenerateRecoveryCodes;stepUpMfa
+AUTH-06,Session management and revocation,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-06,logout;revokeUserSessions;listUserSessions
+AUTH-07,Roles and action permissions,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-07,getMyPermissions;setUserRoles;listPermissions;listRoles;getRoles;createRoles;updateRoles;setRolePermissions
+AUTH-08,"Warehouse, factory and department scope",S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-08,getMyPermissions;setUserScopes
+AUTH-09,Factory operator assignments,S1,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-AUTH-09,getMyPermissions;listUsers;setUserRoles;listFactories
+AUTH-10,Individual main-user permissions,S1,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-AUTH-10,getMyPermissions;listUsers;setUserRoles
+AUTH-11,My profile and security settings,S1,Ayman,Shahanda,Mayar,Yara,NONE,AT-AUTH-11,changePassword;getMe
+MD-01,Item master catalog,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-01,listItems;getItems;createItems;updateItems
+MD-02,Item category hierarchy,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-02,listItemCategories;getItemCategories;createItemCategories;updateItemCategories
+MD-03,Alternative item-name search,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-03,addItemAlias;searchItemAliases
+MD-04,Separate similar item identities,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-04,listItems;getItems;createItems;updateItems
+MD-05,Create approved seed items,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-05,listItems;getItems;createItems;updateItems
+MD-06,Hold unapproved Rojekt grades,S1,Shahanda,Ayman,Yara,Emad,POLICY_APPROVAL_REQUIRED,AT-MD-06,listItems;getItems;createItems;updateItems;listItemCategories;getItemCategories;createItemCategories;updateItemCategories
+MD-07,Deactivate items with history,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-07,deactivateItem
+MD-08,Four fixed operating warehouses,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-08,listWarehouses
+MD-09,Units and quantity conversion,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-09,listUnits;getUnits;createUnits;updateUnits;listUnitConversions;getUnitConversions;createUnitConversions;updateUnitConversions
+MD-10,Block pending packaging units,S1,Shahanda,Ayman,Yara,Emad,POLICY_APPROVAL_REQUIRED,AT-MD-10,listItems;getItems;createItems;updateItems;listUnits;getUnits;createUnits;updateUnits
+MD-11,Unified customers and suppliers,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-11,listParties;getParties;createParties;updateParties
+MD-12,Cost centers,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-12,listCostCenters;getCostCenters;createCostCenters;updateCostCenters
+MD-13,Lots and batches,S1,Shahanda,Ayman,Yara,Emad,NONE,AT-MD-13,listLots;getLots;createLots;updateLots
+INV-01,Opening stock balances,S2,Shahanda,Ayman,Emad,Mayar,POLICY_APPROVAL_REQUIRED,AT-INV-01,listStockDocuments;getStockDocument;createStockDocument;postStockDocument
+INV-02,Purchase receipt,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-02,listStockDocuments;getStockDocument;createStockDocument
+INV-03,Harvest receipt,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-03,listStockDocuments;getStockDocument;createStockDocument;listHarvestReceipts;getHarvestReceipts;createHarvestReceipts;updateHarvestReceipts;submitHarvestReceipt;approveHarvestReceipt;rejectHarvestReceipt;cancelHarvestReceipt;postHarvestReceipt;reverseHarvestReceipt
+INV-04,Production receipt,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-04,listStockDocuments;getStockDocument;createStockDocument
+INV-05,Production material issue,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-05,listStockDocuments;getStockDocument;createStockDocument
+INV-06,Agricultural input issue,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-06,listStockDocuments;getStockDocument;createStockDocument;issueAgriculturalInput
+INV-07,Sales stock issue,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-07,listStockDocuments;getStockDocument;createStockDocument
+INV-08,Atomic warehouse transfer,S3,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-08,listStockDocuments;getStockDocument;createStockDocument;postStockDocument
+INV-09,Purchase and sales returns,S3,Shahanda,Ayman,Yara,Emad,NONE,AT-INV-09,listStockDocuments;getStockDocument;createStockDocument
+INV-10,Physical stock count,S3,Shahanda,Ayman,Yara,Emad,NONE,AT-INV-10,listStockDocuments;getStockDocument;createStockDocument;listStockCounts;getStockCounts;createStockCounts;updateStockCounts;setStockCountLines;finalizeStockCount
+INV-11,Stock adjustments,S3,Shahanda,Ayman,Yara,Emad,NONE,AT-INV-11,listStockDocuments;getStockDocument;createStockDocument;postStockDocument;finalizeStockCount
+INV-12,Intermediate-product stock movement,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-12,listStockDocuments;getStockDocument;createStockDocument;postStockDocument
+INV-13,Reverse posted stock documents,S3,Shahanda,Ayman,Yara,Emad,NONE,AT-INV-13,listStockDocuments;getStockDocument;reverseStockDocument
+INV-14,Document approval and posting lifecycle,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-14,listStockDocuments;getStockDocument;updateStockDocument;submitStockDocument;approveStockDocument;rejectStockDocument;cancelStockDocument;postStockDocument;reverseStockDocument
+INV-15,Stock availability and negative-stock exception,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-15,listStockDocuments;getStockDocument;postStockDocument
+INV-16,Idempotent posting,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-16,listStockDocuments;getStockDocument;submitStockDocument;approveStockDocument;rejectStockDocument;cancelStockDocument;postStockDocument;reverseStockDocument
+INV-17,Current stock balances,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-17,listStockDocuments;getStockDocument;getStockBalances
+INV-18,Item movement ledger,S2,Shahanda,Ayman,Emad,Mayar,NONE,AT-INV-18,listStockDocuments;getStockDocument;getStockLedger
+INV-19,Document printing,S3,Shahanda,Ayman,Yara,Emad,NONE,AT-INV-19,listStockDocuments;getStockDocument;printStockDocument
+INV-20,Document attachments,S3,Shahanda,Ayman,Yara,Emad,NONE,AT-INV-20,uploadAttachment;downloadAttachment
+F1-01,Create a sorting production order,S4,Ayman,Shahanda,Yara,Emad,NONE,AT-F1-01,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders
+F1-02,Sorting raw-material inputs,S4,Ayman,Shahanda,Yara,Emad,NONE,AT-F1-02,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionInputs
+F1-03,Multiple sorting outputs,S4,Ayman,Shahanda,Yara,Emad,NONE,AT-F1-03,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionOutputs
+F1-04,Sorting material reconciliation,S4,Ayman,Shahanda,Yara,Emad,NONE,AT-F1-04,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;getProductionReconciliation
+F1-05,Sorting loss tracking,S4,Ayman,Shahanda,Yara,Emad,NONE,AT-F1-05,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionLosses
+F1-06,Recorded sorting costs,S4,Ayman,Shahanda,Yara,Emad,POLICY_APPROVAL_REQUIRED,AT-F1-06,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionCosts
+F1-07,Atomic sorting production posting,S4,Ayman,Shahanda,Yara,Emad,NONE,AT-F1-07,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;submitProductionOrder;approveProductionOrder;rejectProductionOrder;cancelProductionOrder;postProductionOrder;reverseProductionOrder
+F2-01,Select the exact peeling raw-item code,S5,Shahanda,Ayman,Emad,Mayar,POLICY_APPROVAL_REQUIRED,AT-F2-01,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionInputs
+F2-02,Oven stage,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-02,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages
+F2-03,Peeling machine stage,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-03,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages
+F2-04,Direct Nesba routing,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-04,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages;addProductionOutputs;postProductionStage
+F2-05,Stored Nesba routing,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-05,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages;addProductionOutputs;postProductionStage
+F2-06,Explicit Nesba path selection,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-06,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages
+F2-07,Second sorting,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-07,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages;addProductionOutputs
+F2-08,Recovered-product reprocessing,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-08,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;createReprocessingOrder
+F2-09,Prevent intermediate double counting,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-09,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionOutputs;submitProductionOrder;approveProductionOrder;rejectProductionOrder;cancelProductionOrder;postProductionOrder;reverseProductionOrder;postProductionStage;getProductionReconciliation
+F2-10,Production and reprocessing chain,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-10,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;getProductionChain
+F2-11,Stage and order reconciliation,S5,Shahanda,Ayman,Emad,Mayar,NONE,AT-F2-11,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;listProductionStages;getProductionStages;createProductionStages;updateProductionStages;addProductionLosses;postProductionStage;getProductionReconciliation
+F2-12,Recorded peeling and reprocessing costs,S5,Shahanda,Ayman,Emad,Mayar,POLICY_APPROVAL_REQUIRED,AT-F2-12,listProductionOrders;getProductionOrders;createProductionOrders;updateProductionOrders;addProductionCosts
+AGR-01,Agricultural warehouse operations,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-01,getStockBalances
+AGR-02,Agricultural seasons,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-02,listAgriSeasons;getAgriSeasons;createAgriSeasons;updateAgriSeasons
+AGR-03,Work units called Bayft,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-03,listAgriWorkUnits;getAgriWorkUnits;createAgriWorkUnits;updateAgriWorkUnits
+AGR-04,Flexible work-unit stages,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-04,listAgriStages;getAgriStages;createAgriStages;updateAgriStages
+AGR-05,Stage inputs,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-05,issueAgriculturalInput
+AGR-06,Equipment register,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-06,listEquipment;getEquipment;createEquipment;updateEquipment
+AGR-07,Equipment usage,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-07,listEquipmentUsage;getEquipmentUsage;createEquipmentUsage;updateEquipmentUsage
+AGR-08,Agricultural cash account,S6,Ayman,Shahanda,Yara,Emad,POLICY_APPROVAL_REQUIRED,AT-AGR-08,getAgriculturalCash;listCashBankAccounts;getCashBankAccounts;createCashBankAccounts;updateCashBankAccounts
+AGR-09,Transport vehicles and trips,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-09,listTransportVehicles;getTransportVehicles;createTransportVehicles;updateTransportVehicles;listTransportTrips;getTransportTrips;createTransportTrips;updateTransportTrips
+AGR-10,Harvest receiving,S6,Ayman,Shahanda,Yara,Emad,NONE,AT-AGR-10,listHarvestReceipts;getHarvestReceipts;createHarvestReceipts;updateHarvestReceipts;submitHarvestReceipt;approveHarvestReceipt;rejectHarvestReceipt;cancelHarvestReceipt;postHarvestReceipt;reverseHarvestReceipt
+AGR-11,Recorded agricultural costs,S6,Ayman,Shahanda,Yara,Emad,POLICY_APPROVAL_REQUIRED,AT-AGR-11,getAgriculturalCosts
+FIN-01,Cash and bank accounts,S7,Ayman,Shahanda,Mayar,Yara,NONE,AT-FIN-01,listCashBankAccounts;getCashBankAccounts;createCashBankAccounts;updateCashBankAccounts;listFinancialDocuments;getFinancialDocuments;createFinancialDocuments;updateFinancialDocuments;submitFinancialDocuments;approveFinancialDocuments;rejectFinancialDocuments;cancelFinancialDocuments;postFinancialDocuments;reverseFinancialDocuments
+FIN-02,Party financial statements,S7,Ayman,Shahanda,Mayar,Yara,NONE,AT-FIN-02,getPartyStatement
+FIN-03,Expenses and payables,S7,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-FIN-03,listExpenses;getExpenses;createExpenses;updateExpenses;submitExpenses;approveExpenses;rejectExpenses;cancelExpenses;postExpenses;reverseExpenses
+FIN-04,Activity cost summaries,S7,Ayman,Shahanda,Mayar,Yara,NONE,AT-FIN-04,listCostCenters;getCostCenters;createCostCenters;updateCostCenters;listExpenses;getExpenses;createExpenses;updateExpenses
+FIN-05,Chart of accounts,S7,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-FIN-05,listAccounts;getAccounts;createAccounts;updateAccounts
+FIN-06,Manual journal entries,S7,Ayman,Shahanda,Mayar,Yara,NONE,AT-FIN-06,listJournalEntries;getJournalEntries;createJournalEntries;updateJournalEntries;setJournalLines;submitJournalEntries;approveJournalEntries;rejectJournalEntries;cancelJournalEntries;postJournalEntries;reverseJournalEntries
+FIN-07,Journal reversal,S7,Ayman,Shahanda,Mayar,Yara,NONE,AT-FIN-07,reverseJournalEntries
+FIN-08,Open-item settlement,S7,Ayman,Shahanda,Mayar,Yara,NONE,AT-FIN-08,listOpenItems;settleOpenItems
+FIN-09,Hold automatic accounting,S7,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-FIN-09,runAutomaticAccounting;listPolicyDecisions
+PS-01,Purchase documents,S3,Shahanda,Ayman,Mayar,Yara,NONE,AT-PS-01,listPurchaseDocuments;getPurchaseDocuments;createPurchaseDocuments;updatePurchaseDocuments;setPurchaseLines;submitPurchaseDocuments;approvePurchaseDocuments;rejectPurchaseDocuments;cancelPurchaseDocuments;postPurchaseDocuments;reversePurchaseDocuments
+PS-02,Sales documents,S3,Shahanda,Ayman,Mayar,Yara,NONE,AT-PS-02,listSalesDocuments;getSalesDocuments;createSalesDocuments;updateSalesDocuments;setSalesLines;submitSalesDocuments;approveSalesDocuments;rejectSalesDocuments;cancelSalesDocuments;postSalesDocuments;reverseSalesDocuments
+PS-03,Historical party snapshots,S3,Shahanda,Ayman,Mayar,Yara,NONE,AT-PS-03,listPurchaseDocuments;getPurchaseDocuments;createPurchaseDocuments;updatePurchaseDocuments;setPurchaseLines;submitPurchaseDocuments;approvePurchaseDocuments;rejectPurchaseDocuments;cancelPurchaseDocuments;postPurchaseDocuments;reversePurchaseDocuments;listSalesDocuments;getSalesDocuments;createSalesDocuments;updateSalesDocuments;setSalesLines;submitSalesDocuments;approveSalesDocuments;rejectSalesDocuments;cancelSalesDocuments;postSalesDocuments;reverseSalesDocuments
+PS-04,Hold automatic receivable/payable integration,S3,Shahanda,Ayman,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-PS-04,runAutomaticAccounting;submitPurchaseDocuments;approvePurchaseDocuments;rejectPurchaseDocuments;cancelPurchaseDocuments;postPurchaseDocuments;reversePurchaseDocuments;submitSalesDocuments;approveSalesDocuments;rejectSalesDocuments;cancelSalesDocuments;postSalesDocuments;reverseSalesDocuments;listPolicyDecisions
+PS-05,Invoice template approval,S3,Shahanda,Ayman,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-PS-05,getInvoiceTemplate;listPolicyDecisions
+REP-01,Warehouse balance report,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-REP-01,getReportWarehouseBalances
+REP-02,Item movement report,S8,Shahanda,Ayman,Mayar,Yara,NONE,AT-REP-02,getReportItemMovement
+REP-03,Receipts and issues report,S8,Shahanda,Ayman,Yara,Emad,NONE,AT-REP-03,getReportReceiptsIssues
+REP-04,Warehouse transfer report,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-REP-04,getReportStockTransfers
+REP-05,Stock-count differences report,S8,Shahanda,Ayman,Mayar,Yara,NONE,AT-REP-05,getReportStockCounts
+REP-06,Factory 1 production report,S8,Shahanda,Ayman,Yara,Emad,NONE,AT-REP-06,getReportSortingProduction
+REP-07,Factory 2 production report,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-REP-07,getReportPeelingProduction
+REP-08,Production loss report,S8,Shahanda,Ayman,Mayar,Yara,NONE,AT-REP-08,getReportProductionLoss
+REP-09,Nesba and recovered-product report,S8,Shahanda,Ayman,Yara,Emad,NONE,AT-REP-09,getReportNesbaRecovered
+REP-10,Recorded production cost report,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-REP-10,getReportProductionCosts
+REP-11,Agricultural cost report,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-REP-11,getReportAgriculturalCosts
+REP-12,Work-unit report,S8,Ayman,Shahanda,Yara,Emad,NONE,AT-REP-12,getReportWorkUnits
+REP-13,Equipment usage report,S8,Ayman,Shahanda,Emad,Mayar,NONE,AT-REP-13,getReportEquipmentUsage
+REP-14,Transport trip report,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-REP-14,getReportTransportTrips
+REP-15,Customer and supplier activity report,S8,Ayman,Shahanda,Yara,Emad,NONE,AT-REP-15,getReportPartyActivity
+REP-16,Purchase and sales report,S8,Ayman,Shahanda,Emad,Mayar,NONE,AT-REP-16,getReportPurchaseSales
+REP-17,Finance and expense report,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-REP-17,getReportFinanceExpenses
+REP-18,Executive operational reports,S8,Ayman,Shahanda,Yara,Emad,NONE,AT-REP-18,getReportExecutiveReports
+REP-19,Dashboard KPIs,S8,Ayman,Shahanda,Emad,Mayar,NONE,AT-REP-19,getReportDashboardKpis
+REP-20,Report printing and export,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-REP-20,exportReport
+SYS-01,Proposed approval notifications,S8,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-SYS-01,listNotifications
+SYS-02,Proposed stock alerts,S8,Ayman,Shahanda,Mayar,Yara,POLICY_APPROVAL_REQUIRED,AT-SYS-02,listNotifications
+SYS-03,Approved system settings,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-SYS-03,listSettings;getSettings;createSettings;updateSettings;listPolicyDecisions;approvePolicyDecision
+SYS-04,Document numbering,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-SYS-04,
+SYS-05,Protected audit history,S8,Ayman,Shahanda,Mayar,Yara,NONE,AT-SYS-05,listAuditEvents
+OPS-01,On-premises deployment,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-OPS-01,getLiveness;getReadiness
+OPS-02,Private remote access,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-OPS-02,listDevices;approveDevice;revokeDevice;setRemoteAccess
+OPS-03,Encrypted automatic backups,S8,Shahanda,Ayman,Emad,Mayar,POLICY_APPROVAL_REQUIRED,AT-OPS-03,
+OPS-04,Tested restoration,S8,Shahanda,Ayman,Emad,Mayar,NONE,AT-OPS-04,
+OPS-05,Legacy data migration,S9,Shahanda,Ayman,Emad,Mayar,NONE,AT-OPS-05,createLegacyImport;validateLegacyImport;commitLegacyImport
+OPS-06,Protect existing disks,S9,Shahanda,Ayman,Emad,Mayar,NONE,AT-OPS-06,

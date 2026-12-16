@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-18",
+  "sources": [
+    {
+      "file": "references/SENIOR_DOTNET_BACKEND_SPECIFICATION.md",
+      "bytes": 45319,
+      "sha256": "6ed747ce4d0dd35d1c3576f3db4aee24b22ec489d74c7a80a0e1b14d483e1fce",
+      "role": "engineering style/quality reference"
+    },
+    {
+      "file": "references/Backend_Engineering_Standards_EN.md",
+      "bytes": 32347,
+      "sha256": "ec30843e9eb872feaa80166096f3ee77d839a89182d75e1d0b48dba791a4fb96",
+      "role": "engineering style/quality reference"
+    },
+    {
+      "file": "references/FrendBeNut_BOS_Backend_Scope.pdf",
+      "bytes": 176834,
+      "sha256": "35c8d22222861a8a88e57e84f31e01f41b2274b2dedd33bbd7230e9896e9acf2",
+      "role": "Friend Peanut domain source"
+    },
+    {
+      "file": "references/FrendBeNut_BOS_Feature_Catalog.pdf",
+      "bytes": 139174,
+      "sha256": "b838e71bdbd57e1fcedca5dedd497371cec3c942aac855ea879f28d200ac4611",
+      "role": "Friend Peanut domain source"
+    },
+    {
+      "file": "references/frend-be-nut-all-screens.pdf",
+      "bytes": 12738271,
+      "sha256": "c8d6c28e6cfed192921e0e7ac626bf4abdf9ffd7311d5d10ce32993617bc009d",
+      "role": "Friend Peanut domain source"
+    }
+  ],
+  "source_snapshot_note": "Flutter source observation refers to the downloaded 2026-11-17 snapshot b6fe6c74cda9ae1f3c7e239a6302bb3ad243b5b9; no current repository was edited or re-fetched for this package."
+}

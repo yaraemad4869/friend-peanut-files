@@ -1,0 +1,39 @@
+sequenceDiagram
+ autonumber
+ actor User
+ participant Flutter
+ participant API as ASP.NET Core API
+ participant Handler as Application handler
+ participant Domain as Domain aggregates
+ participant DB as PostgreSQL
+ User->>Flutter: Post approved document
+ Flutter->>API: POST /stock-documents/id/post + cookie + CSRF + key + version
+ API->>API: Validate session, channel, permission and resource scope
+ API->>Handler: Typed command and CancellationToken
+ Handler->>DB: BEGIN and reserve idempotency key
+ alt Completed request with matching hash
+  DB-->>Handler: Cached committed success
+  Handler->>DB: Finish read-only transaction
+  Handler-->>API: Replay original success
+  API-->>Flutter: Cached success
+ else New command
+  Handler->>DB: SELECT document FOR UPDATE
+  Handler->>DB: Lock balances in deterministic order
+  Handler->>Domain: Validate state, quantity, unit and availability
+  alt Invalid state or business rule
+   Domain-->>Handler: Domain failure
+   Handler->>DB: ROLLBACK
+   Handler-->>API: Typed failure
+   API-->>Flutter: Problem Details 409 or 422
+  else Valid
+   Domain-->>Handler: Approved posting effects
+   Handler->>DB: INSERT batch and ledger, UPDATE balances and header
+   Handler->>DB: INSERT audit and saved idempotent response
+   Handler->>DB: COMMIT with integrity constraints
+   DB-->>Handler: Committed
+   Handler-->>API: Success DTO
+   API-->>Flutter: Success DTO
+  end
+ end
+ Note over Flutter,API: Refresh only after success
+ Note over Flutter,DB: Unknown HTTP outcome, retry same key and never create a new posting blindly

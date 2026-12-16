@@ -1,0 +1,660 @@
+erDiagram
+    app_users {
+        uuid id PK
+        string status
+        int version
+    }
+    roles {
+        uuid id PK
+        string code
+        int version
+    }
+    permissions {
+        uuid id PK
+        string code
+        int version
+    }
+    user_roles {
+        uuid id PK
+        uuid user_id FK
+        uuid role_id FK
+        int version
+    }
+    role_permissions {
+        uuid id PK
+        uuid role_id FK
+        uuid permission_id FK
+        int version
+    }
+    user_scopes {
+        uuid id PK
+        uuid user_id FK
+        uuid warehouse_id FK
+        uuid factory_id FK
+        int version
+    }
+    registered_devices {
+        uuid id PK
+        string status
+        uuid approved_by FK
+        int version
+    }
+    user_devices {
+        uuid id PK
+        uuid user_id FK
+        uuid device_id FK
+        int version
+    }
+    auth_sessions {
+        uuid id PK
+        uuid user_id FK
+        uuid device_id FK
+        int version
+    }
+    auth_challenges {
+        uuid id PK
+        uuid user_id FK
+        int version
+    }
+    mfa_credentials {
+        uuid id PK
+        uuid user_id FK
+        int version
+    }
+    mfa_recovery_codes {
+        uuid id PK
+        uuid user_id FK
+        int version
+    }
+    login_attempts {
+        uuid id PK
+        uuid user_id FK
+        int version
+    }
+    factories {
+        uuid id PK
+        string code
+        int version
+    }
+    sites {
+        uuid id PK
+        string code
+        int version
+    }
+    warehouses {
+        uuid id PK
+        string code
+        uuid site_id FK
+        uuid factory_id FK
+        int version
+    }
+    item_categories {
+        uuid id PK
+        string code
+        uuid parent_id FK
+        int version
+    }
+    units {
+        uuid id PK
+        string code
+        int version
+    }
+    items {
+        uuid id PK
+        string code
+        uuid category_id FK
+        uuid base_unit_id FK
+        int version
+    }
+    item_aliases {
+        uuid id PK
+        uuid item_id FK
+        int version
+    }
+    unit_conversions {
+        uuid id PK
+        uuid item_id FK
+        uuid from_unit_id FK
+        uuid to_unit_id FK
+        int version
+    }
+    lots {
+        uuid id PK
+        uuid item_id FK
+        string code
+        int version
+    }
+    item_warehouse_rules {
+        uuid id PK
+        uuid item_id FK
+        uuid warehouse_id FK
+        int version
+    }
+    parties {
+        uuid id PK
+        string code
+        int version
+    }
+    party_roles {
+        uuid id PK
+        uuid party_id FK
+        int version
+    }
+    party_contacts {
+        uuid id PK
+        uuid party_id FK
+        int version
+    }
+    cost_centers {
+        uuid id PK
+        string code
+        uuid parent_id FK
+        int version
+    }
+    documents {
+        uuid id PK
+        string document_no
+        string status
+        uuid created_by FK
+        uuid approved_by FK
+        uuid posted_by FK
+        int version
+    }
+    document_sequences {
+        uuid id PK
+        int version
+    }
+    document_reversals {
+        uuid id PK
+        uuid original_document_id FK
+        uuid reversal_document_id FK
+        uuid created_by FK
+    }
+    document_attachments {
+        uuid id PK
+        uuid document_id FK
+        uuid uploaded_by FK
+        int version
+    }
+    idempotency_records {
+        uuid id PK
+        uuid user_id FK
+        int version
+    }
+    audit_events {
+        uuid id PK
+        uuid actor_id FK
+    }
+    policy_decisions {
+        uuid id PK
+        string status
+        int version
+        uuid approved_by FK
+    }
+    settings {
+        uuid id PK
+        uuid policy_decision_id FK
+        int version
+    }
+    stock_documents {
+        uuid id PK
+        uuid warehouse_id FK
+        uuid counter_warehouse_id FK
+        uuid party_id FK
+        uuid source_document_id FK
+        uuid production_stage_id FK
+    }
+    stock_document_lines {
+        uuid id PK
+        uuid stock_document_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        uuid unit_id FK
+        decimal quantity_base
+        uuid base_unit_id FK
+        int version
+    }
+    posting_batches {
+        uuid id PK
+        uuid document_id FK
+        uuid posted_by FK
+    }
+    stock_ledger_entries {
+        uuid id PK
+        uuid posting_batch_id FK
+        uuid stock_line_id FK
+        uuid item_id FK
+        uuid warehouse_id FK
+        uuid lot_id FK
+        uuid base_unit_id FK
+        decimal quantity_delta
+    }
+    stock_balances {
+        uuid id PK
+        uuid item_id FK
+        uuid warehouse_id FK
+        uuid lot_id FK
+        uuid base_unit_id FK
+        decimal quantity_base
+        int version
+    }
+    stock_counts {
+        uuid id PK
+        uuid warehouse_id FK
+        string status
+        uuid adjustment_document_id FK
+        int version
+    }
+    stock_count_lines {
+        uuid id PK
+        uuid stock_count_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        int version
+    }
+    stock_reservations {
+        uuid id PK
+        uuid item_id FK
+        uuid warehouse_id FK
+        uuid lot_id FK
+        decimal quantity_base
+        int version
+    }
+    production_orders {
+        uuid id PK
+        uuid factory_id FK
+        uuid responsible_user_id FK
+        uuid parent_order_id FK
+    }
+    production_stages {
+        uuid id PK
+        uuid order_id FK
+        string status
+        uuid stock_document_id FK
+        int version
+    }
+    production_inputs {
+        uuid id PK
+        uuid stage_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        decimal quantity_base
+        uuid source_output_id FK
+        uuid stock_line_id FK
+        int version
+    }
+    production_outputs {
+        uuid id PK
+        uuid stage_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        decimal quantity_base
+        uuid stock_line_id FK
+        int version
+    }
+    production_losses {
+        uuid id PK
+        uuid stage_id FK
+        decimal quantity_base
+        uuid approved_by FK
+        int version
+    }
+    production_costs {
+        uuid id PK
+        uuid order_id FK
+        uuid stage_id FK
+        decimal amount
+        uuid expense_document_id FK
+        int version
+    }
+    reprocessing_links {
+        uuid id PK
+        uuid source_output_id FK
+        uuid target_order_id FK
+        uuid lot_id FK
+        decimal quantity_base
+        int version
+    }
+    production_quality_checks {
+        uuid id PK
+        uuid stage_id FK
+        int version
+    }
+    agri_seasons {
+        uuid id PK
+        string code
+        string status
+        int version
+    }
+    agri_work_units {
+        uuid id PK
+        uuid season_id FK
+        string code
+        int version
+    }
+    agri_stages {
+        uuid id PK
+        uuid work_unit_id FK
+        int version
+    }
+    agri_stage_inputs {
+        uuid id PK
+        uuid stage_id FK
+        uuid item_id FK
+        uuid stock_document_id FK
+        decimal quantity_base
+        int version
+    }
+    equipment {
+        uuid id PK
+        string code
+        int version
+    }
+    equipment_usage {
+        uuid id PK
+        uuid equipment_id FK
+        uuid agri_stage_id FK
+        uuid expense_document_id FK
+        int version
+    }
+    transport_vehicles {
+        uuid id PK
+        string code
+        int version
+    }
+    transport_trips {
+        uuid id PK
+        uuid vehicle_id FK
+        uuid agri_stage_id FK
+        uuid source_document_id FK
+        uuid expense_document_id FK
+        int version
+    }
+    harvest_receipts {
+        uuid id PK
+        uuid agri_stage_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        decimal quantity_base
+        uuid warehouse_id FK
+        uuid stock_document_id FK
+    }
+    agri_expense_links {
+        uuid id PK
+        uuid agri_stage_id FK
+        uuid expense_document_id FK
+        int version
+    }
+    accounts {
+        uuid id PK
+        string code
+        uuid parent_id FK
+        int version
+    }
+    cash_bank_accounts {
+        uuid id PK
+        string code
+        uuid ledger_account_id FK
+        int version
+    }
+    journal_entries {
+        uuid id PK
+        uuid source_document_id FK
+    }
+    journal_lines {
+        uuid id PK
+        uuid journal_entry_id FK
+        uuid account_id FK
+        uuid cost_center_id FK
+        int version
+    }
+    financial_documents {
+        uuid id PK
+        uuid cash_bank_account_id FK
+        uuid counter_account_id FK
+        uuid party_id FK
+        decimal amount
+        uuid journal_document_id FK
+    }
+    expenses {
+        uuid id PK
+        uuid cost_center_id FK
+        uuid party_id FK
+        decimal amount
+        uuid financial_document_id FK
+        uuid journal_document_id FK
+    }
+    receivable_payable_items {
+        uuid id PK
+        uuid party_id FK
+        uuid source_document_id FK
+        int version
+    }
+    settlement_allocations {
+        uuid id PK
+        uuid open_item_id FK
+        uuid financial_document_id FK
+        decimal amount
+        uuid reversal_of_id FK
+    }
+    cost_allocations {
+        uuid id PK
+        uuid production_order_id FK
+        uuid production_output_id FK
+        decimal amount
+        uuid policy_decision_id FK
+        int version
+    }
+    purchase_documents {
+        uuid id PK
+        uuid party_id FK
+        uuid warehouse_id FK
+        uuid stock_document_id FK
+        uuid open_item_id FK
+    }
+    purchase_lines {
+        uuid id PK
+        uuid purchase_document_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        uuid unit_id FK
+        int version
+    }
+    sales_documents {
+        uuid id PK
+        uuid party_id FK
+        uuid warehouse_id FK
+        uuid stock_document_id FK
+        uuid open_item_id FK
+    }
+    sales_lines {
+        uuid id PK
+        uuid sales_document_id FK
+        uuid item_id FK
+        uuid lot_id FK
+        uuid unit_id FK
+        int version
+    }
+    notifications {
+        uuid id PK
+        uuid user_id FK
+        uuid source_document_id FK
+        int version
+    }
+    legacy_import_jobs {
+        uuid id PK
+        uuid requested_by FK
+        int version
+    }
+    legacy_import_rows {
+        uuid id PK
+        uuid job_id FK
+        uuid imported_document_id FK
+        int version
+    }
+    app_users ||--o{ user_roles : "user_id"
+    roles ||--o{ user_roles : "role_id"
+    roles ||--o{ role_permissions : "role_id"
+    permissions ||--o{ role_permissions : "permission_id"
+    app_users ||--o{ user_scopes : "user_id"
+    warehouses o|--o{ user_scopes : "warehouse_id"
+    factories o|--o{ user_scopes : "factory_id"
+    app_users o|--o{ registered_devices : "approved_by"
+    app_users ||--o{ user_devices : "user_id"
+    registered_devices ||--o{ user_devices : "device_id"
+    app_users ||--o{ auth_sessions : "user_id"
+    registered_devices o|--o{ auth_sessions : "device_id"
+    app_users ||--o{ auth_challenges : "user_id"
+    app_users ||--o{ mfa_credentials : "user_id"
+    app_users ||--o{ mfa_recovery_codes : "user_id"
+    app_users o|--o{ login_attempts : "user_id"
+    sites o|--o{ warehouses : "site_id"
+    factories o|--o{ warehouses : "factory_id"
+    item_categories o|--o{ item_categories : "parent_id"
+    item_categories ||--o{ items : "category_id"
+    units o|--o{ items : "base_unit_id"
+    items ||--o{ item_aliases : "item_id"
+    items ||--o{ unit_conversions : "item_id"
+    units ||--o{ unit_conversions : "from_unit_id"
+    units ||--o{ unit_conversions : "to_unit_id"
+    items ||--o{ lots : "item_id"
+    items ||--o{ item_warehouse_rules : "item_id"
+    warehouses ||--o{ item_warehouse_rules : "warehouse_id"
+    parties ||--o{ party_roles : "party_id"
+    parties ||--o{ party_contacts : "party_id"
+    cost_centers o|--o{ cost_centers : "parent_id"
+    app_users ||--o{ documents : "created_by"
+    app_users o|--o{ documents : "approved_by"
+    app_users o|--o{ documents : "posted_by"
+    documents ||--o{ document_reversals : "original_document_id"
+    documents ||--o{ document_reversals : "reversal_document_id"
+    app_users ||--o{ document_reversals : "created_by"
+    documents ||--o{ document_attachments : "document_id"
+    app_users ||--o{ document_attachments : "uploaded_by"
+    app_users ||--o{ idempotency_records : "user_id"
+    app_users o|--o{ audit_events : "actor_id"
+    app_users o|--o{ policy_decisions : "approved_by"
+    policy_decisions o|--o{ settings : "policy_decision_id"
+    documents ||--o| stock_documents : "id"
+    warehouses ||--o{ stock_documents : "warehouse_id"
+    warehouses o|--o{ stock_documents : "counter_warehouse_id"
+    parties o|--o{ stock_documents : "party_id"
+    documents o|--o{ stock_documents : "source_document_id"
+    production_stages o|--o{ stock_documents : "production_stage_id"
+    stock_documents ||--o{ stock_document_lines : "stock_document_id"
+    items ||--o{ stock_document_lines : "item_id"
+    lots ||--o{ stock_document_lines : "lot_id"
+    units ||--o{ stock_document_lines : "unit_id"
+    units ||--o{ stock_document_lines : "base_unit_id"
+    documents ||--o{ posting_batches : "document_id"
+    app_users ||--o{ posting_batches : "posted_by"
+    posting_batches ||--o{ stock_ledger_entries : "posting_batch_id"
+    stock_document_lines ||--o{ stock_ledger_entries : "stock_line_id"
+    items ||--o{ stock_ledger_entries : "item_id"
+    warehouses ||--o{ stock_ledger_entries : "warehouse_id"
+    lots ||--o{ stock_ledger_entries : "lot_id"
+    units ||--o{ stock_ledger_entries : "base_unit_id"
+    items ||--o{ stock_balances : "item_id"
+    warehouses ||--o{ stock_balances : "warehouse_id"
+    lots ||--o{ stock_balances : "lot_id"
+    units ||--o{ stock_balances : "base_unit_id"
+    warehouses ||--o{ stock_counts : "warehouse_id"
+    documents o|--o{ stock_counts : "adjustment_document_id"
+    stock_counts ||--o{ stock_count_lines : "stock_count_id"
+    items ||--o{ stock_count_lines : "item_id"
+    lots ||--o{ stock_count_lines : "lot_id"
+    items ||--o{ stock_reservations : "item_id"
+    warehouses ||--o{ stock_reservations : "warehouse_id"
+    lots ||--o{ stock_reservations : "lot_id"
+    documents ||--o| production_orders : "id"
+    factories ||--o{ production_orders : "factory_id"
+    app_users ||--o{ production_orders : "responsible_user_id"
+    production_orders o|--o{ production_orders : "parent_order_id"
+    production_orders ||--o{ production_stages : "order_id"
+    documents o|--o{ production_stages : "stock_document_id"
+    production_stages ||--o{ production_inputs : "stage_id"
+    items ||--o{ production_inputs : "item_id"
+    lots ||--o{ production_inputs : "lot_id"
+    production_outputs o|--o{ production_inputs : "source_output_id"
+    stock_document_lines o|--o{ production_inputs : "stock_line_id"
+    production_stages ||--o{ production_outputs : "stage_id"
+    items ||--o{ production_outputs : "item_id"
+    lots ||--o{ production_outputs : "lot_id"
+    stock_document_lines o|--o{ production_outputs : "stock_line_id"
+    production_stages ||--o{ production_losses : "stage_id"
+    app_users o|--o{ production_losses : "approved_by"
+    production_orders ||--o{ production_costs : "order_id"
+    production_stages o|--o{ production_costs : "stage_id"
+    documents o|--o{ production_costs : "expense_document_id"
+    production_outputs ||--o{ reprocessing_links : "source_output_id"
+    production_orders ||--o{ reprocessing_links : "target_order_id"
+    lots ||--o{ reprocessing_links : "lot_id"
+    production_stages ||--o{ production_quality_checks : "stage_id"
+    agri_seasons ||--o{ agri_work_units : "season_id"
+    agri_work_units ||--o{ agri_stages : "work_unit_id"
+    agri_stages ||--o{ agri_stage_inputs : "stage_id"
+    items ||--o{ agri_stage_inputs : "item_id"
+    documents ||--o{ agri_stage_inputs : "stock_document_id"
+    equipment ||--o{ equipment_usage : "equipment_id"
+    agri_stages ||--o{ equipment_usage : "agri_stage_id"
+    documents o|--o{ equipment_usage : "expense_document_id"
+    transport_vehicles ||--o{ transport_trips : "vehicle_id"
+    agri_stages o|--o{ transport_trips : "agri_stage_id"
+    documents o|--o{ transport_trips : "source_document_id"
+    documents o|--o{ transport_trips : "expense_document_id"
+    documents ||--o| harvest_receipts : "id"
+    agri_stages ||--o{ harvest_receipts : "agri_stage_id"
+    items ||--o{ harvest_receipts : "item_id"
+    lots ||--o{ harvest_receipts : "lot_id"
+    warehouses ||--o{ harvest_receipts : "warehouse_id"
+    documents o|--o{ harvest_receipts : "stock_document_id"
+    agri_stages ||--o{ agri_expense_links : "agri_stage_id"
+    documents ||--o{ agri_expense_links : "expense_document_id"
+    accounts o|--o{ accounts : "parent_id"
+    accounts ||--o{ cash_bank_accounts : "ledger_account_id"
+    documents ||--o| journal_entries : "id"
+    documents o|--o{ journal_entries : "source_document_id"
+    journal_entries ||--o{ journal_lines : "journal_entry_id"
+    accounts ||--o{ journal_lines : "account_id"
+    cost_centers o|--o{ journal_lines : "cost_center_id"
+    documents ||--o| financial_documents : "id"
+    cash_bank_accounts ||--o{ financial_documents : "cash_bank_account_id"
+    cash_bank_accounts o|--o{ financial_documents : "counter_account_id"
+    parties o|--o{ financial_documents : "party_id"
+    documents o|--o{ financial_documents : "journal_document_id"
+    documents ||--o| expenses : "id"
+    cost_centers ||--o{ expenses : "cost_center_id"
+    parties o|--o{ expenses : "party_id"
+    documents o|--o{ expenses : "financial_document_id"
+    documents o|--o{ expenses : "journal_document_id"
+    parties ||--o{ receivable_payable_items : "party_id"
+    documents ||--o{ receivable_payable_items : "source_document_id"
+    receivable_payable_items ||--o{ settlement_allocations : "open_item_id"
+    documents ||--o{ settlement_allocations : "financial_document_id"
+    settlement_allocations o|--o{ settlement_allocations : "reversal_of_id"
+    production_orders ||--o{ cost_allocations : "production_order_id"
+    production_outputs ||--o{ cost_allocations : "production_output_id"
+    policy_decisions ||--o{ cost_allocations : "policy_decision_id"
+    documents ||--o| purchase_documents : "id"
+    parties ||--o{ purchase_documents : "party_id"
+    warehouses ||--o{ purchase_documents : "warehouse_id"
+    documents o|--o{ purchase_documents : "stock_document_id"
+    receivable_payable_items o|--o{ purchase_documents : "open_item_id"
+    purchase_documents ||--o{ purchase_lines : "purchase_document_id"
+    items ||--o{ purchase_lines : "item_id"
+    lots ||--o{ purchase_lines : "lot_id"
+    units ||--o{ purchase_lines : "unit_id"
+    documents ||--o| sales_documents : "id"
+    parties ||--o{ sales_documents : "party_id"
+    warehouses ||--o{ sales_documents : "warehouse_id"
+    documents o|--o{ sales_documents : "stock_document_id"
+    receivable_payable_items o|--o{ sales_documents : "open_item_id"
+    sales_documents ||--o{ sales_lines : "sales_document_id"
+    items ||--o{ sales_lines : "item_id"
+    lots ||--o{ sales_lines : "lot_id"
+    units ||--o{ sales_lines : "unit_id"
+    app_users ||--o{ notifications : "user_id"
+    documents o|--o{ notifications : "source_document_id"
+    app_users ||--o{ legacy_import_jobs : "requested_by"
+    legacy_import_jobs ||--o{ legacy_import_rows : "job_id"
+    documents o|--o{ legacy_import_rows : "imported_document_id"

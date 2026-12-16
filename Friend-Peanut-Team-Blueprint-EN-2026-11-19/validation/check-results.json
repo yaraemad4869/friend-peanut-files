@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-18",
+  "scope": "Design validation only",
+  "engine": "PGlite isolated PostgreSQL; not a Windows Server integration test",
+  "checks": [
+    {
+      "name": "128 feature ids match backend, frontend, ownership, review and sprint registry",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "OpenAPI reference and schema validation",
+      "status": "PASS",
+      "detail": "245 operations"
+    },
+    {
+      "name": "PostgreSQL schema, triggers and reference seed executed",
+      "status": "PASS",
+      "detail": "77 tables"
+    },
+    {
+      "name": "Exactly 15 inactive accounts and four warehouses, no seeded passwords or remote access",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject account slot 16",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject deletion of account slot",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject fifth warehouse code",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject fourth remote account",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject duplicate normalized alias pointing to another item",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject unbalanced posted journal",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Accept balanced journal with one canonical document id",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Prevent modification of posted header",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Prevent modification of posted journal lines",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Prevent deletion of posted typed header",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject lot belonging to another item",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject inexact quantity conversion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Accept exact 2.5 TON to 2500 KG posting and matching ledger/cache",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject repeated posting batch",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Protect append-only ledger",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject negative cache without explicit exception",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject negative override without a reason",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Protect append-only audit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject transfer to same warehouse",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Accept atomic paired transfer with zero net quantity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject incomplete transfer and roll back all its ledger rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Ledger and balance cache reconcile after receipt and transfer",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Reject linking an unposted reversal",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Keep reservations disabled by baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Rendered 01-erd",
+      "status": "PASS",
+      "detail": "19801x5379 SVG"
+    },
+    {
+      "name": "Rendered 02-class",
+      "status": "PASS",
+      "detail": "2062x1174 SVG"
+    },
+    {
+      "name": "Rendered 03-use-cases",
+      "status": "PASS",
+      "detail": "1586x1255 SVG"
+    },
+    {
+      "name": "Rendered 04-activity",
+      "status": "PASS",
+      "detail": "914x3573 SVG"
+    },
+    {
+      "name": "Rendered 05-sequence",
+      "status": "PASS",
+      "detail": "1258x1703 SVG"
+    }
+  ],
+  "notRun": [
+    "Full .NET/Flutter implementation builds",
+    "EF Core migration execution",
+    "20-client concurrent posting test",
+    "LAN/VPN physical-device approval test",
+    "Performance benchmark on customer server",
+    "Backup restore of customer data"
+  ]
+}

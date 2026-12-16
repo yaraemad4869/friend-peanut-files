@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-19",
+  "scope": "English offline viewer in headless Microsoft Edge",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "English LTR viewer renders 128 feature cards and five team members",
+      "status": "PASS"
+    },
+    {
+      "name": "Feature search and English owner/sprint filters match the shared registry",
+      "status": "PASS"
+    },
+    {
+      "name": "All ten logical sprints display without assigned dates or durations",
+      "status": "PASS"
+    },
+    {
+      "name": "All five SVG diagrams load with portable labels and working zoom",
+      "status": "PASS"
+    },
+    {
+      "name": "All 77 schema table definitions display in the English viewer",
+      "status": "PASS"
+    },
+    {
+      "name": "All local document, diagram and editable-source links resolve",
+      "status": "PASS"
+    },
+    {
+      "name": "All six mobile sections fit with no JavaScript errors or external requests",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "externalNetworkRequests": []
+}
