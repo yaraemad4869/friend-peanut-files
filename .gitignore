@@ -1,0 +1,36 @@
+﻿# .NET
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.db
+*.sqlite
+*.userprefs
+*.pid
+*.seed
+*.pid.lock
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.log
+
+# IDEs
+.vs/
+.idea/
+*.swp
+*.swn
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env & Secrets
+.env
+.env.local
+*.pfx
+*.key
