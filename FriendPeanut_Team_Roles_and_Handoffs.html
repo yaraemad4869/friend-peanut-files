@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friend Peanut | Team Roles & Handoffs</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root{--bg:#090d18;--panel:#111827;--panel2:#151f31;--line:#26354b;--text:#edf3fb;--muted:#9aabc1;--gold:#d6b477;--cyan:#72d4dc;--green:#82d6ad;--purple:#b6a0f5;--red:#f19a9a;--blue:#8db8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b2a42 0,transparent 32%),radial-gradient(circle at 0% 40%,#17243a 0,transparent 28%),var(--bg);color:var(--text);font-family:'Cairo',sans-serif;line-height:1.85}
+a{color:var(--cyan)}.wrap{max-width:1250px;margin:auto;padding:28px 22px 80px}
+.hero{position:relative;overflow:hidden;border:1px solid #394760;border-radius:28px;padding:42px 38px;background:linear-gradient(125deg,rgba(214,180,119,.13),rgba(114,212,220,.07) 45%,rgba(182,160,245,.12)),#101827;box-shadow:0 25px 80px #0007}
+.hero:after{content:"FP";position:absolute;left:34px;top:-65px;font:900 230px 'IBM Plex Mono';color:#ffffff08;direction:ltr}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.3;margin:10px 0}.hero p{color:#c1ccdb;max-width:850px;margin:0}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #40506a;border-radius:999px;padding:5px 13px;color:#dce7f4;font-size:12px;background:#0b1422aa}
+.notice{margin:22px 0;padding:16px 19px;border-right:3px solid var(--gold);background:#d6b47712;border-radius:12px;color:#e7d8bc}
+.nav{position:sticky;top:8px;z-index:10;display:flex;gap:8px;flex-wrap:wrap;padding:10px;background:#0c1422eF;border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(15px);margin:22px 0}
+.nav a{font-size:12px;text-decoration:none;padding:6px 11px;border-radius:9px;color:#c7d3e3}.nav a:hover{background:#26364d;color:white}
+section{margin-top:42px;scroll-margin-top:90px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:17px}.section-head h2{font-size:25px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.card{background:linear-gradient(145deg,#172235,#101827);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.card h3{margin:0 0 3px;font-size:20px}.role{color:var(--muted);font-size:12px;margin-bottom:13px}.card p{margin:7px 0;color:#cbd6e4;font-size:14px}
+.tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:7px;margin:2px 3px 2px 0;background:#24364c;color:#cfe1f6}
+.card ul{margin:8px 0;padding-right:20px;color:#cbd6e4;font-size:13px}.card li{margin:4px 0}.accent{color:var(--gold)}.cyan{color:var(--cyan)}.green{color:var(--green)}.purple{color:var(--purple)}
+.deliver{border-top:1px solid var(--line);margin-top:13px;padding-top:11px}.deliver b{font-size:13px;color:var(--gold)}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px;background:#111a29}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}th,td{padding:12px 14px;text-align:right;border-bottom:1px solid #27364a;vertical-align:top}th{background:#1a2940;color:var(--gold);font-weight:800;position:sticky;top:0}td{color:#d0dbea}tr:last-child td{border-bottom:0}tbody tr:hover{background:#ffffff08}
+.flow{display:flex;align-items:stretch;gap:9px;flex-wrap:wrap;margin:14px 0}.step{flex:1 1 150px;background:#152237;border:1px solid #34445b;border-radius:13px;padding:13px;text-align:center}.step strong{display:block;color:var(--cyan);font-size:14px}.step small{color:var(--muted);font-size:11px}.arrow{align-self:center;color:var(--gold);font-size:22px}
+.subgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mini{padding:15px;border-radius:14px;background:#141f30;border:1px solid #293a50}.mini b{color:var(--cyan);display:block;margin-bottom:5px}.mini p{font-size:12px;color:#bdcada;margin:0}
+details{border:1px solid var(--line);background:#121d2d;border-radius:13px;padding:12px 16px;margin:9px 0}summary{cursor:pointer;font-weight:800;color:#e5edf8}details p,details li{font-size:13px;color:#c5d1df}
+.check{color:var(--green);font-weight:800}.warn{color:var(--red);font-weight:800}
+footer{margin-top:45px;padding:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.search{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--line);background:#101a29;color:white;font:inherit;margin:12px 0}
+@media(max-width:760px){.wrap{padding:14px}.hero{padding:28px 20px}.grid,.subgrid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:5px}.nav{position:relative;top:auto}}
+@media print{body{background:white;color:#111}.hero,.card,.mini,.step,.table-wrap,details{background:white;color:#111;border-color:#bbb;break-inside:avoid}.card p,.card li,td,details p{color:#222}.nav{display:none}.hero p,.role,.section-head p,footer{color:#444}.tag{color:#111;background:#eee}.hero:after{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+ <div class="kicker">FRIEND PEANUT · TEAM OPERATING GUIDE</div>
+ <h1>مين مسؤول عن إيه؟<br><span style="color:var(--gold)">وإيه اللي لازم نسلّمه لبعض؟</span></h1>
+ <p>دليل عملي لفهم أدوار الفريق، حدود المسؤوليات، شكل التسليمات بين الـ Backend والـ Flutter والـ AI والـ Network/Security، وإزاي نعرف إن الشغل جاهز للاستلام والدمج.</p>
+ <div class="meta"><span class="pill">نسخة مبنية على 3 ملفات الفريق المرفوعة</span><span class="pill">S0 – S10 Integration Gates</span><span class="pill">Arabic · RTL</span><span class="pill">الحالات في المصدر: PLANNED</span></div>
+</header>
+<div class="notice"><b>مهم قبل ما نبدأ:</b> الملفات بتحدد خطة ومسؤوليات وتسليمات مطلوبة، لكنها لا تثبت إن التنفيذ اكتمل. لذلك أي Requirement حالته <b>PLANNED</b> هنا معروض كمطلوب تنفيذه والتحقق منه، مش كميزة جاهزة بالفعل. والـ Sprints بوابات تكامل مرتبة وليست مواعيد تسليم زمنية.</div>
+<nav class="nav">
+<a href="#roles">الأدوار</a><a href="#ownership">ملكية الموديولات</a><a href="#handoffs">التسليمات بين الأشخاص</a><a href="#contracts">شكل التسليم التقني</a><a href="#workflow">دورة الاستلام</a><a href="#gates">بوابات S0–S10</a><a href="#done">Definition of Done</a><a href="#risks">ممنوعات وحدود</a>
+</nav>
+
+<section id="roles">
+<div class="section-head"><h2>01 / الأدوار والمسؤوليات</h2><p>كل شخص له Owner واضح، ومراجعين، وحدود لا يتجاوزها.</p></div>
+<div class="grid">
+<article class="card"><h3>Yara — Backend Stock & Operations</h3><div class="role">Backend Engineer · CAT / INV / MFG / AGR</div>
+<p>مسؤولة عن الحقيقة التشغيلية للمخزون والإنتاج والزراعة. هي صاحبة الـ Stock Kernel والعمليات التي تغيّر الكميات.</p>
+<div><span class="tag">Catalog & Units</span><span class="tag">Inventory</span><span class="tag">Manufacturing</span><span class="tag">Agriculture</span></div>
+<ul><li>تعريف الأصناف والوحدات والمخازن والمصانع والـ Run Definitions.</li><li>دورة مستند المخزون: Draft → Submit → Approve → Post، والتأكيد الفعلي والتصحيح والـ Reversal.</li><li>Atomic Posting، Ledger، Balances، Availability، Locking، Idempotency integration.</li><li>أوامر التشغيل بالمصانع، مخرجاتها والهالك والفاقد، وربطها بمستندات المخزون.</li><li>المواسم والـ Bayfts ومراحل الزراعة والعمالة والمقاولين والرحلات وربطها بالمخزون.</li></ul>
+<div class="deliver"><b>تسلّم للآخرين:</b><ul><li>لـ Mayar: Finance Participant hooks وحقائق المخزون/الإنتاج/الزراعة، مع عقد التصحيح المشترك.</li><li>لـ Shahanda: DTOs دقيقة للحقول والحالات والوحدات والـ Runs والأخطاء وأمثلة API.</li><li>لـ Mohamed: Read projections وبيانات اختبار موثوقة ومسموح بها للـ AI.</li><li>لـ Emad: احتياجات الـ transaction/idempotency/outbox/security ports ومراجعة المايجريشن.</li></ul></div>
+</article>
+<article class="card"><h3>Mayar — Backend Finance, Trade & Reports</h3><div class="role">Backend Team Lead · FIN / TRD / REP / AI Integration</div>
+<p>مسؤولة عن الحقيقة المالية والتجارية: الحسابات والأرصدة والتسويات، وإقفال البيع والشراء، والتقارير، وواجهات بيانات الـ AI.</p>
+<div><span class="tag">Finance</span><span class="tag">Trade</span><span class="tag">Reports & Exports</span><span class="tag">AI Read API</span></div>
+<ul><li>Parties وCost Centers وCurrencies وAccounts وPeriods وOpening Balances.</li><li>Receipts / Payments / Transfers / Expenses / Journals / Reversals / Settlements.</li><li>Sales / Purchases / Returns / Actual-quantity review / Statements / Overdue.</li><li>تقارير Dashboard وStock وTrade وFinance وAgriculture وManufacturing، وPDF/XLSX.</li><li>Friend AI API: المحادثات، الصلاحيات، تنفيذ 14 Read Tools ودمج Model Port من Mohamed.</li></ul>
+<div class="deliver"><b>تسلّم للآخرين:</b><ul><li>لـ Yara: Financial Participant معتمد للـ stock/trade/finance transaction الواحدة، وقرارات السياسة المالية المقبولة.</li><li>لـ Shahanda: DTOs وStatus/Errors وPending-policy states وReport/AI cards وفلترة التقارير.</li><li>لـ Mohamed: أدوات قراءة مصرح بها ونتائج موثقة ومصادرها، مع API/Tool contracts.</li><li>لـ Emad: متطلبات الهوية والصلاحيات والـ outbox/jobs وschema coordination.</li></ul></div>
+</article>
+<article class="card"><h3>Emad — Backend Platform & Identity</h3><div class="role">Platform / Auth / Shared Infrastructure / Support / Operations</div>
+<p>مسؤول عن البنية المشتركة التي يعتمد عليها كل الـ Backend، والأمان والهوية والأجهزة والجلسات، والـ Support Control Plane والتشغيل.</p>
+<div><span class="tag">PLT / AUTH</span><span class="tag">SUP / OPS</span><span class="tag">Outbox & Realtime</span><span class="tag">Migrations Coordination</span></div>
+<ul><li>هيكل Clean Architecture، API composition، middleware، Problem Details، OpenAPI.</li><li>Login / MFA / Lockout / Refresh rotation / Session revocation / Device enrollment / Scopes.</li><li>Transaction context وIdempotency وOutbox وSignalR infrastructure.</li><li>Telemetry ingestion وACK وCentral logs وSupport APIs.</li><li>Operations Broker / Jobs / Backup & Restore / Updates / Deployment / Migration coordination.</li></ul>
+<div class="deliver"><b>تسلّم للآخرين:</b><ul><li>لـ Yara وMayar: Security ports وCurrent operation context وIdempotency/Outbox/Transaction contracts.</li><li>لـ Ayman: API/Auth/Bootstrap/SignalR/Telemetry/Support contracts وأمثلة أخطاء.</li><li>لـ Yousef: Gateway/Broker/Host integration وواجهات typed للعمليات مع سجل تدقيق.</li><li>للفريق: OpenAPI وEvent schemas وMigration coordination وCompatibility manifest.</li></ul></div>
+</article>
+<article class="card"><h3>Mohamed Nabil — AI Runtime & Model Engineer</h3><div class="role">AI Solution Owner · Local Model / Ollama / Evaluation</div>
+<p>مسؤول عن تشغيل واختيار وتقييم الـ Local Model وجودة الإجابات وربط الاستدلال بالأدوات المصرح بها، وليس عن امتلاك الداتا المالية أو قواعد المخزون.</p>
+<div><span class="tag">Ollama</span><span class="tag">Model Adapter</span><span class="tag">Prompt & Tool Policy</span><span class="tag">Evaluation</span></div>
+<ul><li>تثبيت وتشغيل Ollama محليًا على السيرفر، واختيار Model بعد قياس الأداء.</li><li>Model manifest: الإصدار والبصمة والسياق/الترخيص وطرق التثبيت Offline.</li><li>IModelGateway bounded adapter مع Timeout / Cancellation / Errors / Health.</li><li>Prompt/Tool protocol وGrounding وFallback ومنع Prompt Injection.</li><li>تقييم دقة الأرقام والوحدات والعملات والمصادر والحالات المرفوضة أو غير المتاحة.</li></ul>
+<div class="deliver"><b>تسلّم للآخرين:</b><ul><li>لـ Mayar: Model port وTool protocol وTyped failures وFallback contract وقياسات الجودة.</li><li>لـ Emad/You​sef: Runtime manifest وHealth/resource/startup/recovery evidence بدون كشف نص المحادثات.</li><li>لـ Shahanda/Ayman: حالات AI وLoading/Unavailable/Denied/Source cards عبر عقود Mayar.</li><li>لـ Yara: نتائج تقييم Stock/Production/Agriculture tools وتصحيح دلالات البيانات.</li></ul></div>
+</article>
+<article class="card"><h3>Ayman Mossad — Flutter Team Lead / CTO</h3><div class="role">Client Architecture · Flutter Integration · Technical Governance</div>
+<p>مسؤول عن تطبيق Flutter وطبقات الاتصال والتخزين الآمن والتزامن وتجربة الاتصال، ويقود القرارات التقنية العابرة للفريق وحوكمة الإصدار.</p>
+<div><span class="tag">Flutter Client</span><span class="tag">API Adapter</span><span class="tag">Realtime</span><span class="tag">Release Governance</span></div>
+<ul><li>Typed HTTPS client وProblem Details mapping وSecure Storage وBootstrap.</li><li>SignalR adapter وReconnect/Resync وUnknown mutation outcome وIdempotency/Version integration.</li><li>Connectivity states وOffline telemetry spool وCorrelation IDs.</li><li>Client compatibility/update lifecycle، Windows/Mobile packaging بالتنسيق مع Emad وYousef.</li><li>يقود التكامل بين الـ UI والـ API ويجمع أدلة بوابات القبول بصفته CTO وFlutter Team Lead.</li></ul>
+<div class="deliver"><b>يحتاج من الفريق:</b><ul><li>من Emad: OpenAPI/Auth/Events/Errors/Bootstrap/Compatibility contracts.</li><li>من Yara وMayar: DTOs وValidation وLifecycle وBusiness rules وExamples.</li><li>من Shahanda: UI specs/design system/states/navigation وSource-view mapping.</li><li>من Yousef: TLS/DNS/VPN/Device/Deployment constraints واختبارات الشبكة الفعلية.</li></ul></div>
+</article>
+<article class="card"><h3>Shahanda Ashraf — Product UI/UX & Flutter Screens</h3><div class="role">Screen Mapping · UX Design · Feature Views</div>
+<p>مسؤولة عن تحويل الشاشات والنماذج الموجودة في المصدر إلى تجربة مفهومة ومتوافقة مع صلاحيات المستخدم وحالات النظام، وتسليم مواصفات واضحة للتنفيذ في Flutter.</p>
+<div><span class="tag">Design System</span><span class="tag">Navigation</span><span class="tag">Business Screens</span><span class="tag">UI States</span></div>
+<ul><li>حصر الـ source views/forms وربط كل شاشة بالموديول والـ Requirement المناسب.</li><li>تصميم Desktop/Mobile navigation وDesign tokens وLogin/MFA/Profile وPermission-aware shell.</li><li>شاشات Catalog/Stock/Manufacturing/Agriculture/Finance/Trade/Reports/AI حسب خطة السبرنت.</li><li>حالات Loading/Empty/Error/Denied/Conflict/Pending-policy/Offline/Last-sync.</li><li>توثيق الحقول والحالات والـ source mapping والتأكد أن الشاشة لا توحي بقدرة غير مدعومة.</li></ul>
+<div class="deliver"><b>تسلّم إلى Ayman:</b><ul><li>Screen inventory + navigation map + design tokens + responsive behavior.</li><li>لكل شاشة: purpose, roles/scopes, fields, validation, actions, states, empty/error/denied cases.</li><li>Source-view mapping يوضح Delivered / Pending / Removed / Excluded.</li></ul></div>
+</article>
+<article class="card"><h3>Yousef Hesham — Network & Security Owner</h3><div class="role">Site Infrastructure · VPN · Threat Model · Privileged Operations</div>
+<p>مسؤول عن أمان بيئة التشغيل الفعلية والشبكة والأجهزة والـ VPN، وتحديد ما يمكن التحكم فيه بأمان وما لا تدعمه الأجهزة أو واجهات المزود.</p>
+<div><span class="tag">Network Topology</span><span class="tag">VPN / TLS</span><span class="tag">Threat Model</span><span class="tag">Recovery</span></div>
+<ul><li>جرد السيرفر والأجهزة والـ OS والديسك والـ UPS والراوتر/الشبكة.</li><li>Threat model وRemote access/device eligibility وTLS/DNS/Firewall trust.</li><li>مراجعة least privilege وDB/service identities وBroker hardening وIPC.</li><li>تحديد صلاحيات Network/VPN/Device/Service operations وإمكانيات الـ provider الفعلية.</li><li>اختبارات rollback عند فقد الاتصال، والاستعادة والـ backup/recovery وقيود الأجهزة.</li></ul>
+<div class="deliver"><b>تسلّم للآخرين:</b><ul><li>لـ Emad: capability matrix وBroker/OS/VPN adapter requirements وRecovery test results.</li><li>لـ Ayman/Shahanda: حالات الاتصال والأجهزة والقيود التي يجب إظهارها للمستخدم.</li><li>للفريق: Network topology وThreat model وDevice/VPN policy وRunbooks وEvidence.</li></ul></div>
+</article>
+</div>
+</section>
+
+<section id="ownership">
+<div class="section-head"><h2>02 / مين يملك كل Module؟</h2><p>الملكية هنا Backend وFlutter حسب سجل المتطلبات.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Module</th><th>Backend Owner</th><th>Flutter Owner</th><th>المسؤولية الأساسية</th></tr></thead><tbody>
+<tr><td>PLT / AUTH</td><td>Emad</td><td>Ayman / Shahanda حسب الشاشة</td><td>Architecture, Identity, sessions, device scopes, client foundation</td></tr>
+<tr><td>CAT / INV</td><td>Yara</td><td>Shahanda</td><td>Catalog, units, stock documents, posting, ledger, balances, reconciliation</td></tr>
+<tr><td>MFG / AGR</td><td>Yara</td><td>Shahanda</td><td>Manufacturing, production runs, agriculture, contractors, trips, stock links</td></tr>
+<tr><td>FIN</td><td>Mayar</td><td>Shahanda</td><td>Accounts, journals, cash/bank, payments, expenses, partner balances</td></tr>
+<tr><td>TRD</td><td>Mayar</td><td>Shahanda</td><td>Sales, purchases, returns, settlement, statements, overdue</td></tr>
+<tr><td>REP</td><td>Mayar</td><td>Shahanda</td><td>Dashboards, reports, PDF/XLSX exports, notifications (Emad infrastructure)</td></tr>
+<tr><td>AI</td><td>Mayar (API/tools) + Mohamed (model)</td><td>Shahanda</td><td>14 read tools, conversations, inference gateway, grounding, source cards</td></tr>
+<tr><td>SUP / OPS</td><td>Emad + Yousef (security adapters)</td><td>Ayman / Shahanda</td><td>Support workspace, telemetry, broker, network ops, backup, updates, deployment</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="handoffs">
+<div class="section-head"><h2>03 / خريطة التسليمات بين الأشخاص</h2><p>دي أهم نقطة: ماينفعش حد يبدأ دمج اعتمادًا على كلام شفهي فقط.</p></div>
+<div class="table-wrap"><table><thead><tr><th>من</th><th>إلى</th><th>التسليم المطلوب</th><th>علامة الاستلام الصحيح</th></tr></thead><tbody>
+<tr><td>Emad</td><td>Yara + Mayar</td><td>Transaction context, idempotency, outbox, current actor/scopes, security/application ports, migration coordination rules.</td><td>العقد موثق + interfaces/DTOs + failure semantics + integration tests؛ لا يوجد bypass للصلاحيات.</td></tr>
+<tr><td>Yara</td><td>Mayar</td><td>Stock posting port، stock facts، source/owner aggregate، actual quantities، correction/reversal behavior.</td><td>Mayar تقدر تربط financial participant في نفس transaction من غير تعديل مباشر للـ stock balances.</td></tr>
+<tr><td>Mayar</td><td>Yara</td><td>Approved financial participant، journal/settlement hooks، policy decisions أو POLICY_PENDING.</td><td>نجاح/فشل مالي يشارك في نفس العملية الذرية؛ failure يسبب rollback لكل الأطراف.</td></tr>
+<tr><td>Yara</td><td>Shahanda</td><td>Catalog/stock/manufacturing/agriculture DTOs، field definitions، units، statuses، validation/errors، sample payloads.</td><td>الشاشات تستخدم نفس أسماء الحقول والحالات والوحدات؛ لا يوجد rounding أو تخمين.</td></tr>
+<tr><td>Mayar</td><td>Shahanda</td><td>Finance/trade/report/AI DTOs، decimal strings، review states، pending-policy errors، filters، source cards.</td><td>الشاشة تعرض الأرقام والحالات كما أعادها السيرفر، وتمنع الإجراء غير المسموح.</td></tr>
+<tr><td>Emad</td><td>Ayman</td><td>OpenAPI، auth/bootstrap، Problem Details، SignalR events، telemetry ACK، support/ops APIs، compatibility contract.</td><td>Client adapter يقدر ينفذ login/resync/retry/refresh/revoke ويتعامل مع الأخطاء الحقيقية.</td></tr>
+<tr><td>Shahanda</td><td>Ayman</td><td>UI specifications، navigation، design tokens، responsive rules، screen inventory، component states.</td><td>Ayman يستلم وصفًا قابلًا للتنفيذ والاختبار لكل شاشة، وليس صورة فقط.</td></tr>
+<tr><td>Ayman</td><td>كل Backend Owners</td><td>Client integration findings: request/response mismatches، retries، version conflicts، connectivity/resync behavior.</td><td>قائمة issues قابلة لإعادة الإنتاج + request IDs + logs + device/build info.</td></tr>
+<tr><td>Mohamed</td><td>Mayar</td><td>Model gateway port، tool-call schema، prompt policy، typed failures، fallback، model manifest، evaluation evidence.</td><td>Mayar تدمج inference من خلال port محدود؛ لا يوجد direct DB access أو arbitrary URL أو write tools.</td></tr>
+<tr><td>Mayar</td><td>Mohamed</td><td>Authorized read tools، permission-scoped results، source references، tool errors، test fixtures.</td><td>كل tool يطبق user scope الحالي ويرجع source-backed facts ولا يقبل SQL حر.</td></tr>
+<tr><td>Yara + Mayar</td><td>Mohamed</td><td>Stock/production/agriculture/finance/trade semantics and test cases.</td><td>الإجابة تحافظ على units/currencies/ownership/pending/denied states بدون اختراع.</td></tr>
+<tr><td>Yousef</td><td>Emad</td><td>Threat model، network topology، supported capability matrix، VPN/OS adapter needs، rollback/recovery evidence.</td><td>كل operation لها allowlist وpreview/approval/rollback، والقدرات غير المدعومة معلنة.</td></tr>
+<tr><td>Emad + Yousef</td><td>Ayman / Shahanda</td><td>Observed operational states: online/last seen, VPN/device/service status, supported actions, limitations.</td><td>الـ UI لا تعرض "Online" أو "Applied" إلا بناءً على observed state حقيقي.</td></tr>
+<tr><td>الفريق كله</td><td>الفريق كله</td><td>Release bundle: source, locks, OpenAPI/events/broker schemas, migrations, installers, runbooks, backup/restore, UAT.</td><td>كل عنصر له owner ومراجع ودليل تشغيل/اختبار فعلي.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="contracts">
+<div class="section-head"><h2>04 / شكل أي تسليم تقني لازم يبقى عامل إزاي؟</h2><p>التسليم المقبول = Contract + Implementation + Evidence.</p></div>
+<div class="subgrid">
+<div class="mini"><b>1. Contract</b><p>Requirement ID، version، endpoint/event/interface، request/response DTO، permissions/scopes، validation، errors، decimal/unit/date conventions.</p></div>
+<div class="mini"><b>2. Implementation</b><p>الكود في المسارات المملوكة، migrations/configuration عند الحاجة، logs/audit، cancellation، idempotency، no hidden side effects.</p></div>
+<div class="mini"><b>3. Examples</b><p>Sample request/response حقيقي، success وvalidation error وdenied وconflict وpending/unavailable cases.</p></div>
+<div class="mini"><b>4. Tests</b><p>Unit/integration/contract tests حسب المخاطر، مع أوامر التشغيل والنتيجة الفعلية والبيئة المستخدمة.</p></div>
+<div class="mini"><b>5. Integration Notes</b><p>إيه اللي اتغير؟ مين المستهلك؟ هل فيه migration؟ هل فيه breaking change؟ إيه dependency أو blocker؟</p></div>
+<div class="mini"><b>6. Review & Handover</b><p>Reviewer محدد، evidence location، known limitations، التشغيل/rollback، وقرار Accepted أو Changes Requested.</p></div>
+</div>
+<h3 style="margin-top:25px;color:var(--gold)">قواعد API والداتا المشتركة اللي لازم كل الفريق يلتزم بها</h3>
+<div class="grid">
+<div class="card"><h3>Data contracts</h3><ul><li>JSON camelCase وUUID IDs كـ strings.</li><li>Decimal quantities/prices/money تتنقل كـ strings مثل <code>"0.750"</code>، وليس double لحسابات مالية authoritative.</li><li>UTC ISO-8601 للـ instants، وBusiness Date بصيغة YYYY-MM-DD.</li><li>Version كـ decimal string، وIf-Match للـ aggregate الموجود.</li></ul></div>
+<div class="card"><h3>Mutation safety</h3><ul><li>كل business mutation لها Idempotency-Key.</li><li>نفس المفتاح ونفس payload يرجع نفس النتيجة السابقة؛ payload مختلف = 409.</li><li>Stale If-Match = 412، missing precondition = 428.</li><li>Durable job يرجع 202 مع jobId؛ لا نعلن success قبل انتهاء الشغل.</li></ul></div>
+</div>
+</section>
+
+<section id="workflow">
+<div class="section-head"><h2>05 / دورة التسليم والاستلام</h2><p>امشوا بنفس الخطوات في كل Feature.</p></div>
+<div class="flow">
+<div class="step"><strong>01 · Define</strong><small>Requirement ID + Owner + Scope + Decision</small></div><div class="arrow">←</div>
+<div class="step"><strong>02 · Contract</strong><small>DTO / API / Event / Permission / Errors</small></div><div class="arrow">←</div>
+<div class="step"><strong>03 · Build</strong><small>Implementation in owned paths</small></div><div class="arrow">←</div>
+<div class="step"><strong>04 · Verify</strong><small>Tests + commands + actual evidence</small></div><div class="arrow">←</div>
+<div class="step"><strong>05 · Review</strong><small>Peer review + acceptance</small></div><div class="arrow">←</div>
+<div class="step"><strong>06 · Integrate</strong><small>Consumer test + handover record</small></div>
+</div>
+<div class="notice"><b>قاعدة الاستلام:</b> ما تستلمش "خلصت الـ API" أو "الشاشة جاهزة" كجملة. استلم Contract محدد، وكود قابل للتشغيل، ونتائج اختبار، وقيود معروفة، ومراجع وافق على التسليم.</div>
+</section>
+
+<section id="gates">
+<div class="section-head"><h2>06 / خريطة بوابات التكامل S0–S10</h2><p>ملخص لما يجب أن يخرج من كل Gate حسب Sprint Plan.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Gate</th><th>محور الشغل</th><th>أهم التسليمات</th><th>دليل الخروج</th></tr></thead><tbody>
+<tr><td>S0</td><td>Baseline & Architecture</td><td>Yara: source/catalog/aggregate mapping · Mayar: finance decisions/participant contract · Emad: skeleton/contracts · Ayman: toolchain/client spike · Shahanda: screen map/design tokens · Yousef: site/threat inventory · Mohamed: AI model/tool plan.</td><td>Architecture + source map + dependency diagram + capability inventory + decision owners.</td></tr>
+<tr><td>S1</td><td>Identity & Installed Client</td><td>Emad auth/MFA/device/scopes · Ayman secure client/bootstrap/telemetry · Shahanda login/MFA shell · Yara catalog/stock DTOs · Mayar party/currency DTOs · Yousef TLS/DNS/trust · Mohamed runtime rehearsal.</td><td>Login/MFA حقيقي، scoped bootstrap، رفض revoked/expired، تشغيل LAN محلي بدون Internet assets.</td></tr>
+<tr><td>S2</td><td>Reference Data & Observability</td><td>Yara warehouses/factories/items/units/runs · Mayar parties/centers/FX refs · Emad outbox/SignalR/telemetry/support · Ayman resync/fleet screens · Shahanda catalog/admin/dashboard · Mohamed Ollama/model gateway · Yousef VPN/offline tests.</td><td>جهازان يتزامنان بعد reconnect، scope revocation فعال، support trace واضح، offline backlog ظاهر.</td></tr>
+<tr><td>S3</td><td>Inventory Kernel</td><td>Yara posting/locks/ledger/balances/confirmation/reversal · Emad transaction/idempotency/outbox · Mayar financial participant & rollback tests · Shahanda stock screens · Ayman mutation/retry integration · Yousef DB least privilege · Mohamed stock tool evaluation.</td><td>Real PostgreSQL tests: exact quantities، last-stock concurrency، rollback، retry one effect.</td></tr>
+<tr><td>S4</td><td>Manufacturing</td><td>Yara factory run families/mass reconciliation/waste/loss/external ownership · Mayar service revenue participant · Shahanda factory/order forms · Emad event/permission integration · Ayman realtime/conflict handling · Mohamed production grounding.</td><td>Representative run per factory، no invalid routes/outputs، no duplicate completion، ownership preserved.</td></tr>
+<tr><td>S5</td><td>Agriculture & Transport</td><td>Yara stages/stock links/contractors/labor/trips · Mayar cash/payout integration · Emad identity/job/audit · Shahanda agricultural forms · Ayman season/resync/mobile · Yousef staff-scope/offline review.</td><td>Stage corrections and due/payout reconciliation without duplicate expense/payment.</td></tr>
+<tr><td>S6</td><td>Finance</td><td>Mayar accounts/periods/openings/journals/reversals/settlement locks/templates · Yara integration review · Emad grants/audit/schema · Shahanda finance screens · Ayman money/period/error UX · Yousef privacy/least privilege.</td><td>Real DB balance, currency, closed-period, journal, concurrent settlement tests.</td></tr>
+<tr><td>S7</td><td>Trade</td><td>Mayar sales/purchases/returns/finalization/statements · Yara stock participant · Emad identity/outbox · Shahanda trade forms · Ayman retry/conflict · Yousef data exposure review.</td><td>Atomic trade-stock-finance confirmation; failure leaves no partial effect; allocations reconcile.</td></tr>
+<tr><td>S8</td><td>Reports & AI</td><td>Mayar reports/exports/14 read tools/conversations · Mohamed full model evaluation/grounding/fallback · Shahanda report/AI UX · Ayman export/download/AI states · Emad jobs/notifications/outbox · Yousef export privacy.</td><td>Screen/export totals reconcile; scope enforced; all AI tools grounded/read-only; unavailable model fallback.</td></tr>
+<tr><td>S9</td><td>Support & Deployment</td><td>Emad operations gateway/broker/jobs/backup/update · Yousef OS/VPN/network adapters/recovery · Ayman support client/update integration · Shahanda support UI · Mohamed runtime health/upgrade.</td><td>Broker rejects unsafe requests; rollback/recovery tested; signed update compatibility; backup drill evidence.</td></tr>
+<tr><td>S10</td><td>Migration & Handover</td><td>Emad import orchestration/deployment/release evidence · Yara stock mapping/reconciliation · Mayar finance/party/currency mapping · Ayman/Shahanda UAT/training · Yousef recovery/capacity · Mohamed AI operations handover.</td><td>Accepted quantity/financial reconciliation, recovery/capacity evidence, role-based UAT and operating handover.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="done">
+<div class="section-head"><h2>07 / Definition of Done — إمتى أقول استلمت؟</h2><p>مستوحى من Acceptance & Delivery Gates في ملفات المشروع.</p></div>
+<div class="grid">
+<div class="card"><h3><span class="check">✓</span> Scope واضح</h3><ul><li>Requirement ID وقرار النسخة المعتمدة معروفين.</li><li>الـ Owner والـ paths مطابقين لسجل الملكية.</li><li>لا توجد ميزة إضافية متسللة خارج النطاق.</li></ul></div>
+<div class="card"><h3><span class="check">✓</span> Behavior حقيقي</h3><ul><li>Happy path + invalid + missing + boundary + denied + concurrency + failure حسب طبيعة الميزة.</li><li>الـ API والـ UI والـ DB متفقين على نفس السلوك.</li><li>لا يوجد fake success أو test double في production.</li></ul></div>
+<div class="card"><h3><span class="check">✓</span> Data & Security</h3><ul><li>Migrations وconstraints reviewed.</li><li>Scopes وauthorization على كل read/write/export.</li><li>Decimals/units/currency/version محفوظة بدقة.</li><li>Audit وlogs مفيدة ومخفية الأسرار.</li></ul></div>
+<div class="card"><h3><span class="check">✓</span> Evidence & Review</h3><ul><li>أوامر build/analyzers/tests اتنفذت فعليًا.</li><li>Not Run / Blocked / Failed لا تتسجل Passed.</li><li>Reviewer وافق على diff وEvidence موجودة.</li><li>التوثيق والتشغيل والـ recovery اتحدثوا.</li></ul></div>
+</div>
+<h3 style="color:var(--gold);margin-top:20px">نموذج Completion Record — انسخه مع كل تسليم</h3>
+<div class="card"><pre style="white-space:pre-wrap;direction:ltr;text-align:left;color:#cfe1f6;font:12px 'IBM Plex Mono';line-height:1.8">Requirement IDs and accepted decision versions:
+Observed behavior delivered:
+Owned paths changed and cross-owner handoffs:
+Contracts / migrations / configuration changed:
+Verification commands and actual outcomes:
+Unresolved limits / blocked cases:
+Reviewer and evidence location:</pre></div>
+</section>
+
+<section id="risks">
+<div class="section-head"><h2>08 / حدود مهمة: حاجات ماينفعش نعملها</h2><p>دي مش تفضيلات؛ دي قيود صريحة في الـ engineering charter والـ work packages.</p></div>
+<details open><summary>المخزون والعمليات</summary><ul><li>ممنوع تعديل balances مباشرة؛ التغيير يمر عبر posting kernel والـ ledger.</li><li>ممنوع قبول issue أكبر من المتاح بحجة أن فيه receipt لنفس الصنف في نفس العملية.</li><li>ممنوع تعديل/حذف posted history؛ التصحيح يكون workflow مرتبطًا بالعملية الأصلية.</li><li>ممنوع تقريب كل الوحدات لأعداد صحيحة؛ 0.750 L تظل 0.750 L.</li><li>لا نعيد تفعيل warehouse transfers الملغاة أو physical counts كأنها baseline؛ هي إضافات مقترحة منفصلة.</li></ul></details>
+<details><summary>المالية والتجارة</summary><ul><li>ممنوع اختراع Exchange Rate أو Tax أو Valuation أو Profit/Partner Share policy.</li><li>أي سياسة غير معتمدة ترجع POLICY_PENDING بدل رقم شكله مقنع.</li><li>ممنوع اعتبار توازن Journal وحده موافقة على السياسة.</li><li>ممنوع تغيير invoice value بصمت بسبب اختلاف actual quantity.</li><li>Stock + Trade + Finance finalization لازم تكون عملية متماسكة واحدة مع rollback.</li></ul></details>
+<details><summary>AI</summary><ul><li>لا يوجد direct database access للموديل، ولا arbitrary SQL/URL، ولا write tools.</li><li>لا نضع أرصدة الشركة الحالية داخل prompts أو training fixtures كحقائق ثابتة.</li><li>الإجابة لازم ترتبط بمصدر، وتحافظ على الوحدات والعملات والصلاحيات.</li><li>لو tool/model غير متاح أو الوصول مرفوض، نقول ذلك ونستخدم fallback مضبوط؛ لا نخترع result.</li></ul></details>
+<details><summary>Network / Support / Operations</summary><ul><li>لا نعد بالتحكم في Router أو Mobile OS أو Hardware إلا بعد إثبات وجود adapter مدعوم.</li><li>كل عملية privileged لازم تكون allowlisted، لها reason وauthorization وMFA حديث عند اللزوم وaudit.</li><li>Network changes تحتاج preview/snapshot/apply/verify/rollback مستقل.</li><li>TechnicalSupport لا يحصل تلقائيًا على صلاحيات مالية أو حق تعديل business history.</li><li>لا نعرض desired state كأنه observed/applied قبل التحقق الفعلي.</li></ul></details>
+<details><summary>التسليم والاختبارات</summary><ul><li>ممنوع كتابة Passed لاختبار لم يتم تشغيله.</li><li>أي breaking API/schema change يحتاج تحديث contract ومراجعة المستهلكين.</li><li>لا تبدأ integration على DTOs أو أسماء حالات متخيلة؛ ارجع للعقد المعتمد.</li><li>كل blocker أو قرار business/site غير محسوم يتوثق ويوقف الجزء المتأثر فقط.</li></ul></details>
+</section>
+<footer>
+<strong>مصدر المحتوى:</strong> PERSON_MAYAR.zip، PERSON_YARA.zip، PERSON_EMAD.zip — Individual Work Packages، Backend/AI/Network-Security Specifications، Scope & Ownership Registry، Sprint Plan، API & Event Contracts، Acceptance & Delivery.<br>
+<strong>تنبيه:</strong> هذا الدليل يعيد تنظيم ما ورد في الملفات لتسهيل التعاون، ولا يحوّل الحالات PLANNED إلى إنجازات أو يضيف قرارات عمل غير معتمدة.
+</footer>
+</div>
+</body></html>
